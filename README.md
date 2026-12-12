@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-12 | **Crypto** | [🚨 TRUMP MEDIA MOVES 300 BTC WORTH $14.2M TO BINANCE IN 24 HOURS!](./crypto/2026-12-12-trump-media-moves-300-btc-worth-14-2m-to-binance-in-24-hours-153617.md) |
 | 2026-12-12 | **Stocks** | [Shopify is trading 10.04% higher at $160.88 after UCP-powered checkout expanded to eligible merchants in the U.S., Canada, and Australia.](./stocks/2026-12-12-shopify-is-trading-10-04-higher-at-160-88-after-ucp-powered-chec-570594.md) |
 
 ## Sections
