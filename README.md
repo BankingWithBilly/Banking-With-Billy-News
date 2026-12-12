@@ -1,2 +1,29 @@
-# Banking-With-Billy-News
-Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.
+# Banking With Billy News
+
+**Daily news and market coverage.**
+
+What Banking With Billy reports — published as open, searchable Markdown articles across nine core desks.
+
+## Sections
+
+| Desk | Folder | Coverage |
+| --- | --- | --- |
+| **Markets** | [markets/](./markets/) | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| **Stocks** | [stocks/](./stocks/) | Individual equities, earnings, price action, technical setups, and stock reports. |
+| **Crypto** | [crypto/](./crypto/) | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| **Economy** | [economy/](./economy/) | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| **AI** | [ai/](./ai/) | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| **Quantum Computing** | [quantum-computing/](./quantum-computing/) | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| **Banking** | [banking/](./banking/) | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| **Breaking News** | [breaking-news/](./breaking-news/) | High-priority developing stories and rapid market alerts. |
+| **Daily Recaps** | [daily-recaps/](./daily-recaps/) | End-of-day summaries, market wraps, and daily broadcast digests. |
+
+## Publishing Schedule
+
+Automated stories publish five times daily at **7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, and 7:00 PM Central (America/Chicago)**.
+
+## Banking With Billy Ecosystem
+
+- **News:** [Banking-With-Billy-News](https://github.com/BankingWithBilly/Banking-With-Billy-News) — What Banking With Billy reports.
+- **Labs:** [Banking-With-Billy-Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs) — What Billy builds and researches.
+- **Links:** [Banking-With-Billy-Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) — Where people find everything.
