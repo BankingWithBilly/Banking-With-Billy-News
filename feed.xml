@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Banking With Billy News</title>
+    <link>https://github.com/BankingWithBilly/Banking-With-Billy-News</link>
+    <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 12 Dec 2026 16:55:31 GMT</lastBuildDate>
+    <item>
+      <title>Shopify is trading 10.04% higher at $160.88 after UCP-powered checkout expanded to eligible merchants in the U.S., Canada, and Australia.</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-12-shopify-is-trading-10-04-higher-at-160-88-after-ucp-powered-chec-570594.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-12-shopify-is-trading-10-04-higher-at-160-88-after-ucp-powered-chec-570594.md</guid>
+      <pubDate>Sat, 12 Dec 2026 16:55:26 GMT</pubDate>
+      <category>Stocks</category>
+      <description>Shopify is trading 10.04% higher at $160.88 after UCP-powered checkout expanded to eligible merchants in the U.S., Canada, and Australia. - Google also brought UCP checkout to YouTube ads in the U.S.; market coverage…</description>
+    </item>
+  </channel>
+</rss>
