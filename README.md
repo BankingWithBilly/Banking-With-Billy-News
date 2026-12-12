@@ -6,7 +6,9 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 ## Latest Headlines
 
-*Fresh stories publish automatically at 7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, and 7:00 PM Central.*
+| Date | Desk | Story |
+| --- | --- | --- |
+| 2026-12-12 | **Stocks** | [Shopify is trading 10.04% higher at $160.88 after UCP-powered checkout expanded to eligible merchants in the U.S., Canada, and Australia.](./stocks/2026-12-12-shopify-is-trading-10-04-higher-at-160-88-after-ucp-powered-chec-570594.md) |
 
 ## Sections
 
