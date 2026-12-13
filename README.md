@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-13 | **Markets** | [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](./markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md) |
 | 2026-12-13 | **Markets** | [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](./markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md) |
 | 2026-12-13 | **AI** | [Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…](./ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md) |
 | 2026-12-12 | **Markets** | [Do you believe in income fairies?](./markets/2026-12-12-do-you-believe-in-income-fairies-761641.md) |
