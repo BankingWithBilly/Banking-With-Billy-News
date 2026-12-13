@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-13T01:00:20.804Z",
+  "updatedAt": "2026-12-13T13:00:25.529Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.",
+      "category": "markets",
+      "filePath": "markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
+      "publishedAt": "2026-12-13T13:00:18.642Z",
+      "excerpt": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks. Democratic Mayor Brandon Johnson and the Obama Foundation are backing a proposal to rename the 550-acre…"
+    },
     {
       "title": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…",
       "category": "ai",
