@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-13** — [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](./2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md)
 - **2026-12-12** — [Do you believe in income fairies?](./2026-12-12-do-you-believe-in-income-fairies-761641.md)
 
 ---
