@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-12T22:00:21.845Z",
+  "updatedAt": "2026-12-13T01:00:20.804Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…",
+      "category": "ai",
+      "filePath": "ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md",
+      "publishedAt": "2026-12-13T01:00:14.122Z",
+      "excerpt": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8% YoY), with shares around $97.18 well below the $224.33 average target.…"
+    },
     {
       "title": "Do you believe in income fairies?",
       "category": "markets",
