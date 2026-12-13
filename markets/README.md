@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-13** — [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](./2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md)
 - **2026-12-13** — [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md)
 - **2026-12-13** — [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](./2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md)
 - **2026-12-13** — [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](./2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md)
