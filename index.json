@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-13T22:00:27.461Z",
+  "updatedAt": "2026-12-14T01:00:28.530Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…",
+      "category": "stocks",
+      "filePath": "stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md",
+      "publishedAt": "2026-12-14T01:00:21.420Z",
+      "excerpt": "No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and earnings estimates, as BHP reports financially on a half-year basis. Shares closed…"
+    },
     {
       "title": "A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…",
       "category": "markets",
