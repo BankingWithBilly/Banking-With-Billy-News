@@ -4,6 +4,7 @@ Individual equities, earnings, price action, technical setups, and stock reports
 
 ## Recent Stories
 
+- **2026-12-14** — [Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…](./2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md)
 - **2026-12-14** — [No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…](./2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md)
 - **2026-12-12** — [Shopify is trading 10.04% higher at $160.88 after UCP-powered checkout expanded to eligible merchants in the U.S., Canada, and Australia.](./2026-12-12-shopify-is-trading-10-04-higher-at-160-88-after-ucp-powered-chec-570594.md)
 
