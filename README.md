@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-14 | **Stocks** | [No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…](./stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md) |
 | 2026-12-13 | **Markets** | [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](./markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md) |
 | 2026-12-13 | **Markets** | [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md) |
 | 2026-12-13 | **Markets** | [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](./markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md) |
