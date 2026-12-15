@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-15T16:00:28.069Z",
+  "updatedAt": "2026-12-15T19:00:30.641Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.",
+      "category": "markets",
+      "filePath": "markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md",
+      "publishedAt": "2026-12-15T19:00:23.223Z",
+      "excerpt": "A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family. Lesley Taylor casually sings as she helps herself to money from the 80-year-old’s wallet. Her expression…"
+    },
     {
       "title": "NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…",
       "category": "ai",
