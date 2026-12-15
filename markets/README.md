@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-15** — [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md)
 - **2026-12-15** — [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md)
 - **2026-12-14** — [One month since the first Starship catch.](./2026-12-14-one-month-since-the-first-starship-catch-869395.md)
 - **2026-12-13** — [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](./2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md)
