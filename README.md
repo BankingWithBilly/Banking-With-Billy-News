@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-15 | **AI** | [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md) |
 | 2026-12-15 | **Markets** | [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md) |
 | 2026-12-15 | **AI** | [NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…](./ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md) |
 | 2026-12-15 | **Markets** | [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md) |
