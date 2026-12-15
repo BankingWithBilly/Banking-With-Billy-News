@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-15 | **Markets** | [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md) |
 | 2026-12-14 | **Stocks** | [Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…](./stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md) |
 | 2026-12-14 | **Markets** | [One month since the first Starship catch.](./markets/2026-12-14-one-month-since-the-first-starship-catch-869395.md) |
 | 2026-12-14 | **Stocks** | [No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…](./stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md) |
