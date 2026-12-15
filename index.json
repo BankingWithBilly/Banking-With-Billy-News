@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-15T19:00:30.641Z",
+  "updatedAt": "2026-12-15T22:00:19.018Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.",
+      "category": "ai",
+      "filePath": "ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md",
+      "publishedAt": "2026-12-15T22:00:12.410Z",
+      "excerpt": "and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years. If that prediction holds, this deal is a down payment on an enormous market. If it doesn't, Cloudflare will have built…"
+    },
     {
       "title": "A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.",
       "category": "markets",
