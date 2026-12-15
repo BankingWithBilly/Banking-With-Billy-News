@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-15T01:00:18.839Z",
+  "updatedAt": "2026-12-15T16:00:28.069Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…",
+      "category": "ai",
+      "filePath": "ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md",
+      "publishedAt": "2026-12-15T16:00:20.943Z",
+      "excerpt": "NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export rules. - Reuters described the move as a major reversal of its China sales strategy.…"
+    },
     {
       "title": "WATCH: Live From Studio 6B | December 14, 2026 <https://t.co/F2Wh8Kkcp8>",
       "category": "markets",
