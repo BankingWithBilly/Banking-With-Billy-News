@@ -4,6 +4,7 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 ## Recent Stories
 
+- **2026-12-16** — [SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…](./2026-12-16-softbank-group-is-trading-at-12-04-up-10-05-as-reports-that-open-614709.md)
 - **2026-12-16** — [SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.](./2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md)
 - **2026-12-15** — [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md)
 - **2026-12-15** — [NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…](./2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md)
