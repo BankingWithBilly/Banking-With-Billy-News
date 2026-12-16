@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-16T01:00:24.435Z",
+  "updatedAt": "2026-12-16T16:00:22.503Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.",
+      "category": "ai",
+      "filePath": "ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md",
+      "publishedAt": "2026-12-16T16:00:15.120Z",
+      "excerpt": "SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying. - Reports that portfolio company OpenAI was preparing for a possible IPO as early as next year,…"
+    },
     {
       "title": "Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live <https://t.co/Um0zhWesd3>",
       "category": "stocks",
