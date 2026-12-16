@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-16T16:00:22.503Z",
+  "updatedAt": "2026-12-16T19:00:18.504Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…",
+      "category": "markets",
+      "filePath": "markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md",
+      "publishedAt": "2026-12-16T19:00:11.312Z",
+      "excerpt": "Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4 2018, when high yield fell 5.9% and the S&P 500 dropped 19.35%, to show the cost…"
+    },
     {
       "title": "SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.",
       "category": "ai",
