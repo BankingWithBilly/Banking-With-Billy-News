@@ -4,6 +4,7 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 ## Recent Stories
 
+- **2026-12-17** — [Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…](./2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md)
 - **2026-12-16** — [SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…](./2026-12-16-softbank-group-is-trading-at-12-04-up-10-05-as-reports-that-open-614709.md)
 - **2026-12-16** — [SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.](./2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md)
 - **2026-12-15** — [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md)
