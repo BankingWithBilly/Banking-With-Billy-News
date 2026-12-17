@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-16T22:00:19.179Z",
+  "updatedAt": "2026-12-17T01:00:31.936Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…",
+      "category": "markets",
+      "filePath": "markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
+      "publishedAt": "2026-12-17T01:00:25.333Z",
+      "excerpt": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally shot last week by an off-duty CBP agent. Here’s where the investigation stands:…"
+    },
     {
       "title": "SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…",
       "category": "ai",
