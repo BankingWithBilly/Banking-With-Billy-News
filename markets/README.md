@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-17** — [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](./2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md)
 - **2026-12-17** — [A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…](./2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md)
 - **2026-12-16** — [Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…](./2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md)
 - **2026-12-15** — [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md)
