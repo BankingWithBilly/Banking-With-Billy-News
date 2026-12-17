@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-17T01:00:31.936Z",
+  "updatedAt": "2026-12-17T16:00:32.739Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.",
+      "category": "banking",
+      "filePath": "banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
+      "publishedAt": "2026-12-17T16:00:17.467Z",
+      "excerpt": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas. • Goldman Sachs reaffirmed Buy and raised its ADR target from $660 to $700. • A broader chip rally also…"
+    },
     {
       "title": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…",
       "category": "markets",
