@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-18 | **Markets** | [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md) |
 | 2026-12-17 | **AI** | [Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…](./ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md) |
 | 2026-12-17 | **Markets** | [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](./markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md) |
 | 2026-12-17 | **Banking** | [TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.](./banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-13 | **Markets** | [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md) |
 | 2026-12-13 | **Markets** | [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](./markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md) |
 | 2026-12-13 | **Markets** | [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](./markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md) |
-| 2026-12-13 | **AI** | [Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…](./ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md) |
 
 ## Sections
 
