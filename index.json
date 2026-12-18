@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-17T22:00:18.202Z",
+  "updatedAt": "2026-12-18T01:00:19.151Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.”",
+      "category": "markets",
+      "filePath": "markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md",
+      "publishedAt": "2026-12-18T01:00:12.174Z",
+      "excerpt": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.” “We have to be a little bit more bold and creative and even a little bit more fearless to save this country.” Download the Fox News app or go to…"
+    },
     {
       "title": "Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…",
       "category": "ai",
