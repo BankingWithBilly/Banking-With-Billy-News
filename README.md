@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-18 | **AI** | [Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to…](./ai/2026-12-18-anthropic-is-trading-at-151-45-up-10-15-ahead-of-its-scheduled-d-644352.md) |
 | 2026-12-18 | **Stocks** | [Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?](./stocks/2026-12-18-why-is-boxabl-inc-bxbl-stock-down-18-38-today-472492.md) |
 | 2026-12-18 | **Economy** | [The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…](./economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md) |
 | 2026-12-18 | **Markets** | [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-14 | **Markets** | [One month since the first Starship catch.](./markets/2026-12-14-one-month-since-the-first-starship-catch-869395.md) |
 | 2026-12-14 | **Stocks** | [No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…](./stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md) |
 | 2026-12-13 | **Markets** | [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](./markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md) |
-| 2026-12-13 | **Markets** | [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md) |
 
 ## Sections
 
