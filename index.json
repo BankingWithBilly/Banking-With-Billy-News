@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-18T01:00:19.151Z",
+  "updatedAt": "2026-12-18T16:00:18.902Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…",
+      "category": "economy",
+      "filePath": "economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md",
+      "publishedAt": "2026-12-18T16:00:11.504Z",
+      "excerpt": "The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above November's 51.5, topping consensus expectations. The upward revision reflected…"
+    },
     {
       "title": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.”",
       "category": "markets",
