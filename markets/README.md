@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-19** — [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](./2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md)
 - **2026-12-18** — [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md)
 - **2026-12-17** — [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](./2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md)
 - **2026-12-17** — [A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…](./2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md)
