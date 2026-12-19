@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-19 | **AI** | [Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…](./ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md) |
 | 2026-12-19 | **Markets** | [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](./markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md) |
 | 2026-12-19 | **Economy** | [Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy <https://t.co/veDJi28BHI>](./economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md) |
 | 2026-12-19 | **AI** | [Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…](./ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-15 | **Markets** | [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md) |
 | 2026-12-15 | **AI** | [NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…](./ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md) |
 | 2026-12-15 | **Markets** | [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md) |
-| 2026-12-14 | **Stocks** | [Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…](./stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md) |
 
 ## Sections
 
