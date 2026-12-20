@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-19T22:00:19.353Z",
+  "updatedAt": "2026-12-20T01:00:29.222Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…",
+      "category": "markets",
+      "filePath": "markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
+      "publishedAt": "2026-12-20T01:00:22.634Z",
+      "excerpt": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report. While the actress reportedly skipped the event…"
+    },
     {
       "title": "Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…",
       "category": "ai",
