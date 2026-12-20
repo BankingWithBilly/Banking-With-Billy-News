@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 16:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 19:00:17 GMT</lastBuildDate>
+    <item>
+      <title>Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:12 GMT</pubDate>
+      <category>Stocks</category>
+      <description>Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He adds that declines in gold, silver and mining stocks may still be unfolding.</description>
+    </item>
     <item>
       <title>Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 16:00:22 GMT</pubDate>
       <category>Markets</category>
       <description>Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&amp;P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions.</description>
-    </item>
-    <item>
-      <title>After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md</guid>
-      <pubDate>Sun, 13 Dec 2026 13:00:18 GMT</pubDate>
-      <category>Markets</category>
-      <description>After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks. Democratic Mayor Brandon Johnson and the Obama Foundation are backing a proposal to rename the 550-acre…</description>
     </item>
   </channel>
 </rss>
