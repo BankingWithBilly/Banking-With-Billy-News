@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-20 | **Stocks** | [Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…](./stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md) |
 | 2026-12-20 | **Markets** | [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md) |
 | 2026-12-20 | **Crypto** | [JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀](./crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md) |
 | 2026-12-20 | **Markets** | [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-16 | **Markets** | [Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…](./markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md) |
 | 2026-12-16 | **AI** | [SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.](./ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md) |
 | 2026-12-16 | **Stocks** | [Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS \| Stock Market Live <https://t.co/Um0zhWesd3>](./stocks/2026-12-16-asia-open-us-23-5-trading-nvidia-hits-2026-low-nasdaq-death-cros-232426.md) |
-| 2026-12-15 | **AI** | [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md) |
 
 ## Sections
 
