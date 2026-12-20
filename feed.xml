@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 19:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 22:00:57 GMT</lastBuildDate>
+    <item>
+      <title>Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md</guid>
+      <pubDate>Sun, 20 Dec 2026 22:00:45 GMT</pubDate>
+      <category>Markets</category>
+      <description>Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track…</description>
+    </item>
     <item>
       <title>Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Sun, 13 Dec 2026 19:00:20 GMT</pubDate>
       <category>Markets</category>
       <description>Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets. &lt;https://t.co/2B08kDK9Rb&gt;</description>
-    </item>
-    <item>
-      <title>Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&amp;P 500 is…</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md</guid>
-      <pubDate>Sun, 13 Dec 2026 16:00:22 GMT</pubDate>
-      <category>Markets</category>
-      <description>Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&amp;P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions.</description>
     </item>
   </channel>
 </rss>
