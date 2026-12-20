@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-20** — [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md)
 - **2026-12-20** — [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md)
 - **2026-12-19** — [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](./2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md)
 - **2026-12-18** — [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md)
