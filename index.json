@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-20T19:00:18.710Z",
+  "updatedAt": "2026-12-20T22:00:59.553Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…",
+      "category": "markets",
+      "filePath": "markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
+      "publishedAt": "2026-12-20T22:00:45.676Z",
+      "excerpt": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track…"
+    },
     {
       "title": "Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…",
       "category": "stocks",
