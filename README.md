@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-20 | **Markets** | [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md) |
 | 2026-12-20 | **Crypto** | [JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀](./crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md) |
 | 2026-12-20 | **Markets** | [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md) |
 | 2026-12-19 | **AI** | [Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…](./ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-16 | **AI** | [SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.](./ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md) |
 | 2026-12-16 | **Stocks** | [Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS \| Stock Market Live <https://t.co/Um0zhWesd3>](./stocks/2026-12-16-asia-open-us-23-5-trading-nvidia-hits-2026-low-nasdaq-death-cros-232426.md) |
 | 2026-12-15 | **AI** | [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md) |
-| 2026-12-15 | **Markets** | [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md) |
 
 ## Sections
 
