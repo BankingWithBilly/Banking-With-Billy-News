@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 13:00:27 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 16:00:24 GMT</lastBuildDate>
+    <item>
+      <title>🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:18 GMT</pubDate>
+      <category>AI</category>
+      <description>🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT! 📉 DOWN 11.5% IN JUST THE FIRST TWO HOURS OF TRADING TODAY.</description>
+    </item>
     <item>
       <title>Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Mon, 14 Dec 2026 19:00:17 GMT</pubDate>
       <category>Markets</category>
       <description>One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → &lt;https://t.co/nMgQ5gsI4K&gt;…</description>
-    </item>
-    <item>
-      <title>No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md</guid>
-      <pubDate>Mon, 14 Dec 2026 01:00:21 GMT</pubDate>
-      <category>Stocks</category>
-      <description>No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and earnings estimates, as BHP reports financially on a half-year basis. Shares closed…</description>
     </item>
   </channel>
 </rss>
