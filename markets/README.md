@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-21** — [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading <https://t.co/yA32XMvBCu>](./2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md)
 - **2026-12-20** — [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md)
 - **2026-12-20** — [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md)
 - **2026-12-20** — [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md)
