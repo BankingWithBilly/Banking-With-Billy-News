@@ -4,6 +4,7 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 ## Recent Stories
 
+- **2026-12-21** — [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md)
 - **2026-12-21** — [🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!](./2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md)
 - **2026-12-19** — [Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…](./2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md)
 - **2026-12-19** — [Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…](./2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md)
