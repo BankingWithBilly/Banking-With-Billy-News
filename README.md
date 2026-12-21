@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-21 | **Stocks** | [Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…](./stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md) |
 | 2026-12-21 | **Markets** | [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading <https://t.co/yA32XMvBCu>](./markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md) |
 | 2026-12-20 | **Markets** | [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md) |
 | 2026-12-20 | **Stocks** | [Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…](./stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-17 | **Banking** | [TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.](./banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md) |
 | 2026-12-17 | **Markets** | [A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…](./markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md) |
 | 2026-12-16 | **AI** | [SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…](./ai/2026-12-16-softbank-group-is-trading-at-12-04-up-10-05-as-reports-that-open-614709.md) |
-| 2026-12-16 | **Markets** | [Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…](./markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md) |
 
 ## Sections
 
