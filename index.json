@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-20T22:00:59.553Z",
+  "updatedAt": "2026-12-21T01:00:19.543Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading <https://t.co/yA32XMvBCu>",
+      "category": "markets",
+      "filePath": "markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
+      "publishedAt": "2026-12-21T01:00:12.747Z",
+      "excerpt": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading <https://t.co/yA32XMvBCu>"
+    },
     {
       "title": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…",
       "category": "markets",
