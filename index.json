@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-21T16:00:26.002Z",
+  "updatedAt": "2026-12-21T19:00:18.365Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.",
+      "category": "ai",
+      "filePath": "ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
+      "publishedAt": "2026-12-21T19:00:11.459Z",
+      "excerpt": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion. • Its December 21 Nasdaq-100 debut followed a sharp pre-inclusion rally, including…"
+    },
     {
       "title": "🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!",
       "category": "ai",
