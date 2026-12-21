@@ -4,6 +4,7 @@ Individual equities, earnings, price action, technical setups, and stock reports
 
 ## Recent Stories
 
+- **2026-12-21** — [Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…](./2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md)
 - **2026-12-20** — [Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…](./2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md)
 - **2026-12-18** — [Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?](./2026-12-18-why-is-boxabl-inc-bxbl-stock-down-18-38-today-472492.md)
 - **2026-12-16** — [Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS \| Stock Market Live <https://t.co/Um0zhWesd3>](./2026-12-16-asia-open-us-23-5-trading-nvidia-hits-2026-low-nasdaq-death-cros-232426.md)
