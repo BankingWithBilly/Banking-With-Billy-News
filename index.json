@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-24T16:00:25.710Z",
+  "updatedAt": "2026-12-24T19:00:17.389Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN",
+      "category": "markets",
+      "filePath": "markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
+      "publishedAt": "2026-12-24T19:00:10.274Z",
+      "excerpt": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…"
+    },
     {
       "title": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…",
       "category": "ai",
@@ -316,14 +324,6 @@
       "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md",
       "publishedAt": "2026-12-13T01:00:14.122Z",
       "excerpt": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8% YoY), with shares around $97.18 well below the $224.33 average target.…"
-    },
-    {
-      "title": "Do you believe in income fairies?",
-      "category": "markets",
-      "filePath": "markets/2026-12-12-do-you-believe-in-income-fairies-761641.md",
-      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-12-do-you-believe-in-income-fairies-761641.md",
-      "publishedAt": "2026-12-12T22:00:15.148Z",
-      "excerpt": "Do you believe in income fairies? [▻](https://video.twimg.com/amplify_video/2131070519659171840/vid/avc1/1080x1920/9aX2IgWQTaEpotah.mp4)"
     }
   ]
 }
