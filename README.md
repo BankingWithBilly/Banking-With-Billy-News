@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-24 | **AI** | [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](./ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md) |
 | 2026-12-24 | **AI** | [Asia OPEN \| AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally \| US 23/5 Trading <https://t.co/2NKiG1FF0y>](./ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md) |
 | 2026-12-21 | **AI** | [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md) |
 | 2026-12-21 | **AI** | [🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!](./ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-18 | **Economy** | [The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…](./economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md) |
 | 2026-12-18 | **Markets** | [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md) |
 | 2026-12-17 | **AI** | [Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…](./ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md) |
-| 2026-12-17 | **Markets** | [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](./markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md) |
 
 ## Sections
 
