@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 16:00:23 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:00:15 GMT</lastBuildDate>
+    <item>
+      <title>TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:10 GMT</pubDate>
+      <category>Markets</category>
+      <description>TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…</description>
+    </item>
     <item>
       <title>U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 19:00:23 GMT</pubDate>
       <category>Markets</category>
       <description>A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family. Lesley Taylor casually sings as she helps herself to money from the 80-year-old’s wallet. Her expression…</description>
-    </item>
-    <item>
-      <title>NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md</guid>
-      <pubDate>Tue, 15 Dec 2026 16:00:20 GMT</pubDate>
-      <category>AI</category>
-      <description>NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export rules. - Reuters described the move as a major reversal of its China sales strategy.…</description>
     </item>
   </channel>
 </rss>
