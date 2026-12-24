@@ -4,6 +4,7 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 ## Recent Stories
 
+- **2026-12-24** — [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](./2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md)
 - **2026-12-24** — [Asia OPEN \| AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally \| US 23/5 Trading <https://t.co/2NKiG1FF0y>](./2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md)
 - **2026-12-21** — [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md)
 - **2026-12-21** — [🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!](./2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md)
