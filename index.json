@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-24T01:00:28.413Z",
+  "updatedAt": "2026-12-24T16:00:25.710Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…",
+      "category": "ai",
+      "filePath": "ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
+      "publishedAt": "2026-12-24T16:00:18.073Z",
+      "excerpt": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with…"
+    },
     {
       "title": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading <https://t.co/2NKiG1FF0y>",
       "category": "ai",
@@ -316,14 +324,6 @@
       "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-12-do-you-believe-in-income-fairies-761641.md",
       "publishedAt": "2026-12-12T22:00:15.148Z",
       "excerpt": "Do you believe in income fairies? [▻](https://video.twimg.com/amplify_video/2131070519659171840/vid/avc1/1080x1920/9aX2IgWQTaEpotah.mp4)"
-    },
-    {
-      "title": "🚨 TRUMP MEDIA MOVES 300 BTC WORTH $14.2M TO BINANCE IN 24 HOURS!",
-      "category": "crypto",
-      "filePath": "crypto/2026-12-12-trump-media-moves-300-btc-worth-14-2m-to-binance-in-24-hours-153617.md",
-      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-12-trump-media-moves-300-btc-worth-14-2m-to-binance-in-24-hours-153617.md",
-      "publishedAt": "2026-12-12T19:00:05.603Z",
-      "excerpt": "🚨 TRUMP MEDIA MOVES 300 BTC WORTH $14.2M TO BINANCE IN 24 HOURS! POTENTIAL SELLING PRESSURE?"
     }
   ]
 }
