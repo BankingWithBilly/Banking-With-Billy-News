@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 01:00:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 16:00:23 GMT</lastBuildDate>
+    <item>
+      <title>U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md</guid>
+      <pubDate>Thu, 24 Dec 2026 16:00:18 GMT</pubDate>
+      <category>AI</category>
+      <description>U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with…</description>
+    </item>
     <item>
       <title>Asia OPEN | AI Stocks Bounce Back! Nvidia&apos;s Trump Test &amp; Christmas Eve Rally | US 23/5 Trading &lt;https://t.co/2NKiG1FF0y&gt;</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 16:00:20 GMT</pubDate>
       <category>AI</category>
       <description>NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export rules. - Reuters described the move as a major reversal of its China sales strategy.…</description>
-    </item>
-    <item>
-      <title>WATCH: Live From Studio 6B | December 14, 2026 &lt;https://t.co/F2Wh8Kkcp8&gt;</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md</guid>
-      <pubDate>Tue, 15 Dec 2026 01:00:12 GMT</pubDate>
-      <category>Markets</category>
-      <description>WATCH: Live From Studio 6B | December 14, 2026 &lt;https://t.co/F2Wh8Kkcp8&gt;</description>
     </item>
   </channel>
 </rss>
