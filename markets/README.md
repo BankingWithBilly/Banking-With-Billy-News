@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-24** — [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](./2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md)
 - **2026-12-21** — [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading <https://t.co/yA32XMvBCu>](./2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md)
 - **2026-12-20** — [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md)
 - **2026-12-20** — [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md)
@@ -20,7 +21,6 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 - **2026-12-13** — [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md)
 - **2026-12-13** — [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](./2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md)
 - **2026-12-13** — [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](./2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md)
-- **2026-12-12** — [Do you believe in income fairies?](./2026-12-12-do-you-believe-in-income-fairies-761641.md)
 
 ---
 [Back to Banking With Billy News](../README.md) · [RSS Feed](../feed.xml) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)
