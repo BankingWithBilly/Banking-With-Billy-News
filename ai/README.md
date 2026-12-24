@@ -4,6 +4,7 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 ## Recent Stories
 
+- **2026-12-24** — [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](./2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md)
 - **2026-12-24** — [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](./2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md)
 - **2026-12-24** — [Asia OPEN \| AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally \| US 23/5 Trading <https://t.co/2NKiG1FF0y>](./2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md)
 - **2026-12-21** — [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md)
@@ -16,7 +17,6 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 - **2026-12-16** — [SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.](./2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md)
 - **2026-12-15** — [and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.](./2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md)
 - **2026-12-15** — [NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…](./2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md)
-- **2026-12-13** — [Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…](./2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md)
 
 ---
 [Back to Banking With Billy News](../README.md) · [RSS Feed](../feed.xml) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)
