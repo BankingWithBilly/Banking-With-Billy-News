@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 19:00:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 01:00:26 GMT</lastBuildDate>
+    <item>
+      <title>Asia OPEN | AI Stocks Bounce Back! Nvidia&apos;s Trump Test &amp; Christmas Eve Rally | US 23/5 Trading &lt;https://t.co/2NKiG1FF0y&gt;</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md</guid>
+      <pubDate>Thu, 24 Dec 2026 01:00:21 GMT</pubDate>
+      <category>AI</category>
+      <description>Asia OPEN | AI Stocks Bounce Back! Nvidia&apos;s Trump Test &amp; Christmas Eve Rally | US 23/5 Trading &lt;https://t.co/2NKiG1FF0y&gt;</description>
+    </item>
     <item>
       <title>Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Tue, 15 Dec 2026 01:00:12 GMT</pubDate>
       <category>Markets</category>
       <description>WATCH: Live From Studio 6B | December 14, 2026 &lt;https://t.co/F2Wh8Kkcp8&gt;</description>
-    </item>
-    <item>
-      <title>Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md</guid>
-      <pubDate>Mon, 14 Dec 2026 22:00:16 GMT</pubDate>
-      <category>Stocks</category>
-      <description>Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary endpoint for reducing recurrent stroke. - Results showed a numerical reduction, but…</description>
     </item>
   </channel>
 </rss>
