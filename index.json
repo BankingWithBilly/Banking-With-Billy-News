@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-24T22:00:19.157Z",
+  "updatedAt": "2026-12-25T22:00:17.905Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…",
+      "category": "crypto",
+      "filePath": "crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
+      "publishedAt": "2026-12-25T22:00:10.681Z",
+      "excerpt": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions,…"
+    },
     {
       "title": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.",
       "category": "ai",
@@ -316,14 +324,6 @@
       "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
       "publishedAt": "2026-12-13T16:00:22.146Z",
       "excerpt": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions."
-    },
-    {
-      "title": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.",
-      "category": "markets",
-      "filePath": "markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
-      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
-      "publishedAt": "2026-12-13T13:00:18.642Z",
-      "excerpt": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks. Democratic Mayor Brandon Johnson and the Obama Foundation are backing a proposal to rename the 550-acre…"
     }
   ]
 }
