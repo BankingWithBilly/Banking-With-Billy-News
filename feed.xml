@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 22:00:17 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:00:15 GMT</lastBuildDate>
+    <item>
+      <title>U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md</guid>
+      <pubDate>Fri, 25 Dec 2026 22:00:10 GMT</pubDate>
+      <category>Crypto</category>
+      <description>U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions,…</description>
+    </item>
     <item>
       <title>🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 01:00:17 GMT</pubDate>
       <category>Stocks</category>
       <description>Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live &lt;https://t.co/Um0zhWesd3&gt;</description>
-    </item>
-    <item>
-      <title>and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md</guid>
-      <pubDate>Tue, 15 Dec 2026 22:00:12 GMT</pubDate>
-      <category>AI</category>
-      <description>and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years. If that prediction holds, this deal is a down payment on an enormous market. If it doesn&apos;t, Cloudflare will have built…</description>
     </item>
   </channel>
 </rss>
