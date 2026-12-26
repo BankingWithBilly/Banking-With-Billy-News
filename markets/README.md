@@ -4,6 +4,7 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 ## Recent Stories
 
+- **2026-12-26** — [Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…](./2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md)
 - **2026-12-26** — [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](./2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md)
 - **2026-12-24** — [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](./2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md)
 - **2026-12-21** — [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading <https://t.co/yA32XMvBCu>](./2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md)
@@ -18,8 +19,6 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 - **2026-12-15** — [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md)
 - **2026-12-15** — [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md)
 - **2026-12-14** — [One month since the first Starship catch.](./2026-12-14-one-month-since-the-first-starship-catch-869395.md)
-- **2026-12-13** — [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](./2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md)
-- **2026-12-13** — [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](./2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md)
 
 ---
 [Back to Banking With Billy News](../README.md) · [RSS Feed](../feed.xml) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)
