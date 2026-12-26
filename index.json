@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-25T22:00:17.905Z",
+  "updatedAt": "2026-12-26T01:00:20.378Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want",
+      "category": "markets",
+      "filePath": "markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
+      "publishedAt": "2026-12-26T01:00:13.088Z",
+      "excerpt": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want [📷](https://pbs.twimg.com/media/HabS40aWwAA8WH_.jpg) [📷](https://pbs.twimg.com/media/HabS40XWEAATXL8.jpg)"
+    },
     {
       "title": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…",
       "category": "crypto",
@@ -316,14 +324,6 @@
       "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
       "publishedAt": "2026-12-13T19:00:20.268Z",
       "excerpt": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets. <https://t.co/2B08kDK9Rb>"
-    },
-    {
-      "title": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…",
-      "category": "markets",
-      "filePath": "markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
-      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
-      "publishedAt": "2026-12-13T16:00:22.146Z",
-      "excerpt": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions."
     }
   ]
 }
