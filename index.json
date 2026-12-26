@@ -1,10 +1,18 @@
 {
   "name": "Banking With Billy News",
-  "updatedAt": "2026-12-26T01:00:20.378Z",
+  "updatedAt": "2026-12-26T13:00:19.580Z",
   "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
   "website": "https://bankingwithbilly.com",
   "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
   "articles": [
+    {
+      "title": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…",
+      "category": "economy",
+      "filePath": "economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
+      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
+      "publishedAt": "2026-12-26T13:00:13.091Z",
+      "excerpt": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump."
+    },
     {
       "title": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want",
       "category": "markets",
@@ -316,14 +324,6 @@
       "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md",
       "publishedAt": "2026-12-13T22:00:20.716Z",
       "excerpt": "A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in Attleboro on Saturday.…"
-    },
-    {
-      "title": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…",
-      "category": "markets",
-      "filePath": "markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
-      "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
-      "publishedAt": "2026-12-13T19:00:20.268Z",
-      "excerpt": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets. <https://t.co/2B08kDK9Rb>"
     }
   ]
 }
