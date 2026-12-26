@@ -6,7 +6,15 @@
     <atom:link href="https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml" rel="self" type="application/rss+xml" />
     <description>Daily news and market coverage from Banking With Billy — Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:00:18 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:00:17 GMT</lastBuildDate>
+    <item>
+      <title>Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…</title>
+      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md</link>
+      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md</guid>
+      <pubDate>Sat, 26 Dec 2026 13:00:13 GMT</pubDate>
+      <category>Economy</category>
+      <description>Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.</description>
+    </item>
     <item>
       <title>𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want</title>
       <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md</link>
@@ -238,14 +246,6 @@
       <pubDate>Wed, 16 Dec 2026 19:00:11 GMT</pubDate>
       <category>Markets</category>
       <description>Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4 2018, when high yield fell 5.9% and the S&amp;P 500 dropped 19.35%, to show the cost…</description>
-    </item>
-    <item>
-      <title>SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.</title>
-      <link>https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md</link>
-      <guid isPermaLink="true">https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:15 GMT</pubDate>
-      <category>AI</category>
-      <description>SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying. - Reports that portfolio company OpenAI was preparing for a possible IPO as early as next year,…</description>
     </item>
   </channel>
 </rss>
