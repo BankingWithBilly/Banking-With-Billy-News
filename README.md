@@ -8,6 +8,7 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 
 | Date | Desk | Story |
 | --- | --- | --- |
+| 2026-12-26 | **Economy** | [Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…](./economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md) |
 | 2026-12-26 | **Markets** | [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](./markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md) |
 | 2026-12-25 | **Crypto** | [U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…](./crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md) |
 | 2026-12-24 | **AI** | [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](./ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md) |
@@ -27,7 +28,6 @@ What Banking With Billy reports — published as open, searchable Markdown artic
 | 2026-12-19 | **Markets** | [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](./markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md) |
 | 2026-12-19 | **Economy** | [Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy <https://t.co/veDJi28BHI>](./economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md) |
 | 2026-12-19 | **AI** | [Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…](./ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md) |
-| 2026-12-18 | **AI** | [Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to…](./ai/2026-12-18-anthropic-is-trading-at-151-45-up-10-15-ahead-of-its-scheduled-d-644352.md) |
 
 ## Sections
 
