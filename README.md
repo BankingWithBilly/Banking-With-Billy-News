@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-59 articles · last updated 2026-12-27 20:15 UTC
+63 articles · last updated 2026-12-27 21:11 UTC
 
 </div>
 
 ## Top story
-### [Trump speaks out on potential US military operation in Cuba](./markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md)
-President Trump said Cuba is building missiles and drones across the country and called it "an opportunity to free Cuba," according to @TreyYingst following a phone call with the President. At least a dozen US Air Force refueling planes have moved into Florida and a US Navy ship sits 7 miles off Eastern Cuba.
+### [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md)
+Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-27 21:00 | 🏛️ Economy | [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](./economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md) |
+| 12-27 21:00 | 📈 Markets | [Avengers: Doomsday leads Christmas box office with $118M](./markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md) |
+| 12-27 21:00 | 🏛️ Economy | [Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation](./economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md) |
+| 12-27 20:07 | 📈 Markets | [Trump speaks out on potential US military operation in Cuba](./markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md) |
 | 12-27 20:06 | 🤖 AI | [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](./ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md) |
 | 12-27 20:02 | 🏛️ Economy | [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](./economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md) |
 | 12-27 19:56 | 🪙 Crypto | [Adam Livingston Challenges View That Bitcoin Is Too Risky](./crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md) |
@@ -38,19 +42,15 @@ President Trump said Cuba is building missiles and drones across the country and
 | 12-21 13:00 | 🏢 Stocks | [Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…](./stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md) |
 | 12-21 01:00 | 📈 Markets | [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading](./markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md) |
 | 12-20 22:00 | 📈 Markets | [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md) |
-| 12-20 19:00 | 🏢 Stocks | [Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…](./stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md) |
-| 12-20 16:00 | 📈 Markets | [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md) |
-| 12-20 13:00 | 🪙 Crypto | [JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀](./crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md) |
-| 12-20 01:00 | 📈 Markets | [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 21 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 22 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 4 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 7 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 15 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 1 | 2026-12-17 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

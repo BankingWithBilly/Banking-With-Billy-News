@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Most EU countries spend larger GDP share on health than before COVID-19](../economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md)
+<sub>2026-12-27 21:00 UTC</sub>
+
+Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.
+
+### [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](../economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md)
+<sub>2026-12-27 21:00 UTC</sub>
+
+In 35 rich countries, a typical 15-year-old now reads no better than a 14-year-old did a decade ago, according to the source post. The post calls the trend a slow-motion disaster and says it explains what must be done to stop it.
+
+### [Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation](../economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md)
+<sub>2026-12-27 21:00 UTC</sub>
+
+Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post.
+
 ### [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](../economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md)
 <sub>2026-12-27 20:02 UTC</sub>
 

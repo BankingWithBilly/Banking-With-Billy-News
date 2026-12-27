@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Avengers: Doomsday leads Christmas box office with $118M](../markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md)
+<sub>2026-12-27 21:00 UTC</sub>
+
+Marvel's 'Avengers: Doomsday' earned $118 million in North America over Christmas weekend and passed $1.5 billion worldwide, according to industry estimates Sunday.
+
 ### [Trump speaks out on potential US military operation in Cuba](../markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md)
 <sub>2026-12-27 20:07 UTC</sub>
 

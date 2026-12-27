@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T20:15:10.861Z",
+ "updatedAt": "2026-12-27T21:11:39.374Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586851392339968050",
+   "path": "economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
+   "title": "Most EU countries spend larger GDP share on health than before COVID-19",
+   "summary": "Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.",
+   "desk": "economy",
+   "date": "2026-12-27T21:00:54.207Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/nPNq4GXQjw"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md"
+  },
+  {
+   "id": "1586851388099535091",
+   "path": "economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md",
+   "title": "15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago",
+   "summary": "In 35 rich countries, a typical 15-year-old now reads no better than a 14-year-old did a decade ago, according to the source post. The post calls the trend a slow-motion disaster and says it explains what must be done to stop it.",
+   "desk": "economy",
+   "date": "2026-12-27T21:00:53.196Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/dDkrLSVDsC"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md"
+  },
+  {
+   "id": "1586851371200684052",
+   "path": "markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md",
+   "title": "Avengers: Doomsday leads Christmas box office with $118M",
+   "summary": "Marvel's 'Avengers: Doomsday' earned $118 million in North America over Christmas weekend and passed $1.5 billion worldwide, according to industry estimates Sunday.",
+   "desk": "markets",
+   "date": "2026-12-27T21:00:49.167Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/TfoRgYNpao"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md"
+  },
+  {
+   "id": "1586851366595334154",
+   "path": "economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
+   "title": "Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation",
+   "summary": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post.",
+   "desk": "economy",
+   "date": "2026-12-27T21:00:48.069Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md"
+  },
   {
    "id": "1586838023621054484",
    "path": "markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md",
