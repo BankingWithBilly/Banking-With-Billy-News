@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Allegedly ChatGPT-hallucinated complaint triggers journal review](../ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md)
+<sub>2026-12-27 21:11 UTC</sub>
+
+An allegedly ChatGPT-hallucinated investor complaint helped trigger a journal review, raising concern that AI is now being used to police AI. Kevin McKernan called it a “circular loop of confusion,” as debate over AI uncertainty spills into bitcoin commentary.
+
 ### [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](../ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md)
 <sub>2026-12-27 20:06 UTC</sub>
 

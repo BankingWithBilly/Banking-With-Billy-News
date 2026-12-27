@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](../economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md)
+<sub>2026-12-27 21:09 UTC</sub>
+
+Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall.
+
 ### [Most EU countries spend larger GDP share on health than before COVID-19](../economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md)
 <sub>2026-12-27 21:00 UTC</sub>
 
@@ -16,6 +21,11 @@ In 35 rich countries, a typical 15-year-old now reads no better than a 14-year-o
 <sub>2026-12-27 21:00 UTC</sub>
 
 Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post.
+
+### [Trump says he will ban US-to-Somalia remittances via executive order](../economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md)
+<sub>2026-12-27 21:00 UTC</sub>
+
+Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns.
 
 ### [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](../economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md)
 <sub>2026-12-27 20:02 UTC</sub>

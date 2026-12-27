@@ -1,8 +1,47 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T21:11:39.374Z",
+ "updatedAt": "2026-12-27T21:18:38.117Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586854631416275087",
+   "path": "markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
+   "title": "Trump says U.S. has chance to free Cuba, cites drones and missiles",
+   "summary": "President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action.",
+   "desk": "markets",
+   "date": "2026-12-27T21:13:46.463Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md"
+  },
+  {
+   "id": "1586854129492426807",
+   "path": "ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
+   "title": "Allegedly ChatGPT-hallucinated complaint triggers journal review",
+   "summary": "An allegedly ChatGPT-hallucinated investor complaint helped trigger a journal review, raising concern that AI is now being used to police AI. Kevin McKernan called it a “circular loop of confusion,” as debate over AI uncertainty spills into bitcoin commentary.",
+   "desk": "ai",
+   "date": "2026-12-27T21:11:46.795Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md"
+  },
+  {
+   "id": "1586853624150098031",
+   "path": "economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
+   "title": "Surveillance Footage Shows Panic at New Jersey Mall After Gunfire",
+   "summary": "Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall.",
+   "desk": "economy",
+   "date": "2026-12-27T21:09:46.312Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md"
+  },
   {
    "id": "1586851392339968050",
    "path": "economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
@@ -60,6 +99,19 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md"
+  },
+  {
+   "id": "1586851360286973975",
+   "path": "economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
+   "title": "Trump says he will ban US-to-Somalia remittances via executive order",
+   "summary": "Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns.",
+   "desk": "economy",
+   "date": "2026-12-27T21:00:46.565Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md"
   },
   {
    "id": "1586838023621054484",

@@ -5,21 +5,25 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-63 articles · last updated 2026-12-27 21:11 UTC
+67 articles · last updated 2026-12-27 21:18 UTC
 
 </div>
 
 ## Top story
-### [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md)
-Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.
+### [Trump says U.S. has chance to free Cuba, cites drones and missiles](./markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md)
+President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-27 21:11 | 🤖 AI | [Allegedly ChatGPT-hallucinated complaint triggers journal review](./ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md) |
+| 12-27 21:09 | 🏛️ Economy | [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](./economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md) |
+| 12-27 21:00 | 🏛️ Economy | [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md) |
 | 12-27 21:00 | 🏛️ Economy | [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](./economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md) |
 | 12-27 21:00 | 📈 Markets | [Avengers: Doomsday leads Christmas box office with $118M](./markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md) |
 | 12-27 21:00 | 🏛️ Economy | [Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation](./economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md) |
+| 12-27 21:00 | 🏛️ Economy | [Trump says he will ban US-to-Somalia remittances via executive order](./economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md) |
 | 12-27 20:07 | 📈 Markets | [Trump speaks out on potential US military operation in Cuba](./markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md) |
 | 12-27 20:06 | 🤖 AI | [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](./ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md) |
 | 12-27 20:02 | 🏛️ Economy | [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](./economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md) |
@@ -38,20 +42,16 @@ Most EU countries now spend a larger share of GDP on health than before COVID-19
 | 12-24 16:00 | 🤖 AI | [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](./ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md) |
 | 12-24 01:00 | 🤖 AI | [Asia OPEN \| AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally \| US 23/5 Trading](./ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md) |
 | 12-21 19:00 | 🤖 AI | [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md) |
-| 12-21 16:00 | 🤖 AI | [🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!](./ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md) |
-| 12-21 13:00 | 🏢 Stocks | [Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…](./stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md) |
-| 12-21 01:00 | 📈 Markets | [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading](./markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md) |
-| 12-20 22:00 | 📈 Markets | [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 22 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 23 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 7 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 15 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 9 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 16 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 1 | 2026-12-17 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 1 | 2026-12-27 | High-priority developing stories and rapid market alerts. |

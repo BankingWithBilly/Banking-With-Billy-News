@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Trump says U.S. has chance to free Cuba, cites drones and missiles](../markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md)
+<sub>2026-12-27 21:13 UTC</sub>
+
+President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action.
+
 ### [Avengers: Doomsday leads Christmas box office with $118M](../markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md)
 <sub>2026-12-27 21:00 UTC</sub>
 

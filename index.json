@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T21:11:39.374Z",
+ "updatedAt": "2026-12-27T21:18:38.117Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trump says U.S. has chance to free Cuba, cites drones and missiles",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
+   "publishedAt": "2026-12-27T21:13:46.463Z",
+   "excerpt": "President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action."
+  },
+  {
+   "title": "Allegedly ChatGPT-hallucinated complaint triggers journal review",
+   "category": "ai",
+   "filePath": "ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
+   "publishedAt": "2026-12-27T21:11:46.795Z",
+   "excerpt": "An allegedly ChatGPT-hallucinated investor complaint helped trigger a journal review, raising concern that AI is now being used to police AI. Kevin McKernan called it a “circular loop of confusion,” as debate over AI uncertainty spills into bitcoin commentary."
+  },
+  {
+   "title": "Surveillance Footage Shows Panic at New Jersey Mall After Gunfire",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
+   "publishedAt": "2026-12-27T21:09:46.312Z",
+   "excerpt": "Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall."
+  },
   {
    "title": "Most EU countries spend larger GDP share on health than before COVID-19",
    "category": "economy",
@@ -36,6 +60,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
    "publishedAt": "2026-12-27T21:00:48.069Z",
    "excerpt": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post."
+  },
+  {
+   "title": "Trump says he will ban US-to-Somalia remittances via executive order",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
+   "publishedAt": "2026-12-27T21:00:46.565Z",
+   "excerpt": "Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns."
   },
   {
    "title": "Trump speaks out on potential US military operation in Cuba",
