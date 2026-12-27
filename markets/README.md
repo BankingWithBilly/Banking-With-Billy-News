@@ -7,10 +7,20 @@ Broad market indices, sector rotation, futures, bonds, and global market moves.
 
 US stock and bond markets are closed on Friday, Jan 1, for New Year's Day. The post also highlighted a chip export bill deadline and the Santa Claus Rally window.
 
+### [US Stock Futures Fall at Open Amid US-Cuba Tensions](../markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md)
+<sub>2026-12-27 23:34 UTC</sub>
+
+US stock market futures fell at the open as investors reacted to rising US-Cuba tensions. Major equity futures declined while VIX futures rose.
+
 ### [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](../markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md)
 <sub>2026-12-27 23:26 UTC</sub>
 
 Brian Shannon flagged a weekly video note covering stock market, Bitcoin and GLD analysis for the week ending Dec. 24. The note lists focus tickers including SPY, QQQ, IWM, SMH, XBI, MU, NVDA, ANF and TLT.
+
+### [Futures point lower after Christmas break; chip bill and Iran tanker reports in focus](../markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md)
+<sub>2026-12-27 23:14 UTC</sub>
+
+Futures reopened after the Christmas break with modest declines, led by the Nasdaq, while traders also weighed Trump's stance on a chip export bill and reports of mines near the Strait of Hormuz.
 
 ### [Post flags semiconductor volatility and geopolitical uncertainty](../markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md)
 <sub>2026-12-27 22:55 UTC</sub>

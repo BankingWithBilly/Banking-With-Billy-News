@@ -1,6 +1,6 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T23:46:59.938Z",
+ "updatedAt": "2026-12-27T23:55:22.533Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
@@ -38,6 +38,14 @@
    "excerpt": "According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%."
   },
   {
+   "title": "US Stock Futures Fall at Open Amid US-Cuba Tensions",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
+   "publishedAt": "2026-12-27T23:34:53.040Z",
+   "excerpt": "US stock market futures fell at the open as investors reacted to rising US-Cuba tensions. Major equity futures declined while VIX futures rose."
+  },
+  {
    "title": "Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable",
    "category": "economy",
    "filePath": "economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",
@@ -68,6 +76,30 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
    "publishedAt": "2026-12-27T23:26:50.983Z",
    "excerpt": "Brian Shannon flagged a weekly video note covering stock market, Bitcoin and GLD analysis for the week ending Dec. 24. The note lists focus tickers including SPY, QQQ, IWM, SMH, XBI, MU, NVDA, ANF and TLT."
+  },
+  {
+   "title": "Serbia election key moment for student-backed protest movement",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
+   "publishedAt": "2026-12-27T23:15:51.112Z",
+   "excerpt": "Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial."
+  },
+  {
+   "title": "Futures point lower after Christmas break; chip bill and Iran tanker reports in focus",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
+   "publishedAt": "2026-12-27T23:14:51.928Z",
+   "excerpt": "Futures reopened after the Christmas break with modest declines, led by the Nasdaq, while traders also weighed Trump's stance on a chip export bill and reports of mines near the Strait of Hormuz."
+  },
+  {
+   "title": "Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
+   "publishedAt": "2026-12-27T23:12:50.727Z",
+   "excerpt": "Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years."
   },
   {
    "title": "Trump Vows Not to Sign AI Chip Export Restriction Bill",

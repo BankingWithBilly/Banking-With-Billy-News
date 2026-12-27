@@ -5,7 +5,7 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-83 articles · last updated 2026-12-27 23:46 UTC
+87 articles · last updated 2026-12-27 23:55 UTC
 
 </div>
 
@@ -20,10 +20,14 @@ A suspected drunk driver was rescued by firefighters after her car went into a l
 | 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
 | 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
 | 12-27 23:36 | 🏛️ Economy | [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](./economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md) |
+| 12-27 23:34 | 📈 Markets | [US Stock Futures Fall at Open Amid US-Cuba Tensions](./markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md) |
 | 12-27 23:30 | 🏛️ Economy | [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](./economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md) |
 | 12-27 23:30 | 🏛️ Economy | [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](./economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md) |
 | 12-27 23:26 | 🤖 AI | [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](./ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md) |
 | 12-27 23:26 | 📈 Markets | [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](./markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md) |
+| 12-27 23:15 | 🏛️ Economy | [Serbia election key moment for student-backed protest movement](./economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md) |
+| 12-27 23:14 | 📈 Markets | [Futures point lower after Christmas break; chip bill and Iran tanker reports in focus](./markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md) |
+| 12-27 23:12 | 🏛️ Economy | [Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs](./economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md) |
 | 12-27 23:03 | 🏛️ Economy | [Trump Vows Not to Sign AI Chip Export Restriction Bill](./economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md) |
 | 12-27 23:00 | 🏛️ Economy | [Radomir Saicic projected to win Serbia presidential election](./economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md) |
 | 12-27 23:00 | 🏛️ Economy | [America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks](./economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md) |
@@ -38,23 +42,19 @@ A suspected drunk driver was rescued by firefighters after her car went into a l
 | 12-27 21:00 | 🏛️ Economy | [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md) |
 | 12-27 21:00 | 🏛️ Economy | [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](./economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md) |
 | 12-27 21:00 | 📈 Markets | [Avengers: Doomsday leads Christmas box office with $118M](./markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md) |
-| 12-27 21:00 | 🏛️ Economy | [Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation](./economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md) |
-| 12-27 21:00 | 🏛️ Economy | [Trump says he will ban US-to-Somalia remittances via executive order](./economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md) |
-| 12-27 20:07 | 📈 Markets | [Trump speaks out on potential US military operation in Cuba](./markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md) |
-| 12-27 20:06 | 🤖 AI | [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](./ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 28 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 30 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 17 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 19 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 18 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 1 | 2026-12-27 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 2 | 2026-12-27 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

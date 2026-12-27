@@ -1,6 +1,6 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T23:46:59.938Z",
+ "updatedAt": "2026-12-27T23:55:22.533Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
   {
@@ -60,6 +60,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md"
+  },
+  {
+   "id": "1586890142814052463",
+   "path": "markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
+   "title": "US Stock Futures Fall at Open Amid US-Cuba Tensions",
+   "summary": "US stock market futures fell at the open as investors reacted to rising US-Cuba tensions. Major equity futures declined while VIX futures rose.",
+   "desk": "markets",
+   "date": "2026-12-27T23:34:53.040Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md"
   },
   {
    "id": "1586889153117954150",
@@ -125,6 +138,49 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md"
+  },
+  {
+   "id": "1586885353221001377",
+   "path": "economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
+   "title": "Serbia election key moment for student-backed protest movement",
+   "summary": "Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial.",
+   "desk": "economy",
+   "date": "2026-12-27T23:15:51.112Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ZN8ooE3xNM"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md"
+  },
+  {
+   "id": "1586885104985309246",
+   "path": "markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
+   "title": "Futures point lower after Christmas break; chip bill and Iran tanker reports in focus",
+   "summary": "Futures reopened after the Christmas break with modest declines, led by the Nasdaq, while traders also weighed Trump's stance on a chip export bill and reports of mines near the Strait of Hormuz.",
+   "desk": "markets",
+   "date": "2026-12-27T23:14:51.928Z",
+   "tickers": [
+    "SPX"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md"
+  },
+  {
+   "id": "1586884596631339161",
+   "path": "economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
+   "title": "Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs",
+   "summary": "Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years.",
+   "desk": "economy",
+   "date": "2026-12-27T23:12:50.727Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md"
   },
   {
    "id": "1586882330964795403",

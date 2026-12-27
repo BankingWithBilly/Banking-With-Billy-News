@@ -22,6 +22,16 @@ Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains com
 
 Two astronauts carried out a second spacewalk Sunday to repair a broken cooling system on the International Space Station, but NASA said another excursion will be required.
 
+### [Serbia election key moment for student-backed protest movement](../economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md)
+<sub>2026-12-27 23:15 UTC</sub>
+
+Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial.
+
+### [Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs](../economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md)
+<sub>2026-12-27 23:12 UTC</sub>
+
+Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years.
+
 ### [Trump Vows Not to Sign AI Chip Export Restriction Bill](../economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md)
 <sub>2026-12-27 23:03 UTC</sub>
 
