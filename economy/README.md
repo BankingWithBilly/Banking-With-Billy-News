@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Suspected drunk driver rescued after car enters Wisconsin lake](../economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
+<sub>2026-12-27 23:41 UTC</sub>
+
+A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.
+
+### [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](../economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md)
+<sub>2026-12-27 23:36 UTC</sub>
+
+According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%.
+
 ### [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](../economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md)
 <sub>2026-12-27 23:30 UTC</sub>
 

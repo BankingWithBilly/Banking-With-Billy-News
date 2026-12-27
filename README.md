@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-79 articles · last updated 2026-12-27 23:37 UTC
+83 articles · last updated 2026-12-27 23:46 UTC
 
 </div>
 
 ## Top story
-### [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](./economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md)
-Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country.
+### [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
+A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
+| 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
+| 12-27 23:36 | 🏛️ Economy | [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](./economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md) |
+| 12-27 23:30 | 🏛️ Economy | [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](./economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md) |
 | 12-27 23:30 | 🏛️ Economy | [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](./economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md) |
 | 12-27 23:26 | 🤖 AI | [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](./ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md) |
 | 12-27 23:26 | 📈 Markets | [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](./markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md) |
@@ -38,20 +42,16 @@ Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains com
 | 12-27 21:00 | 🏛️ Economy | [Trump says he will ban US-to-Somalia remittances via executive order](./economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md) |
 | 12-27 20:07 | 📈 Markets | [Trump speaks out on potential US military operation in Cuba](./markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md) |
 | 12-27 20:06 | 🤖 AI | [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](./ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md) |
-| 12-27 20:02 | 🏛️ Economy | [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](./economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md) |
-| 12-27 19:56 | 🪙 Crypto | [Adam Livingston Challenges View That Bitcoin Is Too Risky](./crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md) |
-| 12-27 19:52 | 🏢 Stocks | [Alphabet's Anthropic and SpaceX investments raise concentration risk questions](./stocks/2026-12-27-alphabet-s-anthropic-and-spacex-investments-raise-concentration-470868.md) |
-| 12-27 19:45 | ⚛️ Quantum Computing | [Injective approves Frontier post-quantum testnet powered by ML-DSA-65](./quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 27 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 28 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 15 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 17 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 17 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 18 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 1 | 2026-12-27 | High-priority developing stories and rapid market alerts. |

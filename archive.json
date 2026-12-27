@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T23:37:31.041Z",
+ "updatedAt": "2026-12-27T23:46:59.938Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586891908255588373",
+   "path": "economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md",
+   "title": "Suspected drunk driver rescued after car enters Wisconsin lake",
+   "summary": "A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.",
+   "desk": "economy",
+   "date": "2026-12-27T23:41:53.954Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md"
+  },
+  {
+   "id": "1586891655905149018",
+   "path": "markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md",
+   "title": "US markets closed New Year's Day; chip export bill on radar",
+   "summary": "US stock and bond markets are closed on Friday, Jan 1, for New Year's Day. The post also highlighted a chip export bill deadline and the Santa Claus Rally window.",
+   "desk": "markets",
+   "date": "2026-12-27T23:40:53.789Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md"
+  },
+  {
+   "id": "1586890650417369341",
+   "path": "ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md",
+   "title": "Alex Jones calls video dystopian vision of post-AI America",
+   "summary": "Alex Jones described a video as a dystopian vision of America after an AI apocalypse. He said the scenario featured the collapse of the financial system, power supply and broader civilization.",
+   "desk": "ai",
+   "date": "2026-12-27T23:36:54.062Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/cb1o43Jwsq"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md"
+  },
+  {
+   "id": "1586890645971411056",
+   "path": "economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md",
+   "title": "Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036",
+   "summary": "According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%.",
+   "desk": "economy",
+   "date": "2026-12-27T23:36:53.002Z",
+   "tickers": [
+    "GLD"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/Hvlm4j8BBY"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md"
+  },
   {
    "id": "1586889153117954150",
    "path": "economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",

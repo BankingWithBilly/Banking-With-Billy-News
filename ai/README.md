@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Alex Jones calls video dystopian vision of post-AI America](../ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md)
+<sub>2026-12-27 23:36 UTC</sub>
+
+Alex Jones described a video as a dystopian vision of America after an AI apocalypse. He said the scenario featured the collapse of the financial system, power supply and broader civilization.
+
 ### [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](../ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md)
 <sub>2026-12-27 23:26 UTC</sub>
 

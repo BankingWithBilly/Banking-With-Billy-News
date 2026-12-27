@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [US markets closed New Year's Day; chip export bill on radar](../markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md)
+<sub>2026-12-27 23:40 UTC</sub>
+
+US stock and bond markets are closed on Friday, Jan 1, for New Year's Day. The post also highlighted a chip export bill deadline and the Santa Claus Rally window.
+
 ### [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](../markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md)
 <sub>2026-12-27 23:26 UTC</sub>
 
