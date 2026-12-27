@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-67 articles · last updated 2026-12-27 21:18 UTC
+71 articles · last updated 2026-12-27 22:09 UTC
 
 </div>
 
 ## Top story
-### [Trump says U.S. has chance to free Cuba, cites drones and missiles](./markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md)
-President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action.
+### [Trump says Cuba is building missile and drone capabilities](./markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md)
+President Trump told Fox News that Cuba is building up missile and drone capabilities as tensions with Washington escalate. He also addressed Iran's military activity and Israel's strike against Hezbollah.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-27 22:04 | 📈 Markets | [Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks](./markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md) |
+| 12-27 22:03 | 🏛️ Economy | [Dr Hussam Abu Safia enters third year in Israeli detention without charge](./economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md) |
+| 12-27 21:30 | 🏦 Banking | [Axis Bank reports cybersecurity incident; services unaffected](./banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md) |
+| 12-27 21:13 | 📈 Markets | [Trump says U.S. has chance to free Cuba, cites drones and missiles](./markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md) |
 | 12-27 21:11 | 🤖 AI | [Allegedly ChatGPT-hallucinated complaint triggers journal review](./ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md) |
 | 12-27 21:09 | 🏛️ Economy | [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](./economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md) |
 | 12-27 21:00 | 🏛️ Economy | [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md) |
@@ -38,22 +42,18 @@ President Trump told Fox News that the U.S. has a chance to free Cuba, saying th
 | 12-26 01:00 | 📈 Markets | [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](./markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md) |
 | 12-25 22:00 | 🪙 Crypto | [U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…](./crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md) |
 | 12-24 22:00 | 🤖 AI | [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](./ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md) |
-| 12-24 19:00 | 📈 Markets | [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](./markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md) |
-| 12-24 16:00 | 🤖 AI | [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](./ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md) |
-| 12-24 01:00 | 🤖 AI | [Asia OPEN \| AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally \| US 23/5 Trading](./ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md) |
-| 12-21 19:00 | 🤖 AI | [Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.](./ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 23 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 25 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 9 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 10 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 16 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 1 | 2026-12-17 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 1 | 2026-12-27 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 

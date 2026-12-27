@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T21:18:38.117Z",
+ "updatedAt": "2026-12-27T22:09:15.621Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586867486903500903",
+   "path": "markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md",
+   "title": "Trump says Cuba is building missile and drone capabilities",
+   "summary": "President Trump told Fox News that Cuba is building up missile and drone capabilities as tensions with Washington escalate. He also addressed Iran's military activity and Israel's strike against Hezbollah.",
+   "desk": "markets",
+   "date": "2026-12-27T22:04:51.450Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/aZgXvmpPVg"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md"
+  },
+  {
+   "id": "1586867483770618018",
+   "path": "markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md",
+   "title": "Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks",
+   "summary": "Tensions rose after Israel killed Hezbollah’s military chief in Lebanon, alongside Houthi attacks, embassy threats, and tanker strikes. Tehran says the US-Iran war is deadlocked, while Gulf disruptions add risks to oil supplies and shipping.",
+   "desk": "markets",
+   "date": "2026-12-27T22:04:50.703Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md"
+  },
+  {
+   "id": "1586867232976277644",
+   "path": "economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md",
+   "title": "Dr Hussam Abu Safia enters third year in Israeli detention without charge",
+   "summary": "Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, is entering his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged solitary confinement, and demand his release.",
+   "desk": "economy",
+   "date": "2026-12-27T22:03:50.909Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md"
+  },
+  {
+   "id": "1586858924781342770",
+   "path": "banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md",
+   "title": "Axis Bank reports cybersecurity incident; services unaffected",
+   "summary": "Axis Bank, described as India’s third-largest private bank with 54 million customers, reported a cybersecurity incident. The bank said digital banking and payment services were unaffected and an investigation is underway.",
+   "desk": "banking",
+   "date": "2026-12-27T21:30:50.081Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md"
+  },
   {
    "id": "1586854631416275087",
    "path": "markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",

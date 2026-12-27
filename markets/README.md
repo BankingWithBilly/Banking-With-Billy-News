@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Trump says Cuba is building missile and drone capabilities](../markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md)
+<sub>2026-12-27 22:04 UTC</sub>
+
+President Trump told Fox News that Cuba is building up missile and drone capabilities as tensions with Washington escalate. He also addressed Iran's military activity and Israel's strike against Hezbollah.
+
+### [Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks](../markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md)
+<sub>2026-12-27 22:04 UTC</sub>
+
+Tensions rose after Israel killed Hezbollah’s military chief in Lebanon, alongside Houthi attacks, embassy threats, and tanker strikes. Tehran says the US-Iran war is deadlocked, while Gulf disruptions add risks to oil supplies and shipping.
+
 ### [Trump says U.S. has chance to free Cuba, cites drones and missiles](../markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md)
 <sub>2026-12-27 21:13 UTC</sub>
 

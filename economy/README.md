@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Dr Hussam Abu Safia enters third year in Israeli detention without charge](../economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md)
+<sub>2026-12-27 22:03 UTC</sub>
+
+Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, is entering his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged solitary confinement, and demand his release.
+
 ### [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](../economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md)
 <sub>2026-12-27 21:09 UTC</sub>
 
