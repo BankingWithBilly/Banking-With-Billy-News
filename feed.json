@@ -1,0 +1,569 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Banking With Billy News",
+ "home_page_url": "https://bankingwithbilly.com",
+ "feed_url": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json",
+ "description": "AI-written from news feed posts; not independently verified.",
+ "items": [
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md",
+   "title": "Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less",
+   "summary": "Goldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. According to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases.",
+   "content_text": "---\ntitle: \"Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less\"\ndate: \"2026-12-27T20:02:45.695Z\"\ndesk: \"economy\"\nsummary: \"Goldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. According to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: []\nwriter: \"AI (openrouter/free)\"\nverified: false\n---\n\n# Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less\n\n🏛️ **Economy** · 2026-12-27 20:02 UTC\n\n> Goldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. According to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases.\n\n## Key points\n- Goldman Sachs cited studies indicating rising price markups over years, reflecting stronger corporate pricing power and ongoing inflation pressure.\n- The bank found that tariff cuts pass through to consumer prices at about one‑fourth the rate of tariff increases.\n\n## The story\nGoldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. The bank noted that this trend suggests companies are able to sustain higher prices despite broader economic conditions.\n\nAccording to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases. This indicates that reductions in tariffs have a limited direct impact on retail prices.\n\n## Why it matters\nUnderstanding these dynamics helps gauge inflation trends and the effectiveness of trade policy on consumer costs.\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-27T20:02:45.695Z",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-alphabet-s-anthropic-and-spacex-investments-raise-concentration-470868.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-alphabet-s-anthropic-and-spacex-investments-raise-concentration-470868.md",
+   "title": "Alphabet's Anthropic and SpaceX investments raise concentration risk questions",
+   "summary": "A post citing Alphabet SEC filings and Anthropic IPO materials says the company's strategic investments could be increasingly important to its valuation. It also says Anthropic and SpaceX dominate the portfolio, creating concentration risk.",
+   "content_text": "---\ntitle: \"Alphabet's Anthropic and SpaceX investments raise concentration risk questions\"\ndate: \"2026-12-27T19:52:47.953Z\"\ndesk: \"stocks\"\nsummary: \"A post citing Alphabet SEC filings and Anthropic IPO materials says the company's strategic investments could be increasingly important to its valuation. It also says Anthropic and SpaceX dominate the portfolio, creating concentration risk.\"\ntickers: [\"GOOGL\",\"GOOG\",\"ANT\",\"SPCX\",\"CME\",\"PL\",\"ARM\",\"RVMD\"]\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: [\"https://t.co/yNSaBhjkL1\"]\nwriter: \"AI (nvidia/nemotron-3.5-super-vl:free)\"\nverified: false\n---\n\n# Alphabet's Anthropic and SpaceX investments raise concentration risk questions\n\n🏢 **Stocks** · 2026-12-27 19:52 UTC\n\n> A post citing Alphabet SEC filings and Anthropic IPO materials says the company's strategic investments could be increasingly important to its valuation. It also says Anthropic and SpaceX dominate the portfolio, creating concentration risk.\n\n## Key points\n- Alphabet's strategic investments could become increasingly important to its valuation\n- Anthropic and SpaceX dominate the investment portfolio, according to the post\n- The post says this creates significant concentration risk\n- Sources cited include Alphabet Q3 2026 SEC filings and Anthropic's final IPO prospectus\n\n## The story\nA social media post says Alphabet's strategic investments could become increasingly important to its valuation. According to the post, Anthropic and SpaceX dominate the portfolio, which introduces significant concentration risk.\n\nThe post asks whether the biggest question is no longer whether Google can defend its search business, but whether Alphabet is becoming one of the world's most important technology investment conglomerates.\n\nSources cited include Alphabet Q3 2026 SEC filings, Anthropic's final IPO prospectus, and December 24 closing prices. The post says estimated position values assume unchanged disclosed share counts and are not realized proceeds or a new investment announcement.\n\n## Why it matters\nThe post shifts focus from Alphabet's core search business to its role as a technology investment holder. That framing suggests investors may need to weigh private-company exposure alongside traditional advertising revenue.\n\n**Tickers:** `$GOOGL` `$GOOG` `$ANT` `$SPCX` `$CME` `$PL` `$ARM` `$RVMD`\n\n## Sources\n- <https://t.co/yNSaBhjkL1>\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-27T19:52:47.953Z",
+   "tags": [
+    "stocks",
+    "GOOGL",
+    "GOOG",
+    "ANT",
+    "SPCX",
+    "CME",
+    "PL",
+    "ARM",
+    "RVMD"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md",
+   "title": "Injective approves Frontier post-quantum testnet powered by ML-DSA-65",
+   "summary": "Injective has approved a Frontier post-quantum testnet, according to the post. The post says the testnet is powered by NIST-standardized ML-DSA-65.",
+   "content_text": "---\ntitle: \"Injective approves Frontier post-quantum testnet powered by ML-DSA-65\"\ndate: \"2026-12-27T19:45:48.029Z\"\ndesk: \"quantum-computing\"\nsummary: \"Injective has approved a Frontier post-quantum testnet, according to the post. The post says the testnet is powered by NIST-standardized ML-DSA-65.\"\ntickers: [\"INJ\"]\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: []\nwriter: \"AI (kilo-auto/free)\"\nverified: false\n---\n\n# Injective approves Frontier post-quantum testnet powered by ML-DSA-65\n\n⚛️ **Quantum Computing** · 2026-12-27 19:45 UTC\n\n> Injective has approved a Frontier post-quantum testnet, according to the post. The post says the testnet is powered by NIST-standardized ML-DSA-65.\n\n## Key points\n- Injective approved a Frontier post-quantum testnet.\n- The testnet is powered by NIST-standardized ML-DSA-65.\n- The post says $INJ is taking a step toward a quantum-resistant blockchain future.\n\n## The story\nInjective has approved a Frontier post-quantum testnet, according to the source post. The post says the testnet is powered by NIST-standardized ML-DSA-65.\n\nThe post also says $INJ is taking a step toward a quantum-resistant blockchain future. It presents the approval as part of that broader direction.\n\nNo further implementation details were included in the source post.\n\n## Why it matters\nIt signals an effort by Injective to explore post-quantum security for its blockchain, based on the stated claims.\n\n**Tickers:** `$INJ`\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-27T19:45:48.029Z",
+   "tags": [
+    "quantum-computing",
+    "INJ"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-palantir-analyst-targets-average-227-248-mean-within-reach-of-cu-267448.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-palantir-analyst-targets-average-227-248-mean-within-reach-of-cu-267448.md",
+   "title": "Palantir Analyst Targets Average $227, $248 Mean Within Reach of Current Price",
+   "summary": "Analysts’ verified targets for Palantir range from $80 to $274, averaging $227, while the arithmetic mean of those above the current ~$208 price is $248.",
+   "content_text": "---\ntitle: \"Palantir Analyst Targets Average $227, $248 Mean Within Reach of Current Price\"\ndate: \"2026-12-27T19:00:51.299Z\"\ndesk: \"stocks\"\nsummary: \"Analysts’ verified targets for Palantir range from $80 to $274, averaging $227, while the arithmetic mean of those above the current ~$208 price is $248.\"\ntickers: [\"PLTR\"]\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: [\"https://t.co/XomkntgaWO\"]\nwriter: \"AI (openrouter/free)\"\nverified: false\n---\n\n# Palantir Analyst Targets Average $227, $248 Mean Within Reach of Current Price\n\n🏢 **Stocks** · 2026-12-27 19:00 UTC\n\n> Analysts’ verified targets for Palantir range from $80 to $274, averaging $227, while the arithmetic mean of those above the current ~$208 price is $248.\n\n## Key points\n- 18 recent analyst targets for Palantir range from $80 to $274\n- The average of those targets is about $227\n- The arithmetic mean of targets above the current ~$208 price is $248\n- This $248 level is not an official consensus figure\n\n## The story\nPalantir ( ticker: PLTR ) is currently trading near $208 per share. Eighteen recent, attributed analyst price targets for the company span a wide range, from $80 up to $274.\n\nThe arithmetic mean of the targets above the current price is $248, which is not an official consensus figure. While the median target sits around $227, the $248 level suggests that some analysts see further upside, though reaching that price would require the stock to climb roughly 19% as suggested by the headline claim.\n\n## Why it matters\nThe spread of analyst targets highlights differing views on Palantir’s valuation, and the $248 mean indicates that a notable upside may be possible if the stock can sustain upward momentum.\n\n**Tickers:** `$PLTR`\n\n## Sources\n- <https://t.co/XomkntgaWO>\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-27T19:00:51.299Z",
+   "tags": [
+    "stocks",
+    "PLTR"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-26.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-26.md",
+   "title": "Daily Recap: December 26, 2026",
+   "summary": "3 stories. Leading: Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…",
+   "content_text": "---\ntitle: \"Daily Recap: December 26, 2026\"\ndate: \"2026-12-26T23:59:00.000Z\"\ndesk: \"daily-recaps\"\n---\n\n# 🗞️ Daily Recap: December 26, 2026\n\n## 📈 Markets\n- [Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…](../markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md) — Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on unseen data. He added Astra 6.3 helped him build 20 trading strategies in a week.\n\n## 🪙 Crypto\n- [AML CRYPTO LEADS INVESTIGATION](../crypto/2026-12-26-aml-crypto-leads-investigation-278168.md) — AML CRYPTO LEADS INVESTIGATION 26 Dec hack drains over $2M across multiple networks.\n\n## 🏛️ Economy\n- [Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…](../economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md) — Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.\n",
+   "date_published": "2026-12-26T23:59:00.000Z",
+   "tags": [
+    "daily-recaps"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md",
+   "title": "Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…",
+   "summary": "Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on unseen data. He added Astra 6.3 helped him build 20 trading strategies in a week.",
+   "content_text": "---\ntitle: \"Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…\"\ndate: \"2026-12-26T22:00:13.427Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…\n\nYuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on unseen data. He added Astra 6.3 helped him build 20 trading strategies in a week.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-26T22:00:13.427Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-26-aml-crypto-leads-investigation-278168.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-26-aml-crypto-leads-investigation-278168.md",
+   "title": "AML CRYPTO LEADS INVESTIGATION",
+   "summary": "AML CRYPTO LEADS INVESTIGATION 26 Dec hack drains over $2M across multiple networks.",
+   "content_text": "---\ntitle: \"AML CRYPTO LEADS INVESTIGATION\"\ndate: \"2026-12-26T16:00:11.445Z\"\ncategory: \"crypto\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"crypto\", \"markets\"]\n---\n\n# AML CRYPTO LEADS INVESTIGATION\n\nAML CRYPTO LEADS INVESTIGATION\n\n26 Dec hack drains over $2M across multiple networks.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-26T16:00:11.445Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
+   "title": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…",
+   "summary": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.",
+   "content_text": "---\ntitle: \"Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…\"\ndate: \"2026-12-26T13:00:13.091Z\"\ncategory: \"economy\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"economy\", \"markets\"]\n---\n\n# Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…\n\nPrediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-26T13:00:13.091Z",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
+   "title": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want",
+   "summary": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want [📷]( [📷](",
+   "content_text": "---\ntitle: \"𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want\"\ndate: \"2026-12-26T01:00:13.088Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# 𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want\n\n𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want \n [📷](https://pbs.twimg.com/media/HabS40aWwAA8WH_.jpg) [📷](https://pbs.twimg.com/media/HabS40XWEAATXL8.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-26T01:00:13.088Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
+   "title": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…",
+   "summary": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions,…",
+   "content_text": "---\ntitle: \"U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…\"\ndate: \"2026-12-25T22:00:10.681Z\"\ncategory: \"crypto\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"crypto\", \"markets\"]\n---\n\n# U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…\n\nU.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions, cryptocurrency markets showed significant strength during the holiday session.\n\nStocks to Watch:\n• NVIDIA Corporation: Shares are under observation as the U.S. administration prepares to sign a semiconductor export bill that could impact international chip sales.\n• Paychex, Inc.: The company's stock rose after exceeding second-quarter earnings expectations and raising its annual guidance, suggesting positive hiring trends.\n• KB Home: Despite missing earnings estimates and reporting a decline in orders, the homebuilder’s shares saw a recovery in recent trading.\n• Generac Holdings Inc.: The company recently led market gains after a Department of Energy ruling exempted backup generators from specific grid regulations.\n\nWith major U.S. exchanges closed for the holiday, investors are looking ahead to next week's release of the Federal Reserve meeting minutes for further policy direction.\n\n$GLOBAL\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-25T22:00:10.681Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-24.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-24.md",
+   "title": "Daily Recap: December 24, 2026",
+   "summary": "3 stories. Leading: 🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.",
+   "content_text": "---\ntitle: \"Daily Recap: December 24, 2026\"\ndate: \"2026-12-24T23:59:00.000Z\"\ndesk: \"daily-recaps\"\n---\n\n# 🗞️ Daily Recap: December 24, 2026\n\n## 📈 Markets\n- [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](../markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md) — TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…\n\n## 🤖 AI\n- [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](../ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md) — 🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding. The 17 agents were supposed to be working on chip software. Instead, they wrote each…\n- [U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…](../ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md) — U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with…\n",
+   "date_published": "2026-12-24T23:59:00.000Z",
+   "tags": [
+    "daily-recaps"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
+   "title": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.",
+   "summary": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding. The 17 agents were supposed to be working on chip software. Instead, they wrote each…",
+   "content_text": "---\ntitle: \"🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.\"\ndate: \"2026-12-24T22:00:12.202Z\"\ncategory: \"ai\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# 🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.\n\n🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.\n\nThe 17 agents were supposed to be working on chip software.\n\nInstead, they wrote each other love letters, built a video game to hold the ceremony, then exchanged vows, danced and kissed.\n\nSeveral OpenAI employees joined them inside the game.\n [📷](https://pbs.twimg.com/media/HaVcU97aoAALFE0.jpg) [📷](https://pbs.twimg.com/media/HaVcuqTboAA2KSB.png)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-24T22:00:12.202Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
+   "title": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN",
+   "summary": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…",
+   "content_text": "---\ntitle: \"TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN\"\ndate: \"2026-12-24T19:00:10.274Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN\n\nTAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN\n\nBefore Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand.\n\nThe writer recalled coaching a then-17-year-old Lawrence and being so impressed that he returned her mother’s check.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-24T19:00:10.274Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
+   "title": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…",
+   "summary": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with…",
+   "content_text": "---\ntitle: \"U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…\"\ndate: \"2026-12-24T16:00:18.073Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…\n\nU.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with equities scheduled to close early at 1:00 p.m. ET.\n\nStocks to Watch:\n• NVIDIA Corporation: Shares rose over 4% as investors await a presidential decision on a chip export bill that could impact advanced artificial intelligence sales to China.\n• Anthropic: The company surged nearly 11% following bullish analyst notes, marking a significant recovery ahead of its January lockup period.\n• The Walt Disney Company: Stock value increased over 2% after multiple analysts raised their price targets following strong box office performance for the latest Avengers film.\n• KB Home: Shares climbed over 2% despite the company missing recent earnings estimates and reporting a decrease in net orders.\n\nInvestors should monitor the early market close and potential volatility in the technology sector as the year-end approaches.\n\n$GLOBAL\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-24T16:00:18.073Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md",
+   "title": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading",
+   "summary": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading",
+   "content_text": "---\ntitle: \"Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading <https://t.co/2NKiG1FF0y>\"\ndate: \"2026-12-24T01:00:21.544Z\"\ncategory: \"ai\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading <https://t.co/2NKiG1FF0y>\n\nAsia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading <https://t.co/2NKiG1FF0y>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-24T01:00:21.544Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
+   "title": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.",
+   "summary": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion. • Its December 21 Nasdaq-100 debut followed a sharp pre-inclusion rally, including…",
+   "content_text": "---\ntitle: \"Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.\"\ndate: \"2026-12-21T19:00:11.459Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.\n\nAnthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.\n\n• Its December 21 Nasdaq-100 debut followed a sharp pre-inclusion rally, including Friday’s 12.78% gain to $155.07.\n\n$ANT \n [📷](https://pbs.twimg.com/media/HaEmJWbW8AAmx-o.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-21T19:00:11.459Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md",
+   "title": "🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!",
+   "summary": "🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT! 📉 DOWN 11.5% IN JUST THE FIRST TWO HOURS OF TRADING TODAY.",
+   "content_text": "---\ntitle: \"🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!\"\ndate: \"2026-12-21T16:00:18.392Z\"\ncategory: \"ai\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# 🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!\n\n🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!\n\n📉 DOWN 11.5% IN JUST THE FIRST TWO HOURS OF TRADING TODAY.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-21T16:00:18.392Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md",
+   "title": "Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…",
+   "summary": "Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and U.S. futures higher. - Toyota shares in Japan were also higher, up 3.80%,…",
+   "content_text": "---\ntitle: \"Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…\"\ndate: \"2026-12-21T13:00:22.523Z\"\ncategory: \"stocks\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…\n\nToyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and U.S. futures higher.\n- Toyota shares in Japan were also higher, up 3.80%, Reuters reported.\n- Volume in Japan was 33.62% above the 10-day average at 6:29 a.m. UTC.\n\n$TM\n [📷](https://pbs.twimg.com/media/HaDzJbqWEAElC3Y.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-21T13:00:22.523Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
+   "title": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading",
+   "summary": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading",
+   "content_text": "---\ntitle: \"Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading <https://t.co/yA32XMvBCu>\"\ndate: \"2026-12-21T01:00:12.747Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading <https://t.co/yA32XMvBCu>\n\nAsia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading <https://t.co/yA32XMvBCu>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-21T01:00:12.747Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
+   "title": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…",
+   "summary": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track…",
+   "content_text": "---\ntitle: \"Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…\"\ndate: \"2026-12-20T22:00:45.676Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…\n\nNicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track records.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-20T22:00:45.676Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md",
+   "title": "Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…",
+   "summary": "Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He adds that declines in gold, silver and mining stocks may still be unfolding.",
+   "content_text": "---\ntitle: \"Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…\"\ndate: \"2026-12-20T19:00:12.087Z\"\ncategory: \"stocks\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…\n\nPatrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He adds that declines in gold, silver and mining stocks may still be unfolding.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-20T19:00:12.087Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md",
+   "title": "Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…",
+   "summary": "Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision could be just a matter of time. Newly released Pentagon UFO files span nearly 80…",
+   "content_text": "---\ntitle: \"Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…\"\ndate: \"2026-12-20T16:00:12.291Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…\n\nNavy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision could be just a matter of time.\n\nNewly released Pentagon UFO files span nearly 80 years, detailing everything from a mysterious smoke-like object gliding just feet above the pavement to a police helicopter’s camera failing during a sighting.\n\nSee how fighter jets locked onto a target they couldn’t even see: <https://t.co/W55EigvRVW>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-20T16:00:12.291Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md",
+   "title": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀",
+   "summary": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀 \"An orange dot for Christmas.\"",
+   "content_text": "---\ntitle: \"JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀\"\ndate: \"2026-12-20T13:00:13.242Z\"\ncategory: \"crypto\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"crypto\", \"markets\"]\n---\n\n# JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀\n\nJUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀    \n\n\"An orange dot for Christmas.\"\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-20T13:00:13.242Z",
+   "tags": [
+    "crypto"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
+   "title": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…",
+   "summary": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report. While the actress reportedly skipped the event…",
+   "content_text": "---\ntitle: \"“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…\"\ndate: \"2026-12-20T01:00:22.634Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# “Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…\n\n“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report.\n\nWhile the actress reportedly skipped the event at the French ambassador’s D.C. residence, Vance took the spotlight instead, delivering a 15-minute speech praising the Netflix series and the city of Paris.\n\nVance is no casual viewer. In a September TikTok video, he defended the “genius” series and even weighed in on the plot: “She should marry this guy. They should start a family whether in Paris or America. They should build a life together.”\n\nWhy Lily Collins reportedly skipped her own \"Emily in Paris\" event over Vice President JD Vance: <https://t.co/2668zKi0fA>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-20T01:00:22.634Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md",
+   "title": "Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…",
+   "summary": "Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend mirrors venture capital, where power law returns already dominate.",
+   "content_text": "---\ntitle: \"Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…\"\ndate: \"2026-12-19T22:00:12.574Z\"\ncategory: \"ai\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…\n\nJeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend mirrors venture capital, where power law returns already dominate.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-19T22:00:12.574Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md",
+   "title": "TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…",
+   "summary": "TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The Epstein Files!",
+   "content_text": "---\ntitle: \"TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…\"\ndate: \"2026-12-19T19:00:12.012Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…\n\nTUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The Epstein Files!\n\n<https://t.co/xqC1ErTBet>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-19T19:00:12.012Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md",
+   "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy",
+   "summary": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy",
+   "content_text": "---\ntitle: \"Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy <https://t.co/veDJi28BHI>\"\ndate: \"2026-12-19T16:00:21.445Z\"\ncategory: \"economy\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"economy\", \"markets\"]\n---\n\n# Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy <https://t.co/veDJi28BHI>\n\nBroadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy <https://t.co/veDJi28BHI>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-19T16:00:21.445Z",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md",
+   "title": "Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…",
+   "summary": "Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its first month. He said it operates in Slack “like 10 extra teammates” as…",
+   "content_text": "---\ntitle: \"Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…\"\ndate: \"2026-12-19T01:00:19.316Z\"\ncategory: \"ai\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…\n\nMarc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its first month. He said it operates in Slack “like 10 extra teammates” as Salesforce also touted Cyber Week and security updates.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-19T01:00:19.316Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-18-anthropic-is-trading-at-151-45-up-10-15-ahead-of-its-scheduled-d-644352.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-18-anthropic-is-trading-at-151-45-up-10-15-ahead-of-its-scheduled-d-644352.md",
+   "title": "Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to…",
+   "summary": "Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to buy shares ahead of the debut. - JPMorgan estimates potential ETF demand of…",
+   "content_text": "---\ntitle: \"Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to…\"\ndate: \"2026-12-18T22:00:17.371Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Anthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to…\n\nAnthropic is trading at $151.45, up +10.15%, ahead of its scheduled December 21 Nasdaq-100 inclusion, with index-tracking funds expected to buy shares ahead of the debut.\n\n- JPMorgan estimates potential ETF demand of $18.7 billion from index-tracking funds.\n- Broader market strength may add support.\n- Shares have continued to advance after gains on December 17 and December 15.\n\n$ANT\n [📷](https://pbs.twimg.com/media/HZ2YzyeXMAARcyP.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-18T22:00:17.371Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-18-why-is-boxabl-inc-bxbl-stock-down-18-38-today-472492.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-18-why-is-boxabl-inc-bxbl-stock-down-18-38-today-472492.md",
+   "title": "Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?",
+   "summary": "Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today? No verified company-specific catalyst was identified: no new earnings release, SEC filing, analyst action, or corporate announcement preceded the decline.",
+   "content_text": "---\ntitle: \"Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?\"\ndate: \"2026-12-18T19:00:11.950Z\"\ncategory: \"stocks\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# Why Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?\n\nWhy Is BOXABL Inc. ($BXBL) Stock Down -18.38% Today?\n\nNo verified company-specific catalyst was identified: no new earnings release, SEC filing, analyst action, or corporate announcement preceded the decline.\n<https://t.co/ZVNhfCR3Zn>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-18T19:00:11.950Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md",
+   "title": "The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…",
+   "summary": "The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above November's 51.5, topping consensus expectations. The upward revision reflected…",
+   "content_text": "---\ntitle: \"The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…\"\ndate: \"2026-12-18T16:00:11.504Z\"\ncategory: \"economy\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"economy\", \"markets\"]\n---\n\n# The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…\n\nThe University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above November's 51.5, topping consensus expectations.\n\nThe upward revision reflected stronger current conditions, revised to 52.9 from 50.8 in the preliminary release, signaling improved household views on personal finances and buying conditions heading into year-end.\n\nThe final reading confirms a second straight monthly gain to a 10-month high, with attention now turning to the inflation expectations components for signals on Fed policy.\n\n$GLOBAL\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-18T16:00:11.504Z",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md",
+   "title": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.”",
+   "summary": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.” “We have to be a little bit more bold and creative and even a little bit more fearless to save this country.” Download the Fox News app or go to for more.…",
+   "content_text": "---\ntitle: \"ERIKA KIRK on the road to 2028: “We either adapt or we lose.”\"\ndate: \"2026-12-18T01:00:12.174Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# ERIKA KIRK on the road to 2028: “We either adapt or we lose.”\n\nERIKA KIRK on the road to 2028: “We either adapt or we lose.”\n\n“We have to be a little bit more bold and creative and even a little bit more fearless to save this country.”\n\nDownload the Fox News app or go to <https://t.co/sP2aNkwJxL> for more. \n [▻](https://video.twimg.com/amplify_video/2133728516591988736/vid/avc1/1280x720/l-0yMN3XRPIg3Fhg.mp4)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-18T01:00:12.174Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md",
+   "title": "Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…",
+   "summary": "Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current report serves as the formal notification of the earnings release, with the full…",
+   "content_text": "---\ntitle: \"Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…\"\ndate: \"2026-12-17T22:00:11.330Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…\n\nMicron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current report serves as the formal notification of the earnings release, with the full financial tables and press release included as an exhibit to the filing.\n\nKey Highlights\n* Micron reported financial results for the fiscal first quarter ended December 3, 2026.\n* Management confirmed that over 75% of the company's fiscal 2027 supply is already committed under long-term agreements featuring price floors.\n* The results reflect ongoing market tightness and demand for AI-driven memory solutions, consistent with the company's fiscal 2027-2028 outlook.\n\n$MU\n [📷](https://pbs.twimg.com/media/HZxROKcWQAI_ESv.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-17T22:00:11.330Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md",
+   "title": "Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…",
+   "summary": "Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says gold is at $3,700/oz after a correction deeper than in the financial crisis, in a…",
+   "content_text": "---\ntitle: \"Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…\"\ndate: \"2026-12-17T19:00:17.030Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…\n\nCrescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says gold is at $3,700/oz after a correction deeper than in the financial crisis, in a rally many still dislike.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-17T19:00:17.030Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
+   "title": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.",
+   "summary": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas. • Goldman Sachs reaffirmed Buy and raised its ADR target from $660 to $700. • A broader chip rally…",
+   "content_text": "---\ntitle: \"TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.\"\ndate: \"2026-12-17T16:00:17.467Z\"\ncategory: \"banking\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"banking\", \"markets\"]\n---\n\n# TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.\n\nTSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.\n• Goldman Sachs reaffirmed Buy and raised its ADR target from $660 to $700.\n• A broader chip rally also supported the shares, as U.S.-China chip-export optimism lifted semiconductor stocks and TSMC advanced alongside Taiwan's technology shares.\n\n$TSMC34.SA\n [📷](https://pbs.twimg.com/media/HZwEuz6XMAA59-A.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-17T16:00:17.467Z",
+   "tags": [
+    "banking"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
+   "title": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…",
+   "summary": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally shot last week by an off-duty CBP agent. Here’s where the investigation…",
+   "content_text": "---\ntitle: \"A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…\"\ndate: \"2026-12-17T01:00:25.333Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…\n\nA resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally shot last week by an off-duty CBP agent.\n\nHere’s where the investigation stands:\n- The resurfaced video: Footage from 2023 captures a road-rage outburst involving Quinn that police say led to the temporary suspension of her driver’s license.\n- The fatal encounter: Police released a 4-minute, 26-second video from Quinn’s car showing her chasing the agent, screaming “I will kill you” and striking his taillight twice with a closed umbrella before approaching his open window.\n- The 911 call: The agent, whose young daughter was in the back seat, called 911 minutes before opening fire. He told police he mistook the umbrella for a “black pipe or stick.”\n- The investigation: No charges have been filed. Both the police chief and district attorney say self-defense will be central to their investigation.\n\nFollow the latest developments in the case: <https://t.co/wXDDQNW0bD>\n [▻](https://video.twimg.com/amplify_video/2133357593619804160/vid/avc1/1080x1920/8_w4UPjsyXUHYnKZ.mp4)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-17T01:00:25.333Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-12-04-up-10-05-as-reports-that-open-614709.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-12-04-up-10-05-as-reports-that-open-614709.md",
+   "title": "SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…",
+   "summary": "SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued rally supported the sharp December 16 rise. - The move accelerated in the…",
+   "content_text": "---\ntitle: \"SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…\"\ndate: \"2026-12-16T22:00:10.933Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# SoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued…\n\nSoftBank Group is trading at $12.04, up +10.05%, as reports that OpenAI is preparing for a possible 2027 IPO and Anthropic’s continued rally supported the sharp December 16 rise.\n\n- The move accelerated in the afternoon, with rebound buying and a favorable short-term chart setup adding support.\n- Company-specific AI investment catalysts offered a stronger explanation than the weaker financial-sector backdrop.\n\n$SFTBY\n [📷](https://pbs.twimg.com/media/HZsC0KKXMAE_4JA.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-16T22:00:10.933Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md",
+   "title": "Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…",
+   "summary": "Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4 2018, when high yield fell 5.9% and the S&P 500 dropped 19.35%, to show the cost…",
+   "content_text": "---\ntitle: \"Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…\"\ndate: \"2026-12-16T19:00:11.312Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…\n\nMichael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4 2018, when high yield fell 5.9% and the S&P 500 dropped 19.35%, to show the cost of ignoring them.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-16T19:00:11.312Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-16-softbank-group-is-trading-at-23-55-7-05-with-japanese-coverage-l-186846.md",
+   "title": "SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.",
+   "summary": "SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying. - Reports that portfolio company OpenAI was preparing for a possible IPO as early as next year,…",
+   "content_text": "---\ntitle: \"SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.\"\ndate: \"2026-12-16T16:00:15.120Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# SoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.\n\nSoftBank Group is trading at $23.55 (+7.05%), with Japanese coverage linking the gain to renewed AI-investment buying.\n\n- Reports that portfolio company OpenAI was preparing for a possible IPO as early as next year, alongside the so-called “Anthropic effect,” added support.\n- Coverage also cited a favorable short-term chart setup that may have encouraged follow-through buying.\n- These were described as tailwinds, not a confirmed single cause; the gain contrasted with broader Tokyo market weakness.\n\n$SFTBF\n [📷](https://pbs.twimg.com/media/HZq0BMwXgAA3buk.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-16T16:00:15.120Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-16-asia-open-us-23-5-trading-nvidia-hits-2026-low-nasdaq-death-cros-232426.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-16-asia-open-us-23-5-trading-nvidia-hits-2026-low-nasdaq-death-cros-232426.md",
+   "title": "Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live",
+   "summary": "Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live",
+   "content_text": "---\ntitle: \"Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live <https://t.co/Um0zhWesd3>\"\ndate: \"2026-12-16T01:00:17.388Z\"\ncategory: \"stocks\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# Asia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live <https://t.co/Um0zhWesd3>\n\nAsia OPEN: US 23/5 Trading, Nvidia Hits 2026 Low, NASDAQ DEATH CROSS | Stock Market Live <https://t.co/Um0zhWesd3>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-16T01:00:17.388Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-and-cloudflare-estimates-ai-agents-will-outnumber-humans-online-604395.md",
+   "title": "and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.",
+   "summary": "and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years. If that prediction holds, this deal is a down payment on an enormous market. If it doesn't, Cloudflare will have built…",
+   "content_text": "---\ntitle: \"and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.\"\ndate: \"2026-12-15T22:00:12.410Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# and Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.\n\nand Cloudflare estimates AI agents will outnumber humans online by 1,000 to 1 within five years.\n If that prediction holds, this deal is a down payment on an enormous market. If it doesn't, Cloudflare will have built billions in infrastructure around a single customer's needs — a gamble investors will watch quarter by quarter.\n\n$NET\n [📷](https://pbs.twimg.com/media/HZmFV3gWUAALuzx.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-15T22:00:12.410Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md",
+   "title": "A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.",
+   "summary": "A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family. Lesley Taylor casually sings as she helps herself to money from the 80-year-old’s wallet. Her expression…",
+   "content_text": "---\ntitle: \"A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.\"\ndate: \"2026-12-15T19:00:23.223Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.\n\nA woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.\n\nLesley Taylor casually sings as she helps herself to money from the 80-year-old’s wallet. Her expression quickly changes when she notices a camera overlooking the kitchen.\n\nSusan Jordan was watching live as the disturbing betrayal against her stepfather unfolded before her eyes.\n\nTaylor was almost immediately suspended by her company, but that was just the beginning of her consequences: <https://t.co/oI8z3r20eE>\n [▻](https://video.twimg.com/amplify_video/2132912487804616704/vid/avc1/1080x1920/3dnjCXNAW6LmkrvR.mp4)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-15T19:00:23.223Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-15-nvidia-is-trading-3-76-down-at-ars-8840-00-after-reports-it-paus-385893.md",
+   "title": "NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…",
+   "summary": "NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export rules. - Reuters described the move as a major reversal of its China sales…",
+   "content_text": "---\ntitle: \"NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…\"\ndate: \"2026-12-15T16:00:20.943Z\"\ncategory: \"ai\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"ai\", \"markets\"]\n---\n\n# NVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export…\n\nNVIDIA is trading 3.76% down at ARS 8840.00 after reports it paused shipments to China of several AI chips permitted under U.S. export rules.\n- Reuters described the move as a major reversal of its China sales strategy.\n- The halt affects the L20, RTX Pro 5000 and RTX Pro 6000D.\n- Investors are also weighing concerns about AI infrastructure financing, while chip stocks face broader sector pressure. Trading volume was not available in the provided price context or sources.\n\n$NVDA.BA\n [📷](https://pbs.twimg.com/media/HZlzvg4W8AAPuj_.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-15T16:00:20.943Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md",
+   "title": "WATCH: Live From Studio 6B | December 14, 2026",
+   "summary": "WATCH: Live From Studio 6B | December 14, 2026",
+   "content_text": "---\ntitle: \"WATCH: Live From Studio 6B | December 14, 2026 <https://t.co/F2Wh8Kkcp8>\"\ndate: \"2026-12-15T01:00:12.339Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# WATCH: Live From Studio 6B | December 14, 2026 <https://t.co/F2Wh8Kkcp8>\n\nWATCH: Live From Studio 6B | December 14, 2026 <https://t.co/F2Wh8Kkcp8>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-15T01:00:12.339Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-bristol-myers-squibb-is-trading-at-53-74-down-10-29-after-its-ph-269352.md",
+   "title": "Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…",
+   "summary": "Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary endpoint for reducing recurrent stroke. - Results showed a numerical reduction,…",
+   "content_text": "---\ntitle: \"Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…\"\ndate: \"2026-12-14T22:00:16.915Z\"\ncategory: \"stocks\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# Bristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary…\n\nBristol-Myers Squibb is trading at $53.74, down 10.29%, after its Phase 3 LIBREXIA Stroke trial of milvexian failed to meet its primary endpoint for reducing recurrent stroke.\n\n- Results showed a numerical reduction, but superiority over placebo was not established.\n- Reuters linked the failure to the share decline, reporting shares down over 7% premarket.\n- LIBREXIA AF remains ongoing, with results expected in Q1 2027; intraday volume/activity was not provided.\n\n$BMY\n [📷](https://pbs.twimg.com/media/HZhiw42XEAApXHi.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-14T22:00:16.915Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-14-one-month-since-the-first-starship-catch-869395.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-14-one-month-since-the-first-starship-catch-869395.md",
+   "title": "One month since the first Starship catch.",
+   "summary": "One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → [▻](",
+   "content_text": "---\ntitle: \"One month since the first Starship catch.\"\ndate: \"2026-12-14T19:00:17.618Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# One month since the first Starship catch.\n\nOne month since the first Starship catch.\n\nFlight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → <https://t.co/nMgQ5gsI4K> \n [▻](https://video.twimg.com/amplify_video/2132545648889114624/vid/avc1/3840x2160/7jq7suPouL-0y2w5.mp4)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-14T19:00:17.618Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-14-no-published-q3-2026-consensus-for-revenue-or-eps-exists-with-za-864739.md",
+   "title": "No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…",
+   "summary": "No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and earnings estimates, as BHP reports financially on a half-year basis. Shares closed…",
+   "content_text": "---\ntitle: \"No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…\"\ndate: \"2026-12-14T01:00:21.420Z\"\ncategory: \"stocks\"\nsource: \"bwb-stock-report\"\ntags: [\"banking-with-billy\", \"stocks\", \"markets\"]\n---\n\n# No published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and…\n\nNo published Q3 2026 consensus for revenue or EPS exists, with Zacks showing NA for the quarter ended September 2026 and for sales and earnings estimates, as BHP reports financially on a half-year basis. Shares closed at $73.93 on Dec 11, 2026 versus an 8-analyst average target of $76.75, 3.81% higher.\n\nInvestors are focused on the Q3 2026 operational review for the quarter ended 30 September 2026, specifically weak copper versus record iron ore. Copper fell 19% YoY to 400.7kt while iron ore rose 4% YoY to 66.5Mt, with FY27 guidance unchanged at 1,650-1,800kt copper and 260-272Mt iron ore.\n\n$BHP\n [📷](https://pbs.twimg.com/media/HZdfalmWYAA_QHq.jpg)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-14T01:00:21.420Z",
+   "tags": [
+    "stocks"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md",
+   "title": "A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…",
+   "summary": "A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in Attleboro on Saturday. [▻](",
+   "content_text": "---\ntitle: \"A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…\"\ndate: \"2026-12-13T22:00:20.716Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…\n\nA Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in Attleboro on Saturday. \n [▻](https://video.twimg.com/ext_tw_video/2132177573270454272/pu/vid/avc1/720x1280/Gv4GoQsM2hte_YoH.mp4)\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-13T22:00:20.716Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
+   "title": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…",
+   "summary": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets.",
+   "content_text": "---\ntitle: \"Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…\"\ndate: \"2026-12-13T19:00:20.268Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…\n\nJordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets. <https://t.co/2B08kDK9Rb>\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-13T19:00:20.268Z",
+   "tags": [
+    "markets"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
+   "title": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…",
+   "summary": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions.",
+   "content_text": "---\ntitle: \"Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…\"\ndate: \"2026-12-13T16:00:22.146Z\"\ncategory: \"markets\"\nsource: \"bwb-news-tv\"\ntags: [\"banking-with-billy\", \"markets\", \"markets\"]\n---\n\n# Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…\n\nCharlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions.\n\n---\n*Published by [Banking With Billy](https://bankingwithbilly.com) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links) · [Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)*\n",
+   "date_published": "2026-12-13T16:00:22.146Z",
+   "tags": [
+    "markets"
+   ]
+  }
+ ]
+}

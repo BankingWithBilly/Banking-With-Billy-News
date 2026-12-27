@@ -1,24 +1,106 @@
-# Markets
+# 📈 Markets
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
-## Recent Stories
+### [Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…](../markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md)
+<sub>2026-12-26 22:00 UTC</sub>
 
-- **2026-12-26** — [Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…](./2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md)
-- **2026-12-26** — [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](./2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md)
-- **2026-12-24** — [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](./2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md)
-- **2026-12-21** — [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading <https://t.co/yA32XMvBCu>](./2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md)
-- **2026-12-20** — [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](./2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md)
-- **2026-12-20** — [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](./2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md)
-- **2026-12-20** — [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](./2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md)
-- **2026-12-19** — [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](./2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md)
-- **2026-12-18** — [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](./2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md)
-- **2026-12-17** — [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](./2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md)
-- **2026-12-17** — [A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…](./2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md)
-- **2026-12-16** — [Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…](./2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md)
-- **2026-12-15** — [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](./2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md)
-- **2026-12-15** — [WATCH: Live From Studio 6B \| December 14, 2026 <https://t.co/F2Wh8Kkcp8>](./2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md)
-- **2026-12-14** — [One month since the first Starship catch.](./2026-12-14-one-month-since-the-first-starship-catch-869395.md)
+Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on unseen data. He added Astra 6.3 helped him build 20 trading strategies in a week.
+
+### [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](../markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md)
+<sub>2026-12-26 01:00 UTC</sub>
+
+𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want [📷]( [📷](
+
+### [TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN](../markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md)
+<sub>2026-12-24 19:00 UTC</sub>
+
+TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…
+
+### [Asia OPEN \| Santa Claus Rally? Nvidia Faces New China Chip Restrictions \| US 23/5 Trading](../markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md)
+<sub>2026-12-21 01:00 UTC</sub>
+
+Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading
+
+### [Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…](../markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md)
+<sub>2026-12-20 22:00 UTC</sub>
+
+Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track…
+
+### [Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…](../markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md)
+<sub>2026-12-20 16:00 UTC</sub>
+
+Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision could be just a matter of time. Newly released Pentagon UFO files span nearly 80…
+
+### [“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…](../markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md)
+<sub>2026-12-20 01:00 UTC</sub>
+
+“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report. While the actress reportedly skipped the event…
+
+### [TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…](../markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md)
+<sub>2026-12-19 19:00 UTC</sub>
+
+TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The Epstein Files!
+
+### [ERIKA KIRK on the road to 2028: “We either adapt or we lose.”](../markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md)
+<sub>2026-12-18 01:00 UTC</sub>
+
+ERIKA KIRK on the road to 2028: “We either adapt or we lose.” “We have to be a little bit more bold and creative and even a little bit more fearless to save this country.” Download the Fox News app or go to for more.…
+
+### [Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…](../markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md)
+<sub>2026-12-17 19:00 UTC</sub>
+
+Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says gold is at $3,700/oz after a correction deeper than in the financial crisis, in a…
+
+### [A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…](../markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md)
+<sub>2026-12-17 01:00 UTC</sub>
+
+A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally shot last week by an off-duty CBP agent. Here’s where the investigation…
+
+### [Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4…](../markets/2026-12-16-michael-a-gayed-said-jojo-tracks-utilities-credit-spreads-and-ma-199257.md)
+<sub>2026-12-16 19:00 UTC</sub>
+
+Michael A. Gayed said JOJO tracks utilities, credit spreads and macro risk as core warning signals for credit investors. He pointed to Q4 2018, when high yield fell 5.9% and the S&P 500 dropped 19.35%, to show the cost…
+
+### [A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family.](../markets/2026-12-15-a-woman-entrusted-with-caring-for-an-elderly-dementia-patient-ge-928451.md)
+<sub>2026-12-15 19:00 UTC</sub>
+
+A woman entrusted with caring for an elderly dementia patient gets caught stealing from him by his own family. Lesley Taylor casually sings as she helps herself to money from the 80-year-old’s wallet. Her expression…
+
+### [WATCH: Live From Studio 6B \| December 14, 2026](../markets/2026-12-15-watch-live-from-studio-6b-december-14-2026-https-t-co-f2wh8kkcp8-252021.md)
+<sub>2026-12-15 01:00 UTC</sub>
+
+WATCH: Live From Studio 6B | December 14, 2026
+
+### [One month since the first Starship catch.](../markets/2026-12-14-one-month-since-the-first-starship-catch-869395.md)
+<sub>2026-12-14 19:00 UTC</sub>
+
+One month since the first Starship catch. Flight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → [▻](
+
+### [A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in…](../markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md)
+<sub>2026-12-13 22:00 UTC</sub>
+
+A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in Attleboro on Saturday. [▻](
+
+### [Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…](../markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md)
+<sub>2026-12-13 19:00 UTC</sub>
+
+Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets.
+
+### [Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…](../markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md)
+<sub>2026-12-13 16:00 UTC</sub>
+
+Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions.
+
+### [After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.](../markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md)
+<sub>2026-12-13 13:00 UTC</sub>
+
+After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks. Democratic Mayor Brandon Johnson and the Obama Foundation are backing a proposal to rename the 550-acre…
+
+### [Do you believe in income fairies?](../markets/2026-12-12-do-you-believe-in-income-fairies-761641.md)
+<sub>2026-12-12 22:00 UTC</sub>
+
+Do you believe in income fairies? [▻](
 
 ---
-[Back to Banking With Billy News](../README.md) · [RSS Feed](../feed.xml) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)
+[← All desks](../README.md)

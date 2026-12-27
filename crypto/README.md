@@ -1,12 +1,26 @@
-# Crypto
+# 🪙 Crypto
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
-## Recent Stories
+### [AML CRYPTO LEADS INVESTIGATION](../crypto/2026-12-26-aml-crypto-leads-investigation-278168.md)
+<sub>2026-12-26 16:00 UTC</sub>
 
-- **2026-12-26** — [AML CRYPTO LEADS INVESTIGATION](./2026-12-26-aml-crypto-leads-investigation-278168.md)
-- **2026-12-25** — [U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…](./2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md)
-- **2026-12-20** — [JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀](./2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md)
+AML CRYPTO LEADS INVESTIGATION 26 Dec hack drains over $2M across multiple networks.
+
+### [U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…](../crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md)
+<sub>2026-12-25 22:00 UTC</sub>
+
+U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions,…
+
+### [JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀](../crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md)
+<sub>2026-12-20 13:00 UTC</sub>
+
+JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀 "An orange dot for Christmas."
+
+### [🚨 TRUMP MEDIA MOVES 300 BTC WORTH $14.2M TO BINANCE IN 24 HOURS!](../crypto/2026-12-12-trump-media-moves-300-btc-worth-14-2m-to-binance-in-24-hours-153617.md)
+<sub>2026-12-12 19:00 UTC</sub>
+
+🚨 TRUMP MEDIA MOVES 300 BTC WORTH $14.2M TO BINANCE IN 24 HOURS! POTENTIAL SELLING PRESSURE?
 
 ---
-[Back to Banking With Billy News](../README.md) · [RSS Feed](../feed.xml) · [All Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)
+[← All desks](../README.md)

@@ -1,5 +1,16 @@
-# Daily Recaps
+# 🗞️ Daily Recaps
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
-Articles in this desk are archived here automatically from [Banking With Billy](https://bankingwithbilly.com).
+### [Daily Recap: December 26, 2026](../daily-recaps/2026-12-26.md)
+<sub>2026-12-26 23:59 UTC</sub>
+
+3 stories. Leading: Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…
+
+### [Daily Recap: December 24, 2026](../daily-recaps/2026-12-24.md)
+<sub>2026-12-24 23:59 UTC</sub>
+
+3 stories. Leading: 🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.
+
+---
+[← All desks](../README.md)
