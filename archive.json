@@ -1,8 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T20:10:30.290Z",
+ "updatedAt": "2026-12-27T20:15:10.861Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586838023621054484",
+   "path": "markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md",
+   "title": "Trump speaks out on potential US military operation in Cuba",
+   "summary": "President Trump said Cuba is building missiles and drones across the country and called it \"an opportunity to free Cuba,\" according to @TreyYingst following a phone call with the President. At least a dozen US Air Force refueling planes have moved into Florida and a US Navy ship sits 7 miles off Eastern Cuba.",
+   "desk": "markets",
+   "date": "2026-12-27T20:07:46.856Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md"
+  },
+  {
+   "id": "1586837768104050843",
+   "path": "ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md",
+   "title": "David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”",
+   "summary": "David Sacks said Anthropic is the riskiest superintelligence company “by any objective measure,” citing several factors and extending earlier criticism of its safety framing.",
+   "desk": "ai",
+   "date": "2026-12-27T20:06:45.936Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md"
+  },
   {
    "id": "1586836760460271831",
    "path": "economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md",
@@ -15,6 +41,21 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md"
+  },
+  {
+   "id": "1586835261264765193",
+   "path": "crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md",
+   "title": "Adam Livingston Challenges View That Bitcoin Is Too Risky",
+   "summary": "Adam Livingston disputed the idea that Bitcoin is too risky, citing advisory guidance on diversified holdings and the small share of Bitcoin supply left to issue.",
+   "desk": "crypto",
+   "date": "2026-12-27T19:56:48.259Z",
+   "tickers": [
+    "BTC"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md"
   },
   {
    "id": "1586834253348470868",
@@ -71,6 +112,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-palantir-analyst-targets-average-227-248-mean-within-reach-of-cu-267448.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-27-palantir-analyst-targets-average-227-248-mean-within-reach-of-cu-267448.md"
+  },
+  {
+   "id": "1586809833439494316",
+   "path": "stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md",
+   "title": "Goldman Sachs: Retail investors bought record $336.4 billion in US equities in 2026",
+   "summary": "Retail investors purchased a record $336.4 billion in US equities in 2026, according to Goldman Sachs estimates. The purchases cover S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs.",
+   "desk": "stocks",
+   "date": "2026-12-27T18:15:45.793Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md"
   },
   {
    "id": "recap-2026-12-26",

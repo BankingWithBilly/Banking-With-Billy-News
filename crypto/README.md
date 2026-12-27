@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Adam Livingston Challenges View That Bitcoin Is Too Risky](../crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md)
+<sub>2026-12-27 19:56 UTC</sub>
+
+Adam Livingston disputed the idea that Bitcoin is too risky, citing advisory guidance on diversified holdings and the small share of Bitcoin supply left to issue.
+
 ### [AML CRYPTO LEADS INVESTIGATION](../crypto/2026-12-26-aml-crypto-leads-investigation-278168.md)
 <sub>2026-12-26 16:00 UTC</sub>
 

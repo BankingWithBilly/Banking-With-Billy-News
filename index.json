@@ -1,10 +1,26 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T20:10:30.290Z",
+ "updatedAt": "2026-12-27T20:15:10.861Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trump speaks out on potential US military operation in Cuba",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-speaks-out-on-potential-us-military-operation-in-cuba-054484.md",
+   "publishedAt": "2026-12-27T20:07:46.856Z",
+   "excerpt": "President Trump said Cuba is building missiles and drones across the country and called it \"an opportunity to free Cuba,\" according to @TreyYingst following a phone call with the President. At least a dozen US Air Force refueling planes have moved into Florida and a US Navy ship sits 7 miles off Eastern Cuba."
+  },
+  {
+   "title": "David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”",
+   "category": "ai",
+   "filePath": "ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md",
+   "publishedAt": "2026-12-27T20:06:45.936Z",
+   "excerpt": "David Sacks said Anthropic is the riskiest superintelligence company “by any objective measure,” citing several factors and extending earlier criticism of its safety framing."
+  },
   {
    "title": "Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less",
    "category": "economy",
@@ -12,6 +28,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md",
    "publishedAt": "2026-12-27T20:02:45.695Z",
    "excerpt": "Goldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. According to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases."
+  },
+  {
+   "title": "Adam Livingston Challenges View That Bitcoin Is Too Risky",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md",
+   "publishedAt": "2026-12-27T19:56:48.259Z",
+   "excerpt": "Adam Livingston disputed the idea that Bitcoin is too risky, citing advisory guidance on diversified holdings and the small share of Bitcoin supply left to issue."
   },
   {
    "title": "Alphabet's Anthropic and SpaceX investments raise concentration risk questions",
@@ -36,6 +60,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-palantir-analyst-targets-average-227-248-mean-within-reach-of-cu-267448.md",
    "publishedAt": "2026-12-27T19:00:51.299Z",
    "excerpt": "Analysts’ verified targets for Palantir range from $80 to $274, averaging $227, while the arithmetic mean of those above the current ~$208 price is $248."
+  },
+  {
+   "title": "Goldman Sachs: Retail investors bought record $336.4 billion in US equities in 2026",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md",
+   "publishedAt": "2026-12-27T18:15:45.793Z",
+   "excerpt": "Retail investors purchased a record $336.4 billion in US equities in 2026, according to Goldman Sachs estimates. The purchases cover S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs."
   },
   {
    "title": "Daily Recap: December 26, 2026",

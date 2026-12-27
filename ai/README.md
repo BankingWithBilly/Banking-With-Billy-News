@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [David Sacks calls Anthropic riskiest superintelligence company “by any objective measure”](../ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md)
+<sub>2026-12-27 20:06 UTC</sub>
+
+David Sacks said Anthropic is the riskiest superintelligence company “by any objective measure,” citing several factors and extending earlier criticism of its safety framing.
+
 ### [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](../ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md)
 <sub>2026-12-24 22:00 UTC</sub>
 

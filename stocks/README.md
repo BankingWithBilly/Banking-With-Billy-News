@@ -12,6 +12,11 @@ A post citing Alphabet SEC filings and Anthropic IPO materials says the company'
 
 Analysts’ verified targets for Palantir range from $80 to $274, averaging $227, while the arithmetic mean of those above the current ~$208 price is $248.
 
+### [Goldman Sachs: Retail investors bought record $336.4 billion in US equities in 2026](../stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md)
+<sub>2026-12-27 18:15 UTC</sub>
+
+Retail investors purchased a record $336.4 billion in US equities in 2026, according to Goldman Sachs estimates. The purchases cover S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs.
+
 ### [Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…](../stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md)
 <sub>2026-12-21 13:00 UTC</sub>
 
