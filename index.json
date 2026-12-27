@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T22:09:15.621Z",
+ "updatedAt": "2026-12-27T23:06:58.273Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trump Vows Not to Sign AI Chip Export Restriction Bill",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
+   "publishedAt": "2026-12-27T23:03:50.550Z",
+   "excerpt": "President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China."
+  },
+  {
+   "title": "Radomir Saicic projected to win Serbia presidential election",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
+   "publishedAt": "2026-12-27T23:00:51.484Z",
+   "excerpt": "A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote."
+  },
+  {
+   "title": "America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
+   "publishedAt": "2026-12-27T23:00:51.061Z",
+   "excerpt": "The United States celebrated its 250th year in 2026 with events including UFC on the South Lawn, IndyCar races past the Capitol, and fireworks at Mount Rushmore. President Trump said “The best is yet to come.”"
+  },
+  {
+   "title": "Post flags semiconductor volatility and geopolitical uncertainty",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
+   "publishedAt": "2026-12-27T22:55:53.150Z",
+   "excerpt": "A post says the semiconductor industry has recorded 33 trading sessions in 2026 with daily index moves of at least 5%, the highest frequency since 2002, and that a latest development adds uncertainty heading into 2027."
+  },
   {
    "title": "Trump says Cuba is building missile and drone capabilities",
    "category": "markets",

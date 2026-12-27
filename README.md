@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-71 articles · last updated 2026-12-27 22:09 UTC
+75 articles · last updated 2026-12-27 23:06 UTC
 
 </div>
 
 ## Top story
-### [Trump says Cuba is building missile and drone capabilities](./markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md)
-President Trump told Fox News that Cuba is building up missile and drone capabilities as tensions with Washington escalate. He also addressed Iran's military activity and Israel's strike against Hezbollah.
+### [Trump Vows Not to Sign AI Chip Export Restriction Bill](./economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md)
+President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-27 23:00 | 🏛️ Economy | [Radomir Saicic projected to win Serbia presidential election](./economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md) |
+| 12-27 23:00 | 🏛️ Economy | [America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks](./economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md) |
+| 12-27 22:55 | 📈 Markets | [Post flags semiconductor volatility and geopolitical uncertainty](./markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md) |
+| 12-27 22:04 | 📈 Markets | [Trump says Cuba is building missile and drone capabilities](./markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md) |
 | 12-27 22:04 | 📈 Markets | [Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks](./markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md) |
 | 12-27 22:03 | 🏛️ Economy | [Dr Hussam Abu Safia enters third year in Israeli detention without charge](./economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md) |
 | 12-27 21:30 | 🏦 Banking | [Axis Bank reports cybersecurity incident; services unaffected](./banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md) |
@@ -38,19 +42,15 @@ President Trump told Fox News that Cuba is building up missile and drone capabil
 | 12-27 18:15 | 🏢 Stocks | [Goldman Sachs: Retail investors bought record $336.4 billion in US equities in 2026](./stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md) |
 | 12-26 22:00 | 📈 Markets | [Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…](./markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md) |
 | 12-26 16:00 | 🪙 Crypto | [AML CRYPTO LEADS INVESTIGATION](./crypto/2026-12-26-aml-crypto-leads-investigation-278168.md) |
-| 12-26 13:00 | 🏛️ Economy | [Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…](./economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md) |
-| 12-26 01:00 | 📈 Markets | [𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want](./markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md) |
-| 12-25 22:00 | 🪙 Crypto | [U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…](./crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md) |
-| 12-24 22:00 | 🤖 AI | [🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.](./ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 25 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 26 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 10 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 13 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 16 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump Vows Not to Sign AI Chip Export Restriction Bill](../economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md)
+<sub>2026-12-27 23:03 UTC</sub>
+
+President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China.
+
+### [Radomir Saicic projected to win Serbia presidential election](../economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md)
+<sub>2026-12-27 23:00 UTC</sub>
+
+A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote.
+
+### [America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks](../economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md)
+<sub>2026-12-27 23:00 UTC</sub>
+
+The United States celebrated its 250th year in 2026 with events including UFC on the South Lawn, IndyCar races past the Capitol, and fireworks at Mount Rushmore. President Trump said “The best is yet to come.”
+
 ### [Dr Hussam Abu Safia enters third year in Israeli detention without charge](../economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md)
 <sub>2026-12-27 22:03 UTC</sub>
 

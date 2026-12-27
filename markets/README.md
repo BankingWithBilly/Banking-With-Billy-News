@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Post flags semiconductor volatility and geopolitical uncertainty](../markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md)
+<sub>2026-12-27 22:55 UTC</sub>
+
+A post says the semiconductor industry has recorded 33 trading sessions in 2026 with daily index moves of at least 5%, the highest frequency since 2002, and that a latest development adds uncertainty heading into 2027.
+
 ### [Trump says Cuba is building missile and drone capabilities](../markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md)
 <sub>2026-12-27 22:04 UTC</sub>
 

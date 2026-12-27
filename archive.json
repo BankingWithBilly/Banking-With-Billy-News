@@ -1,8 +1,77 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T22:09:15.621Z",
+ "updatedAt": "2026-12-27T23:06:58.273Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586882330964795403",
+   "path": "economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
+   "title": "Trump Vows Not to Sign AI Chip Export Restriction Bill",
+   "summary": "President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China.",
+   "desk": "economy",
+   "date": "2026-12-27T23:03:50.550Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/jxLub09jw7"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md"
+  },
+  {
+   "id": "1586881579907551334",
+   "path": "economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
+   "title": "Radomir Saicic projected to win Serbia presidential election",
+   "summary": "A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote.",
+   "desk": "economy",
+   "date": "2026-12-27T23:00:51.484Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/Oqj98s44D1"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md"
+  },
+  {
+   "id": "1586881578133364966",
+   "path": "economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
+   "title": "America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks",
+   "summary": "The United States celebrated its 250th year in 2026 with events including UFC on the South Lawn, IndyCar races past the Capitol, and fireworks at Mount Rushmore. President Trump said “The best is yet to come.”",
+   "desk": "economy",
+   "date": "2026-12-27T23:00:51.061Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/gPHiho67cQ"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md"
+  },
+  {
+   "id": "1586880328604327956",
+   "path": "markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
+   "title": "Post flags semiconductor volatility and geopolitical uncertainty",
+   "summary": "A post says the semiconductor industry has recorded 33 trading sessions in 2026 with daily index moves of at least 5%, the highest frequency since 2002, and that a latest development adds uncertainty heading into 2027.",
+   "desk": "markets",
+   "date": "2026-12-27T22:55:53.150Z",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "MU",
+    "TSM",
+    "ASML",
+    "AMAT",
+    "LRCX"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/VqPL5MdTDW"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md"
+  },
   {
    "id": "1586867486903500903",
    "path": "markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md",
