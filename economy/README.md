@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](../economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md)
+<sub>2026-12-27 23:30 UTC</sub>
+
+Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country.
+
+### [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](../economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md)
+<sub>2026-12-27 23:30 UTC</sub>
+
+Two astronauts carried out a second spacewalk Sunday to repair a broken cooling system on the International Space Station, but NASA said another excursion will be required.
+
 ### [Trump Vows Not to Sign AI Chip Export Restriction Bill](../economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md)
 <sub>2026-12-27 23:03 UTC</sub>
 

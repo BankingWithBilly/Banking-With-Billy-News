@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](../ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md)
+<sub>2026-12-27 23:26 UTC</sub>
+
+Noah Smith argues that practices once blamed for weakening Japanese firms may be better suited to the AI era than modern orthodoxy suggests. He cites hiring generalists, broad diversification, and lifetime employment.
+
 ### [Allegedly ChatGPT-hallucinated complaint triggers journal review](../ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md)
 <sub>2026-12-27 21:11 UTC</sub>
 

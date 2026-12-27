@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](../markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md)
+<sub>2026-12-27 23:26 UTC</sub>
+
+Brian Shannon flagged a weekly video note covering stock market, Bitcoin and GLD analysis for the week ending Dec. 24. The note lists focus tickers including SPY, QQQ, IWM, SMH, XBI, MU, NVDA, ANF and TLT.
+
 ### [Post flags semiconductor volatility and geopolitical uncertainty](../markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md)
 <sub>2026-12-27 22:55 UTC</sub>
 

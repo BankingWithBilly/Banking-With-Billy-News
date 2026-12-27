@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T23:06:58.273Z",
+ "updatedAt": "2026-12-27T23:37:31.041Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",
+   "publishedAt": "2026-12-27T23:30:57.078Z",
+   "excerpt": "Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country."
+  },
+  {
+   "title": "Astronauts complete second ISS spacewalk to fix cooling system; more work needed",
+   "category": "economy",
+   "filePath": "economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md",
+   "publishedAt": "2026-12-27T23:30:53.787Z",
+   "excerpt": "Two astronauts carried out a second spacewalk Sunday to repair a broken cooling system on the International Space Station, but NASA said another excursion will be required."
+  },
+  {
+   "title": "Noah Smith Says Old Japanese Firm Practices May Suit AI Era",
+   "category": "ai",
+   "filePath": "ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
+   "publishedAt": "2026-12-27T23:26:52.025Z",
+   "excerpt": "Noah Smith argues that practices once blamed for weakening Japanese firms may be better suited to the AI era than modern orthodoxy suggests. He cites hiring generalists, broad diversification, and lifetime employment."
+  },
+  {
+   "title": "Brian Shannon flags weekly video note on markets, Bitcoin and GLD",
+   "category": "markets",
+   "filePath": "markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
+   "publishedAt": "2026-12-27T23:26:50.983Z",
+   "excerpt": "Brian Shannon flagged a weekly video note covering stock market, Bitcoin and GLD analysis for the week ending Dec. 24. The note lists focus tickers including SPY, QQQ, IWM, SMH, XBI, MU, NVDA, ANF and TLT."
+  },
   {
    "title": "Trump Vows Not to Sign AI Chip Export Restriction Bill",
    "category": "economy",
