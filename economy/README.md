@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Cuban UN ambassador denies attack plans and US talks](../economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md)
+<sub>2026-12-28 20:16 UTC</sub>
+
+Ernesto Soberón Guzmán, Cuba's ambassador to the United Nations, said Cuba never developed plans to attack the United States. He also denied any conversation between the Cuban and U.S. governments.
+
 ### [Former military spokesman appointed national spokesman and head of public diplomacy](../economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md)
 <sub>2026-12-28 20:00 UTC</sub>
 

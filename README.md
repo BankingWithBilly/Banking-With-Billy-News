@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-204 articles · last updated 2026-12-28 20:05 UTC
+208 articles · last updated 2026-12-28 20:26 UTC
 
 </div>
 
 ## Top story
-### [Former military spokesman appointed national spokesman and head of public diplomacy](./economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md)
-Daniel Hagari, previously Israel’s military spokesman, has been appointed as the country’s national spokesman and head of its public diplomacy directorate.
+### [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md)
+The New York Times reports that Sam Altman's Napa ranch is getting backup generators, security gates, and a solar microgrid. OpenAI says any link to doomsday prep is speculation.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 20:16 | 🏛️ Economy | [Cuban UN ambassador denies attack plans and US talks](./economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md) |
+| 12-28 20:14 | 🏢 Stocks | [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](./stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md) |
+| 12-28 20:05 | 🏢 Stocks | [Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis](./stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md) |
+| 12-28 20:00 | 🏛️ Economy | [Former military spokesman appointed national spokesman and head of public diplomacy](./economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md) |
 | 12-28 19:59 | 🏛️ Economy | [Cuban President Addresses Crowd Outside US Embassy in Havana](./economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md) |
 | 12-28 19:56 | 🏛️ Economy | [Jeffries Says House Democrats Will Advance Cuba War Powers Resolution](./economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md) |
 | 12-28 19:53 | 📈 Markets | [Interview with Bryan Roney postponed over legal developments](./markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md) |
@@ -38,20 +42,16 @@ Daniel Hagari, previously Israel’s military spokesman, has been appointed as t
 | 12-28 16:08 | 🤖 AI | [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](./ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md) |
 | 12-28 16:01 | 🏛️ Economy | [Global primary energy demand projected to rise 23% by 2050](./economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md) |
 | 12-28 16:01 | 📈 Markets | [U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982](./markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md) |
-| 12-28 15:59 | 🏛️ Economy | [Trump warns Cuba against retaliation after claimed US strike](./economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md) |
-| 12-28 15:53 | ⚛️ Quantum Computing | [Quantum Stocks Fall Again Amid Sector Weakness](./quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md) |
-| 12-28 12:02 | 🏛️ Economy | [Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event](./economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md) |
-| 12-28 12:02 | 📈 Markets | [Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead](./markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 20 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 22 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 81 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 28 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 82 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 29 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 12 | 2026-12-28 | High-priority developing stories and rapid market alerts. |

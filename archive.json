@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T20:05:23.440Z",
+ "updatedAt": "2026-12-28T20:26:33.333Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587202518646259903",
+   "path": "ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
+   "title": "Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid",
+   "summary": "The New York Times reports that Sam Altman's Napa ranch is getting backup generators, security gates, and a solar microgrid. OpenAI says any link to doomsday prep is speculation.",
+   "desk": "ai",
+   "date": "2026-12-28T20:16:09.242Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md"
+  },
+  {
+   "id": "1587202516679000296",
+   "path": "economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md",
+   "title": "Cuban UN ambassador denies attack plans and US talks",
+   "summary": "Ernesto Soberón Guzmán, Cuba's ambassador to the United Nations, said Cuba never developed plans to attack the United States. He also denied any conversation between the Cuban and U.S. governments.",
+   "desk": "economy",
+   "date": "2026-12-28T20:16:08.773Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/mrBwEh4fIK"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md"
+  },
+  {
+   "id": "1587202014545318049",
+   "path": "stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md",
+   "title": "William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon",
+   "summary": "William Blair has named 12 large-cap stock picks for 2027 as its highest-conviction ideas for the year, according to analyst Jesse Cohen. Alphabet and Amazon are among the highlighted names.",
+   "desk": "stocks",
+   "date": "2026-12-28T20:14:09.055Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/9SGTp3GNTU"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md"
+  },
+  {
+   "id": "1587199753832108108",
+   "path": "stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md",
+   "title": "Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis",
+   "summary": "Steve Eisman said he sold his Nvidia position because his thesis is in doubt. Nvidia shares fell 1.3% Monday morning to $140.01.",
+   "desk": "stocks",
+   "date": "2026-12-28T20:05:10.059Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/caaXLIz4TF"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md"
+  },
   {
    "id": "1587198492437250049",
    "path": "economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md",

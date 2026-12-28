@@ -2,6 +2,16 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](../stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md)
+<sub>2026-12-28 20:14 UTC</sub>
+
+William Blair has named 12 large-cap stock picks for 2027 as its highest-conviction ideas for the year, according to analyst Jesse Cohen. Alphabet and Amazon are among the highlighted names.
+
+### [Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis](../stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md)
+<sub>2026-12-28 20:05 UTC</sub>
+
+Steve Eisman said he sold his Nvidia position because his thesis is in doubt. Nvidia shares fell 1.3% Monday morning to $140.01.
+
 ### [Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue](../stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md)
 <sub>2026-12-28 18:54 UTC</sub>
 

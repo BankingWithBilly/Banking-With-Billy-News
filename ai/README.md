@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](../ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md)
+<sub>2026-12-28 20:16 UTC</sub>
+
+The New York Times reports that Sam Altman's Napa ranch is getting backup generators, security gates, and a solar microgrid. OpenAI says any link to doomsday prep is speculation.
+
 ### [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](../ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md)
 <sub>2026-12-28 19:46 UTC</sub>
 
