@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-216 articles · last updated 2026-12-28 22:09 UTC
+220 articles · last updated 2026-12-28 23:12 UTC
 
 </div>
 
 ## Top story
-### [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md)
-The United States struck a military facility and naval shipyard in the Port of Havana on December 28, 2026. President Donald Trump described it as a precision strike against Cuba to eliminate its offensive drone and missile program.
+### [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md)
+A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 23:01 | 🤖 AI | [Elon Musk Claims AI Could Cause Deflation Through Abundance](./ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md) |
+| 12-28 22:58 | 🏢 Stocks | [SpaceX to give two shares per Trump Account, Bessent says](./stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md) |
+| 12-28 22:55 | 🏛️ Economy | [Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence](./economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md) |
+| 12-28 22:02 | 🏛️ Economy | [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md) |
 | 12-28 22:01 | 🏛️ Economy | [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](./economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md) |
 | 12-28 21:45 | 🏢 Stocks | [Major 13F adjustments see large cuts and new buys](./stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md) |
 | 12-28 21:01 | 🏛️ Economy | [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md) |
@@ -38,23 +42,19 @@ The United States struck a military facility and naval shipyard in the Port of H
 | 12-28 19:45 | 🪙 Crypto | [Attackers Drain About 220 Million VELO Tokens From 733 Wallets](./crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md) |
 | 12-28 18:57 | 🪙 Crypto | [Crypto commentator Ivan Liljeqvist calls market "so boring"](./crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md) |
 | 12-28 18:54 | 🏛️ Economy | [Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard](./economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md) |
-| 12-28 18:54 | 🏢 Stocks | [Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue](./stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md) |
-| 12-28 18:52 | 🤖 AI | [Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse](./ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md) |
-| 12-28 18:03 | 📈 Markets | [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](./markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md) |
-| 12-28 18:01 | 🏛️ Economy | [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](./economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 24 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 25 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 88 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 29 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 90 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 30 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 12 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 13 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence](../economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md)
+<sub>2026-12-28 22:55 UTC</sub>
+
+Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture.
+
 ### [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](../economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md)
 <sub>2026-12-28 17:01 UTC</sub>
 

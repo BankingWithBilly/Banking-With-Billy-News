@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [SpaceX to give two shares per Trump Account, Bessent says](../stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md)
+<sub>2026-12-28 22:58 UTC</sub>
+
+Treasury Secretary Scott Bessent said SpaceX will grant two shares per claimed Trump Account.
+
 ### [Major 13F adjustments see large cuts and new buys](../stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md)
 <sub>2026-12-28 21:45 UTC</sub>
 

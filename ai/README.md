@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Elon Musk Claims AI Could Cause Deflation Through Abundance](../ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md)
+<sub>2026-12-28 23:01 UTC</sub>
+
+Elon Musk believes AI will produce so many goods and services that it will lead to deflation. The publisher's analysis suggests that this age of abundance may take longer to arrive.
+
 ### [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](../ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md)
 <sub>2026-12-28 20:16 UTC</sub>
 

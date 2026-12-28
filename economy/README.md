@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](../economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md)
+<sub>2026-12-28 23:02 UTC</sub>
+
+A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon.
+
+### [Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence](../economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md)
+<sub>2026-12-28 22:55 UTC</sub>
+
+Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture.
+
 ### [US strikes military facility and naval shipyard in Havana port](../economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md)
 <sub>2026-12-28 22:02 UTC</sub>
 

@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T22:09:49.919Z",
+ "updatedAt": "2026-12-28T23:12:19.929Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587244295373594706",
+   "path": "economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
+   "title": "Declassified document shows Blair media guidance linking Islamic terrorism to Israel",
+   "summary": "A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon.",
+   "desk": "economy",
+   "date": "2026-12-28T23:02:09.590Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md"
+  },
+  {
+   "id": "1587244056667492383",
+   "path": "ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
+   "title": "Elon Musk Claims AI Could Cause Deflation Through Abundance",
+   "summary": "Elon Musk believes AI will produce so many goods and services that it will lead to deflation. The publisher's analysis suggests that this age of abundance may take longer to arrive.",
+   "desk": "ai",
+   "date": "2026-12-28T23:01:12.678Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/eLQxFuwwWA"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md"
+  },
+  {
+   "id": "1587243288270733534",
+   "path": "stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
+   "title": "SpaceX to give two shares per Trump Account, Bessent says",
+   "summary": "Treasury Secretary Scott Bessent said SpaceX will grant two shares per claimed Trump Account.",
+   "desk": "stocks",
+   "date": "2026-12-28T22:58:09.478Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md"
+  },
+  {
+   "id": "1587242538060873791",
+   "path": "economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
+   "title": "Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence",
+   "summary": "Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture.",
+   "desk": "economy",
+   "date": "2026-12-28T22:55:10.614Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md"
+  },
   {
    "id": "1587229196483043529",
    "path": "economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md",

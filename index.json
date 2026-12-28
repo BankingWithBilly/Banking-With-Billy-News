@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T22:09:49.919Z",
+ "updatedAt": "2026-12-28T23:12:19.929Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Declassified document shows Blair media guidance linking Islamic terrorism to Israel",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
+   "publishedAt": "2026-12-28T23:02:09.590Z",
+   "excerpt": "A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon."
+  },
+  {
+   "title": "Elon Musk Claims AI Could Cause Deflation Through Abundance",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
+   "publishedAt": "2026-12-28T23:01:12.678Z",
+   "excerpt": "Elon Musk believes AI will produce so many goods and services that it will lead to deflation. The publisher's analysis suggests that this age of abundance may take longer to arrive."
+  },
+  {
+   "title": "SpaceX to give two shares per Trump Account, Bessent says",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
+   "publishedAt": "2026-12-28T22:58:09.478Z",
+   "excerpt": "Treasury Secretary Scott Bessent said SpaceX will grant two shares per claimed Trump Account."
+  },
+  {
+   "title": "Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
+   "publishedAt": "2026-12-28T22:55:10.614Z",
+   "excerpt": "Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture."
+  },
   {
    "title": "US strikes military facility and naval shipyard in Havana port",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
    "publishedAt": "2026-12-28T04:01:02.107Z",
    "excerpt": "Shein, a Chinese e-retailer, has spent years sounding out various potential stock market listings. Its valuation has collapsed."
-  },
-  {
-   "title": "Awami League supporters board buses in Kolkata ahead of Hasina's planned return",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md",
-   "publishedAt": "2026-12-28T03:30:59.587Z",
-   "excerpt": "Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post."
-  },
-  {
-   "title": "Silver on track for worst year since 1981 as futures fall 39%",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md",
-   "publishedAt": "2026-12-28T03:27:59.604Z",
-   "excerpt": "Silver futures settled at $42.75 on Thursday, down 39% from the end of 2025, while SLV closed at $38.30, up 1.2% on the day but about 41% lower for the year."
-  },
-  {
-   "title": "U.S. Bank Employment Fell by 13,700 in Q3 2026",
-   "category": "banking",
-   "filePath": "banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md",
-   "publishedAt": "2026-12-28T03:18:59.617Z",
-   "excerpt": "U.S. bank employment dropped by 13,700 in the third quarter of 2026, according to the source post. The industry remains about 90,000 jobs below its early 2023 peak even as assets continue to climb."
-  },
-  {
-   "title": "Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
-   "publishedAt": "2026-12-28T03:16:59.625Z",
-   "excerpt": "Goldman Sachs said productivity growth should remain above 2% in 2027, citing confidence in the AI investment cycle. The bank also sees AI infrastructure spending at $1.3 trillion in 2027 and data center deployments reaching 57 GW by 2028."
   }
  ]
 }
