@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Economist Says WSJ Story Missed Competitive Market Response Point](../economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md)
+<sub>2026-12-28 01:01 UTC</sub>
+
+Economist Brian Albrecht said a Wall Street Journal story missed a key point about competitive markets responding to industry-wide cost shocks. He also said the analysis lacked price data and a counterfactual baseline.
+
+### [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](../economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md)
+<sub>2026-12-28 01:01 UTC</sub>
+
+A police officer was shot dead and another injured during riots in Bangladesh ahead of former Prime Minister Sheikh Hasina’s expected return from exile in India. Prosecutors say she faces arrest if she crosses the border.
+
 ### [Young Israeli man calls for death of Arabs, exclusion from country](../economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md)
 <sub>2026-12-28 00:41 UTC</sub>
 

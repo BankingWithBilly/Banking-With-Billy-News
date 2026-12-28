@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-99 articles · last updated 2026-12-28 00:53 UTC
+103 articles · last updated 2026-12-28 01:12 UTC
 
 </div>
 
 ## Top story
-### [Young Israeli man calls for death of Arabs, exclusion from country](./economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md)
-A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.
+### [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](./markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md)
+Wells Fargo projects memory will account for roughly 55% of total semiconductor industry revenue, exceeding all other chip categories combined, even as DRAM and NAND prices are forecast to decline between 2027 and 2029.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 01:01 | 🏛️ Economy | [Economist Says WSJ Story Missed Competitive Market Response Point](./economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md) |
+| 12-28 01:01 | 🏛️ Economy | [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](./economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md) |
+| 12-28 01:00 | 📈 Markets | [Texas Fine Arts Theatre to reopen after restoration begun in 2019](./markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md) |
+| 12-28 00:41 | 🏛️ Economy | [Young Israeli man calls for death of Arabs, exclusion from country](./economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md) |
 | 12-28 00:41 | 🏛️ Economy | [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](./economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md) |
 | 12-28 00:39 | 🏛️ Economy | [Israel denies involvement in latest Beirut air strikes, media report](./economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md) |
 | 12-28 00:38 | 🏢 Stocks | [Rocket Lab says 105th launch succeeded, keeping 2026 success rate](./stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md) |
@@ -38,19 +42,15 @@ A young Israeli man called for the death of Arabs and said no Arab should be all
 | 12-27 23:26 | 🤖 AI | [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](./ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md) |
 | 12-27 23:26 | 📈 Markets | [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](./markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md) |
 | 12-27 23:15 | 🏛️ Economy | [Serbia election key moment for student-backed protest movement](./economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md) |
-| 12-27 23:14 | 📈 Markets | [Futures point lower after Christmas break; chip bill and Iran tanker reports in focus](./markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md) |
-| 12-27 23:12 | 🏛️ Economy | [Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs](./economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md) |
-| 12-27 23:03 | 🏛️ Economy | [Trump Vows Not to Sign AI Chip Export Restriction Bill](./economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md) |
-| 12-27 23:00 | 🏛️ Economy | [Radomir Saicic projected to win Serbia presidential election](./economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 31 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 33 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 11 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 7 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 25 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 27 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 20 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

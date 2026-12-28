@@ -1,8 +1,71 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T00:53:04.172Z",
+ "updatedAt": "2026-12-28T01:12:59.260Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586912301322338366",
+   "path": "markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md",
+   "title": "Wells Fargo Projects Memory to Reach 55% of Chip Revenue",
+   "summary": "Wells Fargo projects memory will account for roughly 55% of total semiconductor industry revenue, exceeding all other chip categories combined, even as DRAM and NAND prices are forecast to decline between 2027 and 2029.",
+   "desk": "markets",
+   "date": "2026-12-28T01:02:56.040Z",
+   "tickers": [
+    "MU",
+    "SKHY",
+    "SNDK",
+    "WFC"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/oyNUWtykwH"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md"
+  },
+  {
+   "id": "1586912050322477168",
+   "path": "economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md",
+   "title": "Economist Says WSJ Story Missed Competitive Market Response Point",
+   "summary": "Economist Brian Albrecht said a Wall Street Journal story missed a key point about competitive markets responding to industry-wide cost shocks. He also said the analysis lacked price data and a counterfactual baseline.",
+   "desk": "economy",
+   "date": "2026-12-28T01:01:56.197Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md"
+  },
+  {
+   "id": "1586911815198179369",
+   "path": "economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md",
+   "title": "Police officer killed, another injured in Bangladesh riots ahead of Hasina return",
+   "summary": "A police officer was shot dead and another injured during riots in Bangladesh ahead of former Prime Minister Sheikh Hasina’s expected return from exile in India. Prosecutors say she faces arrest if she crosses the border.",
+   "desk": "economy",
+   "date": "2026-12-28T01:01:00.139Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/eEPyhkuJcl"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md"
+  },
+  {
+   "id": "1586911802682376273",
+   "path": "markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md",
+   "title": "Texas Fine Arts Theatre to reopen after restoration begun in 2019",
+   "summary": "A group of movie enthusiasts began restoring the abandoned Texas Fine Arts Theatre in 2019. The theater will soon reopen in what the post calls a much more promising landscape.",
+   "desk": "markets",
+   "date": "2026-12-28T01:00:57.155Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/C7FjpLu0fp"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md"
+  },
   {
    "id": "1586907012648931391",
    "path": "economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md",

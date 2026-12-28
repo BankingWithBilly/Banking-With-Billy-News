@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](../markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md)
+<sub>2026-12-28 01:02 UTC</sub>
+
+Wells Fargo projects memory will account for roughly 55% of total semiconductor industry revenue, exceeding all other chip categories combined, even as DRAM and NAND prices are forecast to decline between 2027 and 2029.
+
+### [Texas Fine Arts Theatre to reopen after restoration begun in 2019](../markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md)
+<sub>2026-12-28 01:00 UTC</sub>
+
+A group of movie enthusiasts began restoring the abandoned Texas Fine Arts Theatre in 2019. The theater will soon reopen in what the post calls a much more promising landscape.
+
 ### [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](../markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md)
 <sub>2026-12-28 00:04 UTC</sub>
 
