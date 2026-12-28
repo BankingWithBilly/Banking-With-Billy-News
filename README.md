@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-87 articles · last updated 2026-12-27 23:55 UTC
+91 articles · last updated 2026-12-28 00:07 UTC
 
 </div>
 
 ## Top story
-### [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
-A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.
+### [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md)
+Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders took a cautious approach. Supply risks remained elevated, but expectations of a 2027 oil glut and no confirmed major disruptions limited gains.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 00:01 | 🏛️ Economy | [Study estimates the economic cost faced by obese American women](./economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md) |
+| 12-28 00:00 | 🪙 Crypto | [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](./crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md) |
+| 12-28 00:00 | 🏛️ Economy | [Boat capsizes off Ecuador coast, killing at least six](./economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md) |
+| 12-27 23:41 | 🏛️ Economy | [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md) |
 | 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
 | 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
 | 12-27 23:36 | 🏛️ Economy | [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](./economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md) |
@@ -38,19 +42,15 @@ A suspected drunk driver was rescued by firefighters after her car went into a l
 | 12-27 21:30 | 🏦 Banking | [Axis Bank reports cybersecurity incident; services unaffected](./banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md) |
 | 12-27 21:13 | 📈 Markets | [Trump says U.S. has chance to free Cuba, cites drones and missiles](./markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md) |
 | 12-27 21:11 | 🤖 AI | [Allegedly ChatGPT-hallucinated complaint triggers journal review](./ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md) |
-| 12-27 21:09 | 🏛️ Economy | [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](./economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md) |
-| 12-27 21:00 | 🏛️ Economy | [Most EU countries spend larger GDP share on health than before COVID-19](./economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md) |
-| 12-27 21:00 | 🏛️ Economy | [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](./economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md) |
-| 12-27 21:00 | 📈 Markets | [Avengers: Doomsday leads Christmas box office with $118M](./markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 30 | 2026-12-27 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 31 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 5 | 2026-12-27 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 19 | 2026-12-27 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 6 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 21 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 18 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

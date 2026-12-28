@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](../crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md)
+<sub>2026-12-28 00:00 UTC</sub>
+
+According to the post, 17 guests from firms including Animoca Brands, Dragonfly, Morgan Stanley, and Base were asked about AI agents. The discussions covered agent capabilities, crypto needs, and trust with inboxes and money.
+
 ### [Adam Livingston Challenges View That Bitcoin Is Too Risky](../crypto/2026-12-27-adam-livingston-challenges-view-that-bitcoin-is-too-risky-765193.md)
 <sub>2026-12-27 19:56 UTC</sub>
 

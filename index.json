@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-27T23:55:22.533Z",
+ "updatedAt": "2026-12-28T00:07:32.098Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Oil prices fall as Hormuz tensions persist and supply risks stay elevated",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md",
+   "publishedAt": "2026-12-28T00:04:52.849Z",
+   "excerpt": "Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders took a cautious approach. Supply risks remained elevated, but expectations of a 2027 oil glut and no confirmed major disruptions limited gains."
+  },
+  {
+   "title": "Study estimates the economic cost faced by obese American women",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md",
+   "publishedAt": "2026-12-28T00:01:02.892Z",
+   "excerpt": "A new study offers one of the clearest estimates of the price that obese American women pay for their weight."
+  },
+  {
+   "title": "17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md",
+   "publishedAt": "2026-12-28T00:00:59.908Z",
+   "excerpt": "According to the post, 17 guests from firms including Animoca Brands, Dragonfly, Morgan Stanley, and Base were asked about AI agents. The discussions covered agent capabilities, crypto needs, and trust with inboxes and money."
+  },
+  {
+   "title": "Boat capsizes off Ecuador coast, killing at least six",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
+   "publishedAt": "2026-12-28T00:00:55.496Z",
+   "excerpt": "A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived."
+  },
   {
    "title": "Suspected drunk driver rescued after car enters Wisconsin lake",
    "category": "economy",

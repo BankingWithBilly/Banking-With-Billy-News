@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](../markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md)
+<sub>2026-12-28 00:04 UTC</sub>
+
+Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders took a cautious approach. Supply risks remained elevated, but expectations of a 2027 oil glut and no confirmed major disruptions limited gains.
+
 ### [US markets closed New Year's Day; chip export bill on radar](../markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md)
 <sub>2026-12-27 23:40 UTC</sub>
 

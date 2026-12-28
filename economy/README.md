@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Study estimates the economic cost faced by obese American women](../economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md)
+<sub>2026-12-28 00:01 UTC</sub>
+
+A new study offers one of the clearest estimates of the price that obese American women pay for their weight.
+
+### [Boat capsizes off Ecuador coast, killing at least six](../economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md)
+<sub>2026-12-28 00:00 UTC</sub>
+
+A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived.
+
 ### [Suspected drunk driver rescued after car enters Wisconsin lake](../economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
 <sub>2026-12-27 23:41 UTC</sub>
 
