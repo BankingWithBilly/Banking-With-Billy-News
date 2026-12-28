@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [US strikes military facility and naval shipyard in Havana port](../economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md)
+<sub>2026-12-28 22:02 UTC</sub>
+
+The United States struck a military facility and naval shipyard in the Port of Havana on December 28, 2026. President Donald Trump described it as a precision strike against Cuba to eliminate its offensive drone and missile program.
+
+### [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](../economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md)
+<sub>2026-12-28 22:01 UTC</sub>
+
+Russian President Vladimir Putin took responsibility for a Russian cruise missile violating Finnish airspace last week, citing a technical malfunction. The incident alarmed Helsinki's NATO and EU partners.
+
 ### [Social media post claims Trump attacked Cuba and bombed Havana](../economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md)
 <sub>2026-12-28 21:01 UTC</sub>
 

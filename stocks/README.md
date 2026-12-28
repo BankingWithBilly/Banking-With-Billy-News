@@ -2,6 +2,16 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Major 13F adjustments see large cuts and new buys](../stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md)
+<sub>2026-12-28 21:45 UTC</sub>
+
+The fund reduced holdings in Citigroup and NMR while adding positions in Greenbrier and Lennar, and sold out Taylor Morrison and Hudbay Minerals.
+
+### [Stocks mixed late as traders watch Cuba and China chip response](../stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md)
+<sub>2026-12-28 20:40 UTC</sub>
+
+U.S. stocks were mixed with 30 minutes left in the session as traders monitored Cuba headlines and ahead of China's response to the chip bill. Rare earths and holiday sales moved individual names.
+
 ### [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](../stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md)
 <sub>2026-12-28 20:14 UTC</sub>
 

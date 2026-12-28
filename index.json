@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T21:14:23.697Z",
+ "updatedAt": "2026-12-28T22:09:49.919Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "US strikes military facility and naval shipyard in Havana port",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md",
+   "publishedAt": "2026-12-28T22:02:09.734Z",
+   "excerpt": "The United States struck a military facility and naval shipyard in the Port of Havana on December 28, 2026. President Donald Trump described it as a precision strike against Cuba to eliminate its offensive drone and missile program."
+  },
+  {
+   "title": "Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md",
+   "publishedAt": "2026-12-28T22:01:14.044Z",
+   "excerpt": "Russian President Vladimir Putin took responsibility for a Russian cruise missile violating Finnish airspace last week, citing a technical malfunction. The incident alarmed Helsinki's NATO and EU partners."
+  },
+  {
+   "title": "Major 13F adjustments see large cuts and new buys",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md",
+   "publishedAt": "2026-12-28T21:45:11.417Z",
+   "excerpt": "The fund reduced holdings in Citigroup and NMR while adding positions in Greenbrier and Lennar, and sold out Taylor Morrison and Hudbay Minerals."
+  },
   {
    "title": "Social media post claims Trump attacked Cuba and bombed Havana",
    "category": "economy",
@@ -36,6 +60,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
    "publishedAt": "2026-12-28T20:57:12.117Z",
    "excerpt": "Saudi Foreign Minister Prince Faisal bin Farhan held separate phone calls on Monday with his Syrian and Turkish counterparts to discuss regional developments and their repercussions for regional security and stability."
+  },
+  {
+   "title": "Stocks mixed late as traders watch Cuba and China chip response",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md",
+   "publishedAt": "2026-12-28T20:40:09.286Z",
+   "excerpt": "U.S. stocks were mixed with 30 minutes left in the session as traders monitored Cuba headlines and ahead of China's response to the chip bill. Rare earths and holiday sales moved individual names."
   },
   {
    "title": "Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
    "publishedAt": "2026-12-28T03:16:59.625Z",
    "excerpt": "Goldman Sachs said productivity growth should remain above 2% in 2027, citing confidence in the AI investment cycle. The bank also sees AI infrastructure spending at $1.3 trillion in 2027 and data center deployments reaching 57 GW by 2028."
-  },
-  {
-   "title": "UNFPA reports over 6,500 miscarriages in Gaza in first nine months",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md",
-   "publishedAt": "2026-12-28T02:59:57.674Z",
-   "excerpt": "More than 6,500 miscarriages were reported in Gaza in the first nine months of the year, according to a UNFPA situation report. The figure is more than three times the number recorded in the same period of 2025."
-  },
-  {
-   "title": "Bangladesh tightens security ahead of Sheikh Hasina's possible return",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md",
-   "publishedAt": "2026-12-28T02:58:57.435Z",
-   "excerpt": "Authorities in Bangladesh have tightened security ahead of former Prime Minister Sheikh Hasina’s possible return. The 79-year-old, who faces a death sentence, is expected to cross into Bangladesh from India."
-  },
-  {
-   "title": "China's AI bill proposes varied rules, liability for safety failures",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md",
-   "publishedAt": "2026-12-28T02:45:58.870Z",
-   "excerpt": "China has introduced a draft AI law that would apply different regulations to various AI categories, imposing special requirements on critical AI and holding developers liable for safety breaches."
-  },
-  {
-   "title": "US wealth divide widens as top 10% hold record money market assets",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md",
-   "publishedAt": "2026-12-28T02:45:57.328Z",
-   "excerpt": "The wealthiest 10% of US households hold a record $4.0 trillion in money market fund assets, while the bottom 50% hold $56 billion, according to the post."
   }
  ]
 }

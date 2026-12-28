@@ -5,21 +5,25 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-212 articles · last updated 2026-12-28 21:14 UTC
+216 articles · last updated 2026-12-28 22:09 UTC
 
 </div>
 
 ## Top story
-### [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md)
-A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke.
+### [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md)
+The United States struck a military facility and naval shipyard in the Port of Havana on December 28, 2026. President Donald Trump described it as a precision strike against Cuba to eliminate its offensive drone and missile program.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 22:01 | 🏛️ Economy | [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](./economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md) |
+| 12-28 21:45 | 🏢 Stocks | [Major 13F adjustments see large cuts and new buys](./stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md) |
+| 12-28 21:01 | 🏛️ Economy | [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md) |
 | 12-28 21:01 | 🏛️ Economy | [Cuban exile in Miami reacts to U.S. airstrikes in Havana](./economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md) |
 | 12-28 20:58 | 🏛️ Economy | [Podcast host questions Cuba's political transition options](./economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md) |
 | 12-28 20:57 | 🏛️ Economy | [Saudi Foreign Minister Calls Syrian and Turkish Counterparts](./economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md) |
+| 12-28 20:40 | 🏢 Stocks | [Stocks mixed late as traders watch Cuba and China chip response](./stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md) |
 | 12-28 20:16 | 🤖 AI | [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md) |
 | 12-28 20:16 | 🏛️ Economy | [Cuban UN ambassador denies attack plans and US talks](./economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md) |
 | 12-28 20:14 | 🏢 Stocks | [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](./stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md) |
@@ -38,19 +42,15 @@ A social media post claims Donald Trump launched an attack on Cuba and bombed Ha
 | 12-28 18:52 | 🤖 AI | [Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse](./ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md) |
 | 12-28 18:03 | 📈 Markets | [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](./markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md) |
 | 12-28 18:01 | 🏛️ Economy | [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](./economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md) |
-| 12-28 18:01 | 🏛️ Economy | [Cuba severs diplomatic relations with United States](./economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md) |
-| 12-28 18:00 | 🏢 Stocks | [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](./stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md) |
-| 12-28 17:04 | 📈 Markets | [United States Natural Gas Fund Shares Fall 10.46% to $9.07](./markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md) |
-| 12-28 17:01 | 🏛️ Economy | [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](./economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 22 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 24 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 86 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 88 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 29 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
