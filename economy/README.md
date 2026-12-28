@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](../economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md)
+<sub>2026-12-28 02:59 UTC</sub>
+
+More than 6,500 miscarriages were reported in Gaza in the first nine months of the year, according to a UNFPA situation report. The figure is more than three times the number recorded in the same period of 2025.
+
+### [Bangladesh tightens security ahead of Sheikh Hasina's possible return](../economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md)
+<sub>2026-12-28 02:58 UTC</sub>
+
+Authorities in Bangladesh have tightened security ahead of former Prime Minister Sheikh Hasina’s possible return. The 79-year-old, who faces a death sentence, is expected to cross into Bangladesh from India.
+
+### [US wealth divide widens as top 10% hold record money market assets](../economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md)
+<sub>2026-12-28 02:45 UTC</sub>
+
+The wealthiest 10% of US households hold a record $4.0 trillion in money market fund assets, while the bottom 50% hold $56 billion, according to the post.
+
 ### [American Warship Spotted Off Cuba's Coast](../economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md)
 <sub>2026-12-28 02:10 UTC</sub>
 

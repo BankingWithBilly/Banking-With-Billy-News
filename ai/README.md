@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [China's AI bill proposes varied rules, liability for safety failures](../ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md)
+<sub>2026-12-28 02:45 UTC</sub>
+
+China has introduced a draft AI law that would apply different regulations to various AI categories, imposing special requirements on critical AI and holding developers liable for safety breaches.
+
 ### [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](../ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md)
 <sub>2026-12-28 01:47 UTC</sub>
 

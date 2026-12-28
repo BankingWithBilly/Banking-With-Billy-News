@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-111 articles · last updated 2026-12-28 02:18 UTC
+115 articles · last updated 2026-12-28 03:08 UTC
 
 </div>
 
 ## Top story
-### [American Warship Spotted Off Cuba's Coast](./economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md)
-An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba.
+### [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](./economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md)
+More than 6,500 miscarriages were reported in Gaza in the first nine months of the year, according to a UNFPA situation report. The figure is more than three times the number recorded in the same period of 2025.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 02:58 | 🏛️ Economy | [Bangladesh tightens security ahead of Sheikh Hasina's possible return](./economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md) |
+| 12-28 02:45 | 🤖 AI | [China's AI bill proposes varied rules, liability for safety failures](./ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md) |
+| 12-28 02:45 | 🏛️ Economy | [US wealth divide widens as top 10% hold record money market assets](./economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md) |
+| 12-28 02:10 | 🏛️ Economy | [American Warship Spotted Off Cuba's Coast](./economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md) |
 | 12-28 02:06 | 🪙 Crypto | [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](./crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md) |
 | 12-28 02:06 | 🪙 Crypto | [JPMorgan discloses $540 million in Bitcoin ETF holdings](./crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md) |
 | 12-28 01:47 | 📈 Markets | [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](./markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md) |
@@ -38,10 +42,6 @@ An American warship was spotted off the coast of Cuba, according to a report des
 | 12-28 00:00 | 🪙 Crypto | [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](./crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md) |
 | 12-28 00:00 | 🏛️ Economy | [Boat capsizes off Ecuador coast, killing at least six](./economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md) |
 | 12-27 23:58 | 🤖 AI | [Mistral says unauthorized third-party access involving Vibe sandboxes contained](./ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md) |
-| 12-27 23:52 | 🏛️ Economy | [Israeli air strikes hit Beirut suburbs and Bekaa Valley](./economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md) |
-| 12-27 23:41 | 🏛️ Economy | [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md) |
-| 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
-| 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
 
 ## Desks
 
@@ -50,8 +50,8 @@ An American warship was spotted off the coast of Cuba, according to a report des
 | 📈 [**Markets**](./markets/) | 34 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 12 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 9 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 29 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 21 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 32 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 22 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 5 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
