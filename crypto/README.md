@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Crypto commentator Ivan Liljeqvist calls market "so boring"](../crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md)
+<sub>2026-12-28 18:57 UTC</sub>
+
+Ivan Liljeqvist said the crypto market is now "so boring," a marked shift from his earlier bullish conviction, according to the post. He previously put Bitcoin's realized price near $53,000 and called $40,000 in December 2026 a bottom.
+
 ### [Ethereum Targets $1,600 Recovery After Monday Dip](../crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md)
 <sub>2026-12-28 10:40 UTC</sub>
 

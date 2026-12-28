@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard](../economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md)
+<sub>2026-12-28 18:54 UTC</sub>
+
+Bloomberg Television guests discussed US airstrikes on a Cuban naval shipyard, describing them as a major escalation in the Trump administration’s pressure campaign against Cuba’s Communist government.
+
 ### [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](../economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md)
 <sub>2026-12-28 18:01 UTC</sub>
 

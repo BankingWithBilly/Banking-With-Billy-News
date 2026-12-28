@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T18:14:31.278Z",
+ "updatedAt": "2026-12-28T19:04:14.633Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587182631445995602",
+   "path": "crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
+   "title": "Crypto commentator Ivan Liljeqvist calls market \"so boring\"",
+   "summary": "Ivan Liljeqvist said the crypto market is now \"so boring,\" a marked shift from his earlier bullish conviction, according to the post. He previously put Bitcoin's realized price near $53,000 and called $40,000 in December 2026 a bottom.",
+   "desk": "crypto",
+   "date": "2026-12-28T18:57:07.764Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md"
+  },
+  {
+   "id": "1587181880069988424",
+   "path": "economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
+   "title": "Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard",
+   "summary": "Bloomberg Television guests discussed US airstrikes on a Cuban naval shipyard, describing them as a major escalation in the Trump administration’s pressure campaign against Cuba’s Communist government.",
+   "desk": "economy",
+   "date": "2026-12-28T18:54:08.622Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/2xGyA6uD0h"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md"
+  },
+  {
+   "id": "1587181875800178770",
+   "path": "stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
+   "title": "Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue",
+   "summary": "Citius Pharmaceuticals completed its first full year as a commercial-stage company with $9.2 million in fiscal 2026 LYMPHIR revenue. November wholesaler purchases rose 50% to 576 units, with higher institutional orders also reported.",
+   "desk": "stocks",
+   "date": "2026-12-28T18:54:07.604Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md"
+  },
+  {
+   "id": "1587181372722651180",
+   "path": "ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
+   "title": "Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse",
+   "summary": "Steve Hou has expressed skepticism regarding reports that GPU spot rental rates are dropping by approximately 30%.",
+   "desk": "ai",
+   "date": "2026-12-28T18:52:07.661Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md"
+  },
   {
    "id": "1587169039501758495",
    "path": "markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",

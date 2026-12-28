@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue](../stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md)
+<sub>2026-12-28 18:54 UTC</sub>
+
+Citius Pharmaceuticals completed its first full year as a commercial-stage company with $9.2 million in fiscal 2026 LYMPHIR revenue. November wholesaler purchases rose 50% to 576 units, with higher institutional orders also reported.
+
 ### [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](../stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md)
 <sub>2026-12-28 18:00 UTC</sub>
 

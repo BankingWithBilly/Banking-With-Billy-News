@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T18:14:31.278Z",
+ "updatedAt": "2026-12-28T19:04:14.633Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Crypto commentator Ivan Liljeqvist calls market \"so boring\"",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
+   "publishedAt": "2026-12-28T18:57:07.764Z",
+   "excerpt": "Ivan Liljeqvist said the crypto market is now \"so boring,\" a marked shift from his earlier bullish conviction, according to the post. He previously put Bitcoin's realized price near $53,000 and called $40,000 in December 2026 a bottom."
+  },
+  {
+   "title": "Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
+   "publishedAt": "2026-12-28T18:54:08.622Z",
+   "excerpt": "Bloomberg Television guests discussed US airstrikes on a Cuban naval shipyard, describing them as a major escalation in the Trump administration’s pressure campaign against Cuba’s Communist government."
+  },
+  {
+   "title": "Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
+   "publishedAt": "2026-12-28T18:54:07.604Z",
+   "excerpt": "Citius Pharmaceuticals completed its first full year as a commercial-stage company with $9.2 million in fiscal 2026 LYMPHIR revenue. November wholesaler purchases rose 50% to 576 units, with higher institutional orders also reported."
+  },
+  {
+   "title": "Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
+   "publishedAt": "2026-12-28T18:52:07.661Z",
+   "excerpt": "Steve Hou has expressed skepticism regarding reports that GPU spot rental rates are dropping by approximately 30%."
+  },
   {
    "title": "US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
    "publishedAt": "2026-12-28T00:11:55.385Z",
    "excerpt": "Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate."
-  },
-  {
-   "title": "Former Flock Engineer Warns About AI Surveillance Network as Staff Quit",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md",
-   "publishedAt": "2026-12-28T00:07:52.937Z",
-   "excerpt": "A former Flock engineer warned that the company's AI surveillance network is watching people in ways they did not know. Employees have quit over ethical concerns."
-  },
-  {
-   "title": "Oil prices fall as Hormuz tensions persist and supply risks stay elevated",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md",
-   "publishedAt": "2026-12-28T00:04:52.849Z",
-   "excerpt": "Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders took a cautious approach. Supply risks remained elevated, but expectations of a 2027 oil glut and no confirmed major disruptions limited gains."
-  },
-  {
-   "title": "Study estimates the economic cost faced by obese American women",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md",
-   "publishedAt": "2026-12-28T00:01:02.892Z",
-   "excerpt": "A new study offers one of the clearest estimates of the price that obese American women pay for their weight."
-  },
-  {
-   "title": "17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md",
-   "publishedAt": "2026-12-28T00:00:59.908Z",
-   "excerpt": "According to the post, 17 guests from firms including Animoca Brands, Dragonfly, Morgan Stanley, and Base were asked about AI agents. The discussions covered agent capabilities, crypto needs, and trust with inboxes and money."
   }
  ]
 }

@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse](../ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md)
+<sub>2026-12-28 18:52 UTC</sub>
+
+Steve Hou has expressed skepticism regarding reports that GPU spot rental rates are dropping by approximately 30%.
+
 ### [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](../ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md)
 <sub>2026-12-28 16:08 UTC</sub>
 

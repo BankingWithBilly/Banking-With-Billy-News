@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-192 articles · last updated 2026-12-28 18:14 UTC
+196 articles · last updated 2026-12-28 19:04 UTC
 
 </div>
 
 ## Top story
-### [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](./markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md)
-The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26.
+### [Crypto commentator Ivan Liljeqvist calls market "so boring"](./crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md)
+Ivan Liljeqvist said the crypto market is now "so boring," a marked shift from his earlier bullish conviction, according to the post. He previously put Bitcoin's realized price near $53,000 and called $40,000 in December 2026 a bottom.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 18:54 | 🏛️ Economy | [Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard](./economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md) |
+| 12-28 18:54 | 🏢 Stocks | [Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue](./stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md) |
+| 12-28 18:52 | 🤖 AI | [Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse](./ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md) |
+| 12-28 18:03 | 📈 Markets | [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](./markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md) |
 | 12-28 18:01 | 🏛️ Economy | [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](./economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md) |
 | 12-28 18:01 | 🏛️ Economy | [Cuba severs diplomatic relations with United States](./economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md) |
 | 12-28 18:00 | 🏢 Stocks | [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](./stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md) |
@@ -38,20 +42,16 @@ The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with
 | 12-28 11:20 | 🏛️ Economy | [Cuba Rejects U.S. Strike Justification, Puts Military on High Alert](./economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md) |
 | 12-28 11:02 | 🏢 Stocks | [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](./stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md) |
 | 12-28 11:01 | 🏛️ Economy | [Korea birth rate reported as lowest in OECD at 0.8](./economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md) |
-| 12-28 11:01 | 🏛️ Economy | [UN Secretary-General Guterres steps down Thursday after a decade](./economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md) |
-| 12-28 11:01 | 🏛️ Economy | [China's 2025 export controls on rare earth elements target US](./economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md) |
-| 12-28 10:45 | 🏛️ Economy | [Ousted Bangladeshi PM unlikely to return until government changes, son says](./economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md) |
-| 12-28 10:43 | 🏛️ Economy | [India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka](./economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 46 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 19 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 15 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 75 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 26 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏢 [**Stocks**](./stocks/) | 20 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 16 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 76 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 27 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 12 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
