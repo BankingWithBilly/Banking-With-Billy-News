@@ -2,6 +2,16 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](../crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md)
+<sub>2026-12-28 02:06 UTC</sub>
+
+Bitcoin journalist Joe Nakamoto is testing whether an individual can beat Bitcoin mining odds. He linked to a full video of the experiment and to services that let users rent mining power.
+
+### [JPMorgan discloses $540 million in Bitcoin ETF holdings](../crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md)
+<sub>2026-12-28 02:06 UTC</sub>
+
+JPMorgan disclosed $540 million in Bitcoin ETF holdings, which the post says underscores a gap between Wall Street rhetoric and portfolio positioning. The filing contrasts with Jamie Dimon’s long-running criticism of Bitcoin, and Wendy O said investors should watch actions, not words.
+
 ### [Preston Byrne urges crypto industry to join open-weights AI fight](../crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md)
 <sub>2026-12-28 00:11 UTC</sub>
 

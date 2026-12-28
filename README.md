@@ -5,20 +5,24 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-107 articles · last updated 2026-12-28 02:10 UTC
+111 articles · last updated 2026-12-28 02:18 UTC
 
 </div>
 
 ## Top story
-### [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](./markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md)
-Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history.
+### [American Warship Spotted Off Cuba's Coast](./economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md)
+An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 02:06 | 🪙 Crypto | [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](./crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md) |
+| 12-28 02:06 | 🪙 Crypto | [JPMorgan discloses $540 million in Bitcoin ETF holdings](./crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md) |
+| 12-28 01:47 | 📈 Markets | [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](./markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md) |
 | 12-28 01:47 | 🤖 AI | [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](./ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md) |
 | 12-28 01:47 | 🏢 Stocks | [Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility](./stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md) |
+| 12-28 01:45 | 🏛️ Economy | [New York City Prepares Times Square Ball for 2027 Celebration](./economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md) |
 | 12-28 01:02 | 📈 Markets | [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](./markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md) |
 | 12-28 01:01 | 🏛️ Economy | [Economist Says WSJ Story Missed Competitive Market Response Point](./economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md) |
 | 12-28 01:01 | 🏛️ Economy | [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](./economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md) |
@@ -38,10 +42,6 @@ Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the
 | 12-27 23:41 | 🏛️ Economy | [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md) |
 | 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
 | 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
-| 12-27 23:36 | 🏛️ Economy | [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](./economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md) |
-| 12-27 23:34 | 📈 Markets | [US Stock Futures Fall at Open Amid US-Cuba Tensions](./markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md) |
-| 12-27 23:30 | 🏛️ Economy | [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](./economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md) |
-| 12-27 23:30 | 🏛️ Economy | [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](./economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md) |
 
 ## Desks
 
@@ -49,8 +49,8 @@ Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 34 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 12 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 7 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 27 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 9 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 29 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 21 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

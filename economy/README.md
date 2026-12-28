@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [American Warship Spotted Off Cuba's Coast](../economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md)
+<sub>2026-12-28 02:10 UTC</sub>
+
+An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba.
+
+### [New York City Prepares Times Square Ball for 2027 Celebration](../economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md)
+<sub>2026-12-28 01:45 UTC</sub>
+
+Crews are installing new Waterford crystals on the 12,350-pound Times Square ball ahead of the 2027 celebration. More than a billion people are expected to watch worldwide.
+
 ### [Economist Says WSJ Story Missed Competitive Market Response Point](../economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md)
 <sub>2026-12-28 01:01 UTC</sub>
 

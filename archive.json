@@ -1,8 +1,49 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T02:10:53.782Z",
+ "updatedAt": "2026-12-28T02:18:59.505Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586929416406048848",
+   "path": "economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md",
+   "title": "American Warship Spotted Off Cuba's Coast",
+   "summary": "An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba.",
+   "desk": "economy",
+   "date": "2026-12-28T02:10:56.594Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/0NMHLrAb4c"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md"
+  },
+  {
+   "id": "1586928414328356917",
+   "path": "crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md",
+   "title": "Bitcoin Journalist Joe Nakamoto Tests Mining Odds",
+   "summary": "Bitcoin journalist Joe Nakamoto is testing whether an individual can beat Bitcoin mining odds. He linked to a full video of the experiment and to services that let users rent mining power.",
+   "desk": "crypto",
+   "date": "2026-12-28T02:06:57.680Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md"
+  },
+  {
+   "id": "1586928410188451842",
+   "path": "crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md",
+   "title": "JPMorgan discloses $540 million in Bitcoin ETF holdings",
+   "summary": "JPMorgan disclosed $540 million in Bitcoin ETF holdings, which the post says underscores a gap between Wall Street rhetoric and portfolio positioning. The filing contrasts with Jamie Dimon’s long-running criticism of Bitcoin, and Wendy O said investors should watch actions, not words.",
+   "desk": "crypto",
+   "date": "2026-12-28T02:06:56.693Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md"
+  },
   {
    "id": "1586923631865372775",
    "path": "markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
@@ -45,6 +86,21 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md"
+  },
+  {
+   "id": "1586923131036242032",
+   "path": "economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md",
+   "title": "New York City Prepares Times Square Ball for 2027 Celebration",
+   "summary": "Crews are installing new Waterford crystals on the 12,350-pound Times Square ball ahead of the 2027 celebration. More than a billion people are expected to watch worldwide.",
+   "desk": "economy",
+   "date": "2026-12-28T01:45:58.045Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/2ProA5TVxM"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md"
   },
   {
    "id": "1586912301322338366",
