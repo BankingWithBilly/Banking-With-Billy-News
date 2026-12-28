@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](../economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md)
+<sub>2026-12-28 18:01 UTC</sub>
+
+The Palestinian health ministry has warned of a comprehensive collapse of remaining health services in the Gaza Strip amid an electricity crisis that has reached unprecedented levels in hospitals.
+
+### [Cuba severs diplomatic relations with United States](../economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md)
+<sub>2026-12-28 18:01 UTC</sub>
+
+Cuba's government announced it is severing diplomatic relations with the United States, citing unjustified military aggression. Cuba's U.N. ambassador denied that Havana poses a threat to U.S. national security.
+
 ### [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](../economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md)
 <sub>2026-12-28 17:01 UTC</sub>
 

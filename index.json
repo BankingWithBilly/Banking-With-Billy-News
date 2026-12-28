@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T17:08:39.431Z",
+ "updatedAt": "2026-12-28T18:14:31.278Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
+   "publishedAt": "2026-12-28T18:03:07.192Z",
+   "excerpt": "The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26."
+  },
+  {
+   "title": "Palestinian health ministry warns of comprehensive collapse in Gaza hospitals",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
+   "publishedAt": "2026-12-28T18:01:13.290Z",
+   "excerpt": "The Palestinian health ministry has warned of a comprehensive collapse of remaining health services in the Gaza Strip amid an electricity crisis that has reached unprecedented levels in hospitals."
+  },
+  {
+   "title": "Cuba severs diplomatic relations with United States",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
+   "publishedAt": "2026-12-28T18:01:11.970Z",
+   "excerpt": "Cuba's government announced it is severing diplomatic relations with the United States, citing unjustified military aggression. Cuba's U.N. ambassador denied that Havana poses a threat to U.S. national security."
+  },
+  {
+   "title": "Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
+   "publishedAt": "2026-12-28T18:00:08.354Z",
+   "excerpt": "The stock dropped 5.08% after a registration for up to 9.05 million ordinary shares became effective. The registration permits discounted note conversion starting Dec. 28."
+  },
   {
    "title": "United States Natural Gas Fund Shares Fall 10.46% to $9.07",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md",
    "publishedAt": "2026-12-28T00:00:59.908Z",
    "excerpt": "According to the post, 17 guests from firms including Animoca Brands, Dragonfly, Morgan Stanley, and Base were asked about AI agents. The discussions covered agent capabilities, crypto needs, and trust with inboxes and money."
-  },
-  {
-   "title": "Boat capsizes off Ecuador coast, killing at least six",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
-   "publishedAt": "2026-12-28T00:00:55.496Z",
-   "excerpt": "A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived."
-  },
-  {
-   "title": "Daily Recap: December 27, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-27.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-27.md",
-   "publishedAt": "2026-12-27T23:59:00.000Z",
-   "excerpt": "82 stories. Leading: Sheikh Hasina seen at India border ahead of planned return"
-  },
-  {
-   "title": "Mistral says unauthorized third-party access involving Vibe sandboxes contained",
-   "category": "ai",
-   "filePath": "ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md",
-   "publishedAt": "2026-12-27T23:58:53.069Z",
-   "excerpt": "Mistral said unauthorized third-party access involving Vibe sandboxes was contained within hours. It said stolen credentials were revoked, affected environments decommissioned, and impacted customers notified following an independent investigation."
-  },
-  {
-   "title": "Israeli air strikes hit Beirut suburbs and Bekaa Valley",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md",
-   "publishedAt": "2026-12-27T23:52:52.854Z",
-   "excerpt": "The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley."
   }
  ]
 }

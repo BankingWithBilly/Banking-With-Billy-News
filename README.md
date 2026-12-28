@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-188 articles · last updated 2026-12-28 17:08 UTC
+192 articles · last updated 2026-12-28 18:14 UTC
 
 </div>
 
 ## Top story
-### [United States Natural Gas Fund Shares Fall 10.46% to $9.07](./markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md)
-UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more than 9% slide in the January Nymex natural gas contract after holiday-weekend weather model runs turned sharply warmer.
+### [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](./markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md)
+The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 18:01 | 🏛️ Economy | [Palestinian health ministry warns of comprehensive collapse in Gaza hospitals](./economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md) |
+| 12-28 18:01 | 🏛️ Economy | [Cuba severs diplomatic relations with United States](./economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md) |
+| 12-28 18:00 | 🏢 Stocks | [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](./stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md) |
+| 12-28 17:04 | 📈 Markets | [United States Natural Gas Fund Shares Fall 10.46% to $9.07](./markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md) |
 | 12-28 17:01 | 🏛️ Economy | [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](./economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md) |
 | 12-28 16:50 | 📈 Markets | [US stocks fall at midday as tech weighs on market](./markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md) |
 | 12-28 16:08 | 🤖 AI | [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](./ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md) |
@@ -38,19 +42,15 @@ UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more 
 | 12-28 11:01 | 🏛️ Economy | [China's 2025 export controls on rare earth elements target US](./economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md) |
 | 12-28 10:45 | 🏛️ Economy | [Ousted Bangladeshi PM unlikely to return until government changes, son says](./economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md) |
 | 12-28 10:43 | 🏛️ Economy | [India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka](./economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md) |
-| 12-28 10:41 | 🏛️ Economy | [Prediction markets put U.S. recession odds near 25%](./economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md) |
-| 12-28 10:40 | 🪙 Crypto | [Ethereum Targets $1,600 Recovery After Monday Dip](./crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md) |
-| 12-28 10:16 | 📈 Markets | [U.S. Equity Funds See Biggest Inflows in Five Weeks](./markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md) |
-| 12-28 10:16 | 🏛️ Economy | [People in Little Havana take to streets after US strikes in Cuba](./economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 45 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 18 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 46 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 19 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 15 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 73 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 75 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 26 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](../stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md)
+<sub>2026-12-28 18:00 UTC</sub>
+
+The stock dropped 5.08% after a registration for up to 9.05 million ordinary shares became effective. The registration permits discounted note conversion starting Dec. 28.
+
 ### [Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal](../stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md)
 <sub>2026-12-28 12:01 UTC</sub>
 

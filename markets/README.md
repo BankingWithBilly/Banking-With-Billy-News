@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](../markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md)
+<sub>2026-12-28 18:03 UTC</sub>
+
+The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26.
+
 ### [United States Natural Gas Fund Shares Fall 10.46% to $9.07](../markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md)
 <sub>2026-12-28 17:04 UTC</sub>
 

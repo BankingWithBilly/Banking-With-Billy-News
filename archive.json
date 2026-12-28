@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T17:08:39.431Z",
+ "updatedAt": "2026-12-28T18:14:31.278Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587169039501758495",
+   "path": "markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
+   "title": "US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield",
+   "summary": "The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26.",
+   "desk": "markets",
+   "date": "2026-12-28T18:03:07.192Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md"
+  },
+  {
+   "id": "1587168561762140206",
+   "path": "economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
+   "title": "Palestinian health ministry warns of comprehensive collapse in Gaza hospitals",
+   "summary": "The Palestinian health ministry has warned of a comprehensive collapse of remaining health services in the Gaza Strip amid an electricity crisis that has reached unprecedented levels in hospitals.",
+   "desk": "economy",
+   "date": "2026-12-28T18:01:13.290Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/57EYcm7ZZK"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md"
+  },
+  {
+   "id": "1587168556225921257",
+   "path": "economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
+   "title": "Cuba severs diplomatic relations with United States",
+   "summary": "Cuba's government announced it is severing diplomatic relations with the United States, citing unjustified military aggression. Cuba's U.N. ambassador denied that Havana poses a threat to U.S. national security.",
+   "desk": "economy",
+   "date": "2026-12-28T18:01:11.970Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ISpW9Fc0R3"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md"
+  },
+  {
+   "id": "1587168289401077774",
+   "path": "stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
+   "title": "Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect",
+   "summary": "The stock dropped 5.08% after a registration for up to 9.05 million ordinary shares became effective. The registration permits discounted note conversion starting Dec. 28.",
+   "desk": "stocks",
+   "date": "2026-12-28T18:00:08.354Z",
+   "tickers": [
+    "GRRR"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/vZ4zAVoY3E"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md"
+  },
   {
    "id": "1587154186791944349",
    "path": "markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md",
