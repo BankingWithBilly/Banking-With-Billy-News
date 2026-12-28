@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](../economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md)
+<sub>2026-12-28 06:46 UTC</sub>
+
+Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader Muhammad Yunus of sowing division. It was her first public appearance in more than two years.
+
+### [Post says tending to microbiome may bring broad health benefits](../economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md)
+<sub>2026-12-28 06:41 UTC</sub>
+
+A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits.
+
+### [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](../economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md)
+<sub>2026-12-28 06:34 UTC</sub>
+
+Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is "going back" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh.
+
 ### [Mount Fuji's volcanic risks draw renewed public awareness efforts](../economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md)
 <sub>2026-12-28 06:16 UTC</sub>
 

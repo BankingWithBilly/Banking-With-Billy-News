@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](../crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md)
+<sub>2026-12-28 06:46 UTC</sub>
+
+Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume.
+
 ### [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](../crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md)
 <sub>2026-12-28 06:03 UTC</sub>
 

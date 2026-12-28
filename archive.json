@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:21:33.456Z",
+ "updatedAt": "2026-12-28T06:48:51.099Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586998649458790480",
+   "path": "crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
+   "title": "Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers",
+   "summary": "Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume.",
+   "desk": "crypto",
+   "date": "2026-12-28T06:46:03.040Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md"
+  },
+  {
+   "id": "1586998643712593930",
+   "path": "economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
+   "title": "Ousted Bangladesh PM Hasina accuses Yunus of sowing division",
+   "summary": "Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader Muhammad Yunus of sowing division. It was her first public appearance in more than two years.",
+   "desk": "economy",
+   "date": "2026-12-28T06:46:01.670Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md"
+  },
+  {
+   "id": "1586997389435080837",
+   "path": "economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
+   "title": "Post says tending to microbiome may bring broad health benefits",
+   "summary": "A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits.",
+   "desk": "economy",
+   "date": "2026-12-28T06:41:02.627Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/kVSYPWQeHk"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md"
+  },
+  {
+   "id": "1586995627508760727",
+   "path": "economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
+   "title": "Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'",
+   "summary": "Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is \"going back\" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh.",
+   "desk": "economy",
+   "date": "2026-12-28T06:34:02.551Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md"
+  },
   {
    "id": "1586991096825913447",
    "path": "stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",

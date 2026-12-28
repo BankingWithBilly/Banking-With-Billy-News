@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-140 articles · last updated 2026-12-28 06:21 UTC
+144 articles · last updated 2026-12-28 06:48 UTC
 
 </div>
 
 ## Top story
-### [Three Crypto Stocks to Watch This Week](./stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md)
-Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases.
+### [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](./crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md)
+Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 06:46 | 🏛️ Economy | [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](./economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md) |
+| 12-28 06:41 | 🏛️ Economy | [Post says tending to microbiome may bring broad health benefits](./economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md) |
+| 12-28 06:34 | 🏛️ Economy | [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](./economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md) |
+| 12-28 06:16 | 🏢 Stocks | [Three Crypto Stocks to Watch This Week](./stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md) |
 | 12-28 06:16 | 🏛️ Economy | [Mount Fuji's volcanic risks draw renewed public awareness efforts](./economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md) |
 | 12-28 06:14 | 📈 Markets | [Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5](./markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md) |
 | 12-28 06:13 | 🏛️ Economy | [Late Pontiff's Private Diary Becomes Literary Hit](./economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md) |
@@ -38,10 +42,6 @@ Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as cr
 | 12-28 04:01 | 🏢 Stocks | [Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed](./stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md) |
 | 12-28 03:30 | 🏛️ Economy | [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](./economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md) |
 | 12-28 03:27 | 📈 Markets | [Silver on track for worst year since 1981 as futures fall 39%](./markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md) |
-| 12-28 03:18 | 🏦 Banking | [U.S. Bank Employment Fell by 13,700 in Q3 2026](./banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md) |
-| 12-28 03:16 | 🤖 AI | [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](./ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md) |
-| 12-28 02:59 | 🏛️ Economy | [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](./economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md) |
-| 12-28 02:58 | 🏛️ Economy | [Bangladesh tightens security ahead of Sheikh Hasina's possible return](./economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md) |
 
 ## Desks
 
@@ -49,12 +49,12 @@ Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as cr
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 38 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 12 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 41 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 13 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 44 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 6 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 7 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

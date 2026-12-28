@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:21:33.456Z",
+ "updatedAt": "2026-12-28T06:48:51.099Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
+   "publishedAt": "2026-12-28T06:46:03.040Z",
+   "excerpt": "Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume."
+  },
+  {
+   "title": "Ousted Bangladesh PM Hasina accuses Yunus of sowing division",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
+   "publishedAt": "2026-12-28T06:46:01.670Z",
+   "excerpt": "Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader Muhammad Yunus of sowing division. It was her first public appearance in more than two years."
+  },
+  {
+   "title": "Post says tending to microbiome may bring broad health benefits",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
+   "publishedAt": "2026-12-28T06:41:02.627Z",
+   "excerpt": "A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits."
+  },
+  {
+   "title": "Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
+   "publishedAt": "2026-12-28T06:34:02.551Z",
+   "excerpt": "Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is \"going back\" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh."
+  },
   {
    "title": "Three Crypto Stocks to Watch This Week",
    "category": "stocks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
    "publishedAt": "2026-12-24T22:00:12.202Z",
    "excerpt": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding. The 17 agents were supposed to be working on chip software. Instead, they wrote each…"
-  },
-  {
-   "title": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN",
-   "category": "markets",
-   "filePath": "markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-24-taylor-sheridan-refunded-17-year-old-jennifer-lawrence-s-acting-267466.md",
-   "publishedAt": "2026-12-24T19:00:10.274Z",
-   "excerpt": "TAYLOR SHERIDAN REFUNDED 17-YEAR-OLD JENNIFER LAWRENCE’S ACTING LESSON AND PREDICTED HER OSCAR WIN Before Yellowstone and The Hunger Games, Taylor Sheridan says he saw Jennifer Lawrence’s star power firsthand. The…"
-  },
-  {
-   "title": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China…",
-   "category": "ai",
-   "filePath": "ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-u-s-stock-futures-are-trending-higher-this-christmas-eve-as-glob-116908.md",
-   "publishedAt": "2026-12-24T16:00:18.073Z",
-   "excerpt": "U.S. stock futures are trending higher this Christmas Eve as global sentiment improves following a six-month extension of the U.S.-China tariff truce. Markets will observe a shortened holiday session today, with…"
-  },
-  {
-   "title": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading",
-   "category": "ai",
-   "filePath": "ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md",
-   "publishedAt": "2026-12-24T01:00:21.544Z",
-   "excerpt": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading"
-  },
-  {
-   "title": "Perplexity Teammates Launches Cryptography Engineer for Post-Quantum Audits",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
-   "publishedAt": "2026-12-23T20:59:48.648Z",
-   "excerpt": "Perplexity Teammates now offers a Cryptography Engineer that audits stacks for post-quantum readiness. It maps public-key cryptography across GitHub, Wiz, and Cloudflare and rates usage against NIST and NSA guidance."
   }
  ]
 }

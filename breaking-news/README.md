@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](../economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md)
+<sub>2026-12-28 06:34 UTC</sub>
+
+Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is "going back" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh.
+
 ### [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](../markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md)
 <sub>2026-12-28 05:03 UTC</sub>
 
