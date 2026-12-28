@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T05:24:24.979Z",
+ "updatedAt": "2026-12-28T05:34:44.162Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586979769566634004",
+   "path": "economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
+   "title": "Russian drone strikes Kyiv building, killing at least one, mayor says",
+   "summary": "A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired.",
+   "desk": "economy",
+   "date": "2026-12-28T05:31:01.723Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/DBFYzTkFFs"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md"
+  },
+  {
+   "id": "1586978008386773174",
+   "path": "economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
+   "title": "US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty",
+   "summary": "A US‑based diaspora group linked to Bangladesh’s NCP has called for the immediate arrest of Sheikh Hasina if she returns, warning that any Indian assistance in bringing her to the border would violate Bangladesh’s sovereignty.",
+   "desk": "economy",
+   "date": "2026-12-28T05:24:01.825Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md"
+  },
+  {
+   "id": "1586977506299351071",
+   "path": "markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
+   "title": "CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy",
+   "summary": "CoinDCX CEO Sumit Gupta said Ratan Tata shaped modern India Inc and left a lasting legacy beyond a business empire.",
+   "desk": "markets",
+   "date": "2026-12-28T05:22:02.118Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md"
+  },
+  {
+   "id": "1586977259477278825",
+   "path": "banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
+   "title": "Highest-earning associates can earn about $700,000 a year with bonuses",
+   "summary": "The highest-earning associates in the market can now earn in the region of $700,000 a year including bonuses. High fees and competition to attract top performers are driving up pay in the sector.",
+   "desk": "banking",
+   "date": "2026-12-28T05:21:03.271Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/jyoddNAqoR"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md"
+  },
   {
    "id": "1586976749885849653",
    "path": "economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md",

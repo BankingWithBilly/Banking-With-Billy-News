@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Highest-earning associates can earn about $700,000 a year with bonuses](../banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md)
+<sub>2026-12-28 05:21 UTC</sub>
+
+The highest-earning associates in the market can now earn in the region of $700,000 a year including bonuses. High fees and competition to attract top performers are driving up pay in the sector.
+
 ### [U.S. Bank Employment Fell by 13,700 in Q3 2026](../banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md)
 <sub>2026-12-28 03:18 UTC</sub>
 

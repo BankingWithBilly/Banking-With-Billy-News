@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy](../markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md)
+<sub>2026-12-28 05:22 UTC</sub>
+
+CoinDCX CEO Sumit Gupta said Ratan Tata shaped modern India Inc and left a lasting legacy beyond a business empire.
+
 ### [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](../markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md)
 <sub>2026-12-28 05:03 UTC</sub>
 

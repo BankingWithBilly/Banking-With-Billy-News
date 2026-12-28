@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T05:24:24.979Z",
+ "updatedAt": "2026-12-28T05:34:44.162Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Russian drone strikes Kyiv building, killing at least one, mayor says",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
+   "publishedAt": "2026-12-28T05:31:01.723Z",
+   "excerpt": "A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired."
+  },
+  {
+   "title": "US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
+   "publishedAt": "2026-12-28T05:24:01.825Z",
+   "excerpt": "A US‑based diaspora group linked to Bangladesh’s NCP has called for the immediate arrest of Sheikh Hasina if she returns, warning that any Indian assistance in bringing her to the border would violate Bangladesh’s sovereignty."
+  },
+  {
+   "title": "CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
+   "publishedAt": "2026-12-28T05:22:02.118Z",
+   "excerpt": "CoinDCX CEO Sumit Gupta said Ratan Tata shaped modern India Inc and left a lasting legacy beyond a business empire."
+  },
+  {
+   "title": "Highest-earning associates can earn about $700,000 a year with bonuses",
+   "category": "banking",
+   "filePath": "banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
+   "publishedAt": "2026-12-28T05:21:03.271Z",
+   "excerpt": "The highest-earning associates in the market can now earn in the region of $700,000 a year including bonuses. High fees and competition to attract top performers are driving up pay in the sector."
+  },
   {
    "title": "State Department Faces Unprecedented Talent Exodus, Writers Say",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
    "publishedAt": "2026-12-20T01:00:22.634Z",
    "excerpt": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report. While the actress reportedly skipped the event…"
-  },
-  {
-   "title": "Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend…",
-   "category": "ai",
-   "filePath": "ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-jeff-garzik-says-ai-will-create-flash-companies-with-rapid-succe-943212.md",
-   "publishedAt": "2026-12-19T22:00:12.574Z",
-   "excerpt": "Jeff Garzik says AI will create flash companies with rapid success and failure, driving shorter, sharper business cycles. He says the trend mirrors venture capital, where power law returns already dominate."
-  },
-  {
-   "title": "TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The…",
-   "category": "markets",
-   "filePath": "markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-19-tune-in-now-as-alex-jones-and-special-guests-break-down-what-ins-318923.md",
-   "publishedAt": "2026-12-19T19:00:12.012Z",
-   "excerpt": "TUNE IN NOW As Alex Jones And Special Guests Break Down What Insiders Say Trump & The Deep State Are Desperately Trying To Hide In The Epstein Files!"
-  },
-  {
-   "title": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy",
-   "category": "economy",
-   "filePath": "economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md",
-   "publishedAt": "2026-12-19T16:00:21.445Z",
-   "excerpt": "Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy"
-  },
-  {
-   "title": "Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its…",
-   "category": "ai",
-   "filePath": "ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-19-marc-benioff-said-perplexity-took-its-ai-agent-computer-from-ide-457766.md",
-   "publishedAt": "2026-12-19T01:00:19.316Z",
-   "excerpt": "Marc Benioff said Perplexity took its AI agent “Computer” from idea to production in six weeks, with about $105M of work completed in its first month. He said it operates in Slack “like 10 extra teammates” as…"
   }
  ]
 }

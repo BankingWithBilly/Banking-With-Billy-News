@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Russian drone strikes Kyiv building, killing at least one, mayor says](../economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md)
+<sub>2026-12-28 05:31 UTC</sub>
+
+A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired.
+
+### [US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty](../economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md)
+<sub>2026-12-28 05:24 UTC</sub>
+
+A US‑based diaspora group linked to Bangladesh’s NCP has called for the immediate arrest of Sheikh Hasina if she returns, warning that any Indian assistance in bringing her to the border would violate Bangladesh’s sovereignty.
+
 ### [State Department Faces Unprecedented Talent Exodus, Writers Say](../economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md)
 <sub>2026-12-28 05:19 UTC</sub>
 
