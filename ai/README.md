@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Ethan Mollick says boards and auditors will need AI agents](../ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md)
+<sub>2026-12-28 08:32 UTC</sub>
+
+Ethan Mollick said boards and independent auditors will eventually need AI agents with broad data access to meet legal duties, while currently boards keep a legal advantage by limiting their knowledge and relying on management.
+
 ### [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](../ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md)
 <sub>2026-12-28 03:16 UTC</sub>
 

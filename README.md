@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-148 articles · last updated 2026-12-28 07:08 UTC
+152 articles · last updated 2026-12-28 08:50 UTC
 
 </div>
 
 ## Top story
-### [Yen nears July low that triggered US-Japan intervention](./markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
-The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%.
+### [Trump says US launched precision strike against Cuba](./economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md)
+President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 08:41 | 🏛️ Economy | [Serbia elects student-backed chemistry professor Radomir Saicic as president](./economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md) |
+| 12-28 08:32 | 🤖 AI | [Ethan Mollick says boards and auditors will need AI agents](./ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md) |
+| 12-28 08:31 | 🏛️ Economy | [Demonstrators March in Mexico City in Solidarity With Cuba](./economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md) |
+| 12-28 07:03 | 📈 Markets | [Yen nears July low that triggered US-Japan intervention](./markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md) |
 | 12-28 07:01 | 🏛️ Economy | [Chatham House experts outline 2027 flashpoints across regions](./economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md) |
 | 12-28 07:01 | 🪙 Crypto | [Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg](./crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md) |
 | 12-28 07:01 | 🏛️ Economy | [Violence in Sudan's Gedaref displaces thousands; polio campaign launched](./economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md) |
@@ -38,10 +42,6 @@ The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of
 | 12-28 05:21 | 🏦 Banking | [Highest-earning associates can earn about $700,000 a year with bonuses](./banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md) |
 | 12-28 05:19 | 🏛️ Economy | [State Department Faces Unprecedented Talent Exodus, Writers Say](./economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md) |
 | 12-28 05:03 | 📈 Markets | [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](./markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md) |
-| 12-28 05:03 | 🏢 Stocks | [NVDA aims to surpass Apple's record stock buyback run](./stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md) |
-| 12-28 05:01 | 🏛️ Economy | [Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return](./economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md) |
-| 12-28 04:07 | 🪙 Crypto | [Jason Pizzino warns Bitcoin could face multi-year bear market](./crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md) |
-| 12-28 04:02 | 🪙 Crypto | [BTC liquidations reach $94.67 million, ETH follows with $47.96 million](./crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md) |
 
 ## Desks
 
@@ -50,8 +50,8 @@ The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of
 | 📈 [**Markets**](./markets/) | 39 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 14 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 46 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 49 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 24 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 8 | 2026-12-28 | High-priority developing stories and rapid market alerts. |

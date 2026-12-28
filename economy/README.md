@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump says US launched precision strike against Cuba](../economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md)
+<sub>2026-12-28 08:42 UTC</sub>
+
+President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions.
+
+### [Serbia elects student-backed chemistry professor Radomir Saicic as president](../economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md)
+<sub>2026-12-28 08:41 UTC</sub>
+
+Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power.
+
+### [Demonstrators March in Mexico City in Solidarity With Cuba](../economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md)
+<sub>2026-12-28 08:31 UTC</sub>
+
+Demonstrators marched through Mexico City in solidarity with Cuba before the US launched strikes on the island.
+
 ### [Chatham House experts outline 2027 flashpoints across regions](../economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md)
 <sub>2026-12-28 07:01 UTC</sub>
 

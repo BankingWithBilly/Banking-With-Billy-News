@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T07:08:19.411Z",
+ "updatedAt": "2026-12-28T08:50:27.105Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587027844360568883",
+   "path": "economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
+   "title": "Trump says US launched precision strike against Cuba",
+   "summary": "President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions.",
+   "desk": "economy",
+   "date": "2026-12-28T08:42:03.647Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/NRQ9YtiSCZ"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md"
+  },
+  {
+   "id": "1587027586238914694",
+   "path": "economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
+   "title": "Serbia elects student-backed chemistry professor Radomir Saicic as president",
+   "summary": "Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power.",
+   "desk": "economy",
+   "date": "2026-12-28T08:41:02.106Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LJIaiVz5Kk"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md"
+  },
+  {
+   "id": "1587025325454393469",
+   "path": "ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
+   "title": "Ethan Mollick says boards and auditors will need AI agents",
+   "summary": "Ethan Mollick said boards and independent auditors will eventually need AI agents with broad data access to meet legal duties, while currently boards keep a legal advantage by limiting their knowledge and relying on management.",
+   "desk": "ai",
+   "date": "2026-12-28T08:32:03.093Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md"
+  },
+  {
+   "id": "1587025075134271549",
+   "path": "economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
+   "title": "Demonstrators March in Mexico City in Solidarity With Cuba",
+   "summary": "Demonstrators marched through Mexico City in solidarity with Cuba before the US launched strikes on the island.",
+   "desk": "economy",
+   "date": "2026-12-28T08:31:03.412Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/nXmndORmi7"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md"
+  },
   {
    "id": "1587002921868992697",
    "path": "markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",

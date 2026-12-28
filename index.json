@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T07:08:19.411Z",
+ "updatedAt": "2026-12-28T08:50:27.105Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trump says US launched precision strike against Cuba",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
+   "publishedAt": "2026-12-28T08:42:03.647Z",
+   "excerpt": "President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions."
+  },
+  {
+   "title": "Serbia elects student-backed chemistry professor Radomir Saicic as president",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
+   "publishedAt": "2026-12-28T08:41:02.106Z",
+   "excerpt": "Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power."
+  },
+  {
+   "title": "Ethan Mollick says boards and auditors will need AI agents",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
+   "publishedAt": "2026-12-28T08:32:03.093Z",
+   "excerpt": "Ethan Mollick said boards and independent auditors will eventually need AI agents with broad data access to meet legal duties, while currently boards keep a legal advantage by limiting their knowledge and relying on management."
+  },
+  {
+   "title": "Demonstrators March in Mexico City in Solidarity With Cuba",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
+   "publishedAt": "2026-12-28T08:31:03.412Z",
+   "excerpt": "Demonstrators marched through Mexico City in solidarity with Cuba before the US launched strikes on the island."
+  },
   {
    "title": "Yen nears July low that triggered US-Japan intervention",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-27-goldman-sachs-retail-investors-bought-record-336-4-billion-in-us-494316.md",
    "publishedAt": "2026-12-27T18:15:45.793Z",
    "excerpt": "Retail investors purchased a record $336.4 billion in US equities in 2026, according to Goldman Sachs estimates. The purchases cover S&P 500 stocks, 15 retail-favorite non-index stocks, and 28 large ETFs."
-  },
-  {
-   "title": "Daily Recap: December 26, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-26.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-26.md",
-   "publishedAt": "2026-12-26T23:59:00.000Z",
-   "excerpt": "3 stories. Leading: Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…"
-  },
-  {
-   "title": "Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on…",
-   "category": "markets",
-   "filePath": "markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-yuriy-matso-says-a-gold-long-short-strategy-built-on-2021-2024-d-222993.md",
-   "publishedAt": "2026-12-26T22:00:13.427Z",
-   "excerpt": "Yuriy Matso says a gold long-short strategy built on 2021-2024 data also performed well in 2025-2026, arguing the best models hold up on unseen data. He added Astra 6.3 helped him build 20 trading strategies in a week."
-  },
-  {
-   "title": "AML CRYPTO LEADS INVESTIGATION",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-26-aml-crypto-leads-investigation-278168.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-26-aml-crypto-leads-investigation-278168.md",
-   "publishedAt": "2026-12-26T16:00:11.445Z",
-   "excerpt": "AML CRYPTO LEADS INVESTIGATION 26 Dec hack drains over $2M across multiple networks."
-  },
-  {
-   "title": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…",
-   "category": "economy",
-   "filePath": "economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
-   "publishedAt": "2026-12-26T13:00:13.091Z",
-   "excerpt": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump."
   }
  ]
 }
