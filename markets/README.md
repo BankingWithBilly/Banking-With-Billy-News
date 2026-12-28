@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Silver on track for worst year since 1981 as futures fall 39%](../markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md)
+<sub>2026-12-28 03:27 UTC</sub>
+
+Silver futures settled at $42.75 on Thursday, down 39% from the end of 2025, while SLV closed at $38.30, up 1.2% on the day but about 41% lower for the year.
+
 ### [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](../markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md)
 <sub>2026-12-28 01:47 UTC</sub>
 

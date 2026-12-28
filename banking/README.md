@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [U.S. Bank Employment Fell by 13,700 in Q3 2026](../banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md)
+<sub>2026-12-28 03:18 UTC</sub>
+
+U.S. bank employment dropped by 13,700 in the third quarter of 2026, according to the source post. The industry remains about 90,000 jobs below its early 2023 peak even as assets continue to climb.
+
 ### [Axis Bank reports cybersecurity incident; services unaffected](../banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md)
 <sub>2026-12-27 21:30 UTC</sub>
 

@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T03:08:49.155Z",
+ "updatedAt": "2026-12-28T03:35:28.171Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586949561618800721",
+   "path": "economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md",
+   "title": "Awami League supporters board buses in Kolkata ahead of Hasina's planned return",
+   "summary": "Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post.",
+   "desk": "economy",
+   "date": "2026-12-28T03:30:59.587Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/0kuyFSy0RA"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md"
+  },
+  {
+   "id": "1586948806715514891",
+   "path": "markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md",
+   "title": "Silver on track for worst year since 1981 as futures fall 39%",
+   "summary": "Silver futures settled at $42.75 on Thursday, down 39% from the end of 2025, while SLV closed at $38.30, up 1.2% on the day but about 41% lower for the year.",
+   "desk": "markets",
+   "date": "2026-12-28T03:27:59.604Z",
+   "tickers": [
+    "SLV"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/S2jPkThYRY"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md"
+  },
+  {
+   "id": "1586946541845745835",
+   "path": "banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md",
+   "title": "U.S. Bank Employment Fell by 13,700 in Q3 2026",
+   "summary": "U.S. bank employment dropped by 13,700 in the third quarter of 2026, according to the source post. The industry remains about 90,000 jobs below its early 2023 peak even as assets continue to climb.",
+   "desk": "banking",
+   "date": "2026-12-28T03:18:59.617Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/5WRXjacLF4"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md"
+  },
+  {
+   "id": "1586946038562955275",
+   "path": "ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
+   "title": "Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows",
+   "summary": "Goldman Sachs said productivity growth should remain above 2% in 2027, citing confidence in the AI investment cycle. The bank also sees AI infrastructure spending at $1.3 trillion in 2027 and data center deployments reaching 57 GW by 2028.",
+   "desk": "ai",
+   "date": "2026-12-28T03:16:59.625Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md"
+  },
   {
    "id": "1586941752189784106",
    "path": "economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md",

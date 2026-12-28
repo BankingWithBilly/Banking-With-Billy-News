@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](../ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md)
+<sub>2026-12-28 03:16 UTC</sub>
+
+Goldman Sachs said productivity growth should remain above 2% in 2027, citing confidence in the AI investment cycle. The bank also sees AI infrastructure spending at $1.3 trillion in 2027 and data center deployments reaching 57 GW by 2028.
+
 ### [China's AI bill proposes varied rules, liability for safety failures](../ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md)
 <sub>2026-12-28 02:45 UTC</sub>
 

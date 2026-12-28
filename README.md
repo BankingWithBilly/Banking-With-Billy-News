@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-115 articles · last updated 2026-12-28 03:08 UTC
+119 articles · last updated 2026-12-28 03:35 UTC
 
 </div>
 
 ## Top story
-### [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](./economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md)
-More than 6,500 miscarriages were reported in Gaza in the first nine months of the year, according to a UNFPA situation report. The figure is more than three times the number recorded in the same period of 2025.
+### [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](./economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md)
+Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 03:27 | 📈 Markets | [Silver on track for worst year since 1981 as futures fall 39%](./markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md) |
+| 12-28 03:18 | 🏦 Banking | [U.S. Bank Employment Fell by 13,700 in Q3 2026](./banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md) |
+| 12-28 03:16 | 🤖 AI | [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](./ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md) |
+| 12-28 02:59 | 🏛️ Economy | [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](./economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md) |
 | 12-28 02:58 | 🏛️ Economy | [Bangladesh tightens security ahead of Sheikh Hasina's possible return](./economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md) |
 | 12-28 02:45 | 🤖 AI | [China's AI bill proposes varied rules, liability for safety failures](./ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md) |
 | 12-28 02:45 | 🏛️ Economy | [US wealth divide widens as top 10% hold record money market assets](./economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md) |
@@ -38,22 +42,18 @@ More than 6,500 miscarriages were reported in Gaza in the first nine months of t
 | 12-28 00:11 | 🪙 Crypto | [Preston Byrne urges crypto industry to join open-weights AI fight](./crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md) |
 | 12-28 00:07 | 🤖 AI | [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](./ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md) |
 | 12-28 00:04 | 📈 Markets | [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md) |
-| 12-28 00:01 | 🏛️ Economy | [Study estimates the economic cost faced by obese American women](./economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md) |
-| 12-28 00:00 | 🪙 Crypto | [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](./crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md) |
-| 12-28 00:00 | 🏛️ Economy | [Boat capsizes off Ecuador coast, killing at least six](./economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md) |
-| 12-27 23:58 | 🤖 AI | [Mistral says unauthorized third-party access involving Vibe sandboxes contained](./ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 34 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 35 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 12 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 9 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 32 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 22 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 33 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 3 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 5 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
