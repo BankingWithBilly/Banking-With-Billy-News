@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Yen nears July low that triggered US-Japan intervention](../markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
+<sub>2026-12-28 07:03 UTC</sub>
+
+The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%.
+
 ### [Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5](../markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md)
 <sub>2026-12-28 06:14 UTC</sub>
 

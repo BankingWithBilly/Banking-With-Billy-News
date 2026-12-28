@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg](../crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md)
+<sub>2026-12-28 07:01 UTC</sub>
+
+The poster previewed shows on Strategy's 2026 plans, including a 32 Bitcoin sale and a de-peg, while distinguishing personal Bitcoin advice from potential company sales.
+
 ### [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](../crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md)
 <sub>2026-12-28 06:46 UTC</sub>
 

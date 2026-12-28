@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-144 articles · last updated 2026-12-28 06:48 UTC
+148 articles · last updated 2026-12-28 07:08 UTC
 
 </div>
 
 ## Top story
-### [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](./crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md)
-Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume.
+### [Yen nears July low that triggered US-Japan intervention](./markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
+The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 07:01 | 🏛️ Economy | [Chatham House experts outline 2027 flashpoints across regions](./economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md) |
+| 12-28 07:01 | 🪙 Crypto | [Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg](./crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md) |
+| 12-28 07:01 | 🏛️ Economy | [Violence in Sudan's Gedaref displaces thousands; polio campaign launched](./economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md) |
+| 12-28 06:46 | 🪙 Crypto | [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](./crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md) |
 | 12-28 06:46 | 🏛️ Economy | [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](./economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md) |
 | 12-28 06:41 | 🏛️ Economy | [Post says tending to microbiome may bring broad health benefits](./economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md) |
 | 12-28 06:34 | 🏛️ Economy | [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](./economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md) |
@@ -38,23 +42,19 @@ Reality recorded $219.44 million in market cap and 3,322 listings as of December
 | 12-28 05:01 | 🏛️ Economy | [Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return](./economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md) |
 | 12-28 04:07 | 🪙 Crypto | [Jason Pizzino warns Bitcoin could face multi-year bear market](./crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md) |
 | 12-28 04:02 | 🪙 Crypto | [BTC liquidations reach $94.67 million, ETH follows with $47.96 million](./crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md) |
-| 12-28 04:01 | 🏢 Stocks | [SK hynix, Samsung shares fall after Trump chip export bill comment](./stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md) |
-| 12-28 04:01 | 🏢 Stocks | [Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed](./stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md) |
-| 12-28 03:30 | 🏛️ Economy | [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](./economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md) |
-| 12-28 03:27 | 📈 Markets | [Silver on track for worst year since 1981 as futures fall 39%](./markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 38 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 39 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 13 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 44 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 14 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 46 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 7 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 8 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

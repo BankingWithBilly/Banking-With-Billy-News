@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Chatham House experts outline 2027 flashpoints across regions](../economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md)
+<sub>2026-12-28 07:01 UTC</sub>
+
+Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges.
+
+### [Violence in Sudan's Gedaref displaces thousands; polio campaign launched](../economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md)
+<sub>2026-12-28 07:01 UTC</sub>
+
+The post reported that escalating violence in Sudan’s Gedaref state has forced thousands to flee, and said the health ministry, with WHO and UNICEF support, began a second polio vaccination round targeting 6.6 million children.
+
 ### [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](../economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md)
 <sub>2026-12-28 06:46 UTC</sub>
 

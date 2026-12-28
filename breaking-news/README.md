@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Yen nears July low that triggered US-Japan intervention](../markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
+<sub>2026-12-28 07:03 UTC</sub>
+
+The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%.
+
 ### [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](../economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md)
 <sub>2026-12-28 06:34 UTC</sub>
 

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:48:51.099Z",
+ "updatedAt": "2026-12-28T07:08:19.411Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Yen nears July low that triggered US-Japan intervention",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
+   "publishedAt": "2026-12-28T07:03:01.662Z",
+   "excerpt": "The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%."
+  },
+  {
+   "title": "Chatham House experts outline 2027 flashpoints across regions",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
+   "publishedAt": "2026-12-28T07:01:06.700Z",
+   "excerpt": "Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges."
+  },
+  {
+   "title": "Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
+   "publishedAt": "2026-12-28T07:01:05.194Z",
+   "excerpt": "The poster previewed shows on Strategy's 2026 plans, including a 32 Bitcoin sale and a de-peg, while distinguishing personal Bitcoin advice from potential company sales."
+  },
+  {
+   "title": "Violence in Sudan's Gedaref displaces thousands; polio campaign launched",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
+   "publishedAt": "2026-12-28T07:01:03.311Z",
+   "excerpt": "The post reported that escalating violence in Sudan’s Gedaref state has forced thousands to flee, and said the health ministry, with WHO and UNICEF support, began a second polio vaccination round targeting 6.6 million children."
+  },
   {
    "title": "Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md",
    "publishedAt": "2026-12-26T13:00:13.091Z",
    "excerpt": "Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump."
-  },
-  {
-   "title": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want",
-   "category": "markets",
-   "filePath": "markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-26-makes-long-form-articles-free-for-all-users-allowing-anyone-to-y-613419.md",
-   "publishedAt": "2026-12-26T01:00:13.088Z",
-   "excerpt": "𝕏 makes long-form articles free for all users, allowing anyone to yap as much as they want [📷]( [📷]("
-  },
-  {
-   "title": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While…",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-25-u-s-stock-futures-are-trending-higher-as-investors-react-to-a-si-247330.md",
-   "publishedAt": "2026-12-25T22:00:10.681Z",
-   "excerpt": "U.S. stock futures are trending higher as investors react to a six-month trade-truce extension between the United States and China. While Asian markets faced pressure from potential semiconductor export restrictions,…"
-  },
-  {
-   "title": "Daily Recap: December 24, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-24.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-24.md",
-   "publishedAt": "2026-12-24T23:59:00.000Z",
-   "excerpt": "3 stories. Leading: 🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding."
-  },
-  {
-   "title": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding.",
-   "category": "ai",
-   "filePath": "ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
-   "publishedAt": "2026-12-24T22:00:12.202Z",
-   "excerpt": "🚨 UNBELIEVABLE: OpenAI releases images of its AI agents getting MARRIED, and its own Chief Scientist attended the virtual wedding. The 17 agents were supposed to be working on chip software. Instead, they wrote each…"
   }
  ]
 }

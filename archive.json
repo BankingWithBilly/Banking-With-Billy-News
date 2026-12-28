@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:48:51.099Z",
+ "updatedAt": "2026-12-28T07:08:19.411Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587002921868992697",
+   "path": "markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
+   "title": "Yen nears July low that triggered US-Japan intervention",
+   "summary": "The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%.",
+   "desk": "markets",
+   "date": "2026-12-28T07:03:01.662Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md"
+  },
+  {
+   "id": "1587002439683285033",
+   "path": "economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
+   "title": "Chatham House experts outline 2027 flashpoints across regions",
+   "summary": "Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges.",
+   "desk": "economy",
+   "date": "2026-12-28T07:01:06.700Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/xoeYvMQ8C1"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md"
+  },
+  {
+   "id": "1587002433366917240",
+   "path": "crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
+   "title": "Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg",
+   "summary": "The poster previewed shows on Strategy's 2026 plans, including a 32 Bitcoin sale and a de-peg, while distinguishing personal Bitcoin advice from potential company sales.",
+   "desk": "crypto",
+   "date": "2026-12-28T07:01:05.194Z",
+   "tickers": [
+    "STRC"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md"
+  },
+  {
+   "id": "1587002425468780664",
+   "path": "economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
+   "title": "Violence in Sudan's Gedaref displaces thousands; polio campaign launched",
+   "summary": "The post reported that escalating violence in Sudan’s Gedaref state has forced thousands to flee, and said the health ministry, with WHO and UNICEF support, began a second polio vaccination round targeting 6.6 million children.",
+   "desk": "economy",
+   "date": "2026-12-28T07:01:03.311Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/3qJHVLTG7v"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md"
+  },
   {
    "id": "1586998649458790480",
    "path": "crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
