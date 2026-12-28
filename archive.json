@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T04:21:24.175Z",
+ "updatedAt": "2026-12-28T05:24:24.979Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586976749885849653",
+   "path": "economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md",
+   "title": "State Department Faces Unprecedented Talent Exodus, Writers Say",
+   "summary": "Writers LindaT_G and Jennifer Davis say the U.S. Department of State has witnessed an unprecedented exodus of career talent over the past two years. They ask how policymakers can repair and reset the U.S. diplomatic corps.",
+   "desk": "economy",
+   "date": "2026-12-28T05:19:01.775Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/Lz4tPlEhW5"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md"
+  },
+  {
+   "id": "1586972725157560431",
+   "path": "markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md",
+   "title": "Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics",
+   "summary": "Shenzhen memory chip provider XTX Technology and industrial robotics maker Hefei Youibot Robotics headline five AI supply chain IPOs raising in Hong Kong this week, according to Bloomberg.",
+   "desk": "markets",
+   "date": "2026-12-28T05:03:02.205Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md"
+  },
+  {
+   "id": "1586972720959070320",
+   "path": "stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md",
+   "title": "NVDA aims to surpass Apple's record stock buyback run",
+   "summary": "NVIDIA has authorized approximately $227 billion in share repurchases and plans to deploy the full amount over five quarters, averaging about $45.4 billion per quarter. This pace is nearly twice Apple’s record quarterly buyback of $25 billion.",
+   "desk": "stocks",
+   "date": "2026-12-28T05:03:01.204Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md"
+  },
+  {
+   "id": "1586972238286954638",
+   "path": "economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md",
+   "title": "Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return",
+   "summary": "Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in the country's western zone ahead of Hasina's planned return, according to local media reports.",
+   "desk": "economy",
+   "date": "2026-12-28T05:01:06.126Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/qoBhWbXlYy"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md"
+  },
   {
    "id": "1586958625094504572",
    "path": "crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",

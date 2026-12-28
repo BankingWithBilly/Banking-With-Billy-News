@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [State Department Faces Unprecedented Talent Exodus, Writers Say](../economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md)
+<sub>2026-12-28 05:19 UTC</sub>
+
+Writers LindaT_G and Jennifer Davis say the U.S. Department of State has witnessed an unprecedented exodus of career talent over the past two years. They ask how policymakers can repair and reset the U.S. diplomatic corps.
+
+### [Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return](../economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md)
+<sub>2026-12-28 05:01 UTC</sub>
+
+Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in the country's western zone ahead of Hasina's planned return, according to local media reports.
+
 ### [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](../economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md)
 <sub>2026-12-28 03:30 UTC</sub>
 

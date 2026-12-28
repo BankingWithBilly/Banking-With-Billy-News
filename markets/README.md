@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](../markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md)
+<sub>2026-12-28 05:03 UTC</sub>
+
+Shenzhen memory chip provider XTX Technology and industrial robotics maker Hefei Youibot Robotics headline five AI supply chain IPOs raising in Hong Kong this week, according to Bloomberg.
+
 ### [Silver on track for worst year since 1981 as futures fall 39%](../markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md)
 <sub>2026-12-28 03:27 UTC</sub>
 

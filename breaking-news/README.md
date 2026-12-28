@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](../markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md)
+<sub>2026-12-28 05:03 UTC</sub>
+
+Shenzhen memory chip provider XTX Technology and industrial robotics maker Hefei Youibot Robotics headline five AI supply chain IPOs raising in Hong Kong this week, according to Bloomberg.
+
 ### [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](../ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md)
 <sub>2026-12-28 01:47 UTC</sub>
 

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-123 articles · last updated 2026-12-28 04:21 UTC
+127 articles · last updated 2026-12-28 05:24 UTC
 
 </div>
 
 ## Top story
-### [Jason Pizzino warns Bitcoin could face multi-year bear market](./crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md)
-Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008.
+### [State Department Faces Unprecedented Talent Exodus, Writers Say](./economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md)
+Writers LindaT_G and Jennifer Davis say the U.S. Department of State has witnessed an unprecedented exodus of career talent over the past two years. They ask how policymakers can repair and reset the U.S. diplomatic corps.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 05:03 | 📈 Markets | [Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics](./markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md) |
+| 12-28 05:03 | 🏢 Stocks | [NVDA aims to surpass Apple's record stock buyback run](./stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md) |
+| 12-28 05:01 | 🏛️ Economy | [Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return](./economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md) |
+| 12-28 04:07 | 🪙 Crypto | [Jason Pizzino warns Bitcoin could face multi-year bear market](./crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md) |
 | 12-28 04:02 | 🪙 Crypto | [BTC liquidations reach $94.67 million, ETH follows with $47.96 million](./crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md) |
 | 12-28 04:01 | 🏢 Stocks | [SK hynix, Samsung shares fall after Trump chip export bill comment](./stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md) |
 | 12-28 04:01 | 🏢 Stocks | [Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed](./stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md) |
@@ -38,23 +42,19 @@ Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cyc
 | 12-28 01:02 | 📈 Markets | [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](./markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md) |
 | 12-28 01:01 | 🏛️ Economy | [Economist Says WSJ Story Missed Competitive Market Response Point](./economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md) |
 | 12-28 01:01 | 🏛️ Economy | [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](./economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md) |
-| 12-28 01:00 | 📈 Markets | [Texas Fine Arts Theatre to reopen after restoration begun in 2019](./markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md) |
-| 12-28 00:41 | 🏛️ Economy | [Young Israeli man calls for death of Arabs, exclusion from country](./economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md) |
-| 12-28 00:41 | 🏛️ Economy | [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](./economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md) |
-| 12-28 00:39 | 🏛️ Economy | [Israel denies involvement in latest Beirut air strikes, media report](./economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 35 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 14 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 36 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 15 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 11 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 33 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 35 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 3 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 5 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 6 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [NVDA aims to surpass Apple's record stock buyback run](../stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md)
+<sub>2026-12-28 05:03 UTC</sub>
+
+NVIDIA has authorized approximately $227 billion in share repurchases and plans to deploy the full amount over five quarters, averaging about $45.4 billion per quarter. This pace is nearly twice Apple’s record quarterly buyback of $25 billion.
+
 ### [SK hynix, Samsung shares fall after Trump chip export bill comment](../stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md)
 <sub>2026-12-28 04:01 UTC</sub>
 
