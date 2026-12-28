@@ -2,6 +2,26 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Social media post claims Trump attacked Cuba and bombed Havana](../economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md)
+<sub>2026-12-28 21:01 UTC</sub>
+
+A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke.
+
+### [Cuban exile in Miami reacts to U.S. airstrikes in Havana](../economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md)
+<sub>2026-12-28 21:01 UTC</sub>
+
+Felipe, who left Cuba for Miami seven years ago, said he cried over U.S. airstrikes in Havana and hopes to return to a free Cuba.
+
+### [Podcast host questions Cuba's political transition options](../economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md)
+<sub>2026-12-28 20:58 UTC</sub>
+
+Rebecca Patterson of The Spillover podcast asked whether Cuba would see regime change or U.S. intervention followed by a withdrawal and private business involvement, while Michael Froman, CFR President, said the Cuban president aims to finish tasks his predecessors left.
+
+### [Saudi Foreign Minister Calls Syrian and Turkish Counterparts](../economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md)
+<sub>2026-12-28 20:57 UTC</sub>
+
+Saudi Foreign Minister Prince Faisal bin Farhan held separate phone calls on Monday with his Syrian and Turkish counterparts to discuss regional developments and their repercussions for regional security and stability.
+
 ### [Cuban UN ambassador denies attack plans and US talks](../economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md)
 <sub>2026-12-28 20:16 UTC</sub>
 

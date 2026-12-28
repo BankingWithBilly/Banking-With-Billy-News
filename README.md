@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-208 articles · last updated 2026-12-28 20:26 UTC
+212 articles · last updated 2026-12-28 21:14 UTC
 
 </div>
 
 ## Top story
-### [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md)
-The New York Times reports that Sam Altman's Napa ranch is getting backup generators, security gates, and a solar microgrid. OpenAI says any link to doomsday prep is speculation.
+### [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md)
+A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 21:01 | 🏛️ Economy | [Cuban exile in Miami reacts to U.S. airstrikes in Havana](./economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md) |
+| 12-28 20:58 | 🏛️ Economy | [Podcast host questions Cuba's political transition options](./economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md) |
+| 12-28 20:57 | 🏛️ Economy | [Saudi Foreign Minister Calls Syrian and Turkish Counterparts](./economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md) |
+| 12-28 20:16 | 🤖 AI | [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md) |
 | 12-28 20:16 | 🏛️ Economy | [Cuban UN ambassador denies attack plans and US talks](./economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md) |
 | 12-28 20:14 | 🏢 Stocks | [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](./stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md) |
 | 12-28 20:05 | 🏢 Stocks | [Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis](./stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md) |
@@ -38,10 +42,6 @@ The New York Times reports that Sam Altman's Napa ranch is getting backup genera
 | 12-28 18:00 | 🏢 Stocks | [Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect](./stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md) |
 | 12-28 17:04 | 📈 Markets | [United States Natural Gas Fund Shares Fall 10.46% to $9.07](./markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md) |
 | 12-28 17:01 | 🏛️ Economy | [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](./economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md) |
-| 12-28 16:50 | 📈 Markets | [US stocks fall at midday as tech weighs on market](./markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md) |
-| 12-28 16:08 | 🤖 AI | [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](./ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md) |
-| 12-28 16:01 | 🏛️ Economy | [Global primary energy demand projected to rise 23% by 2050](./economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md) |
-| 12-28 16:01 | 📈 Markets | [U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982](./markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md) |
 
 ## Desks
 
@@ -50,7 +50,7 @@ The New York Times reports that Sam Altman's Napa ranch is getting backup genera
 | 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 22 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 82 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 86 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 29 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

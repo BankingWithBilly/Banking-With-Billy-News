@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T20:26:33.333Z",
+ "updatedAt": "2026-12-28T21:14:23.697Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Social media post claims Trump attacked Cuba and bombed Havana",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
+   "publishedAt": "2026-12-28T21:01:10.385Z",
+   "excerpt": "A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke."
+  },
+  {
+   "title": "Cuban exile in Miami reacts to U.S. airstrikes in Havana",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
+   "publishedAt": "2026-12-28T21:01:09.152Z",
+   "excerpt": "Felipe, who left Cuba for Miami seven years ago, said he cried over U.S. airstrikes in Havana and hopes to return to a free Cuba."
+  },
+  {
+   "title": "Podcast host questions Cuba's political transition options",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
+   "publishedAt": "2026-12-28T20:58:09.620Z",
+   "excerpt": "Rebecca Patterson of The Spillover podcast asked whether Cuba would see regime change or U.S. intervention followed by a withdrawal and private business involvement, while Michael Froman, CFR President, said the Cuban president aims to finish tasks his predecessors left."
+  },
+  {
+   "title": "Saudi Foreign Minister Calls Syrian and Turkish Counterparts",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
+   "publishedAt": "2026-12-28T20:57:12.117Z",
+   "excerpt": "Saudi Foreign Minister Prince Faisal bin Farhan held separate phone calls on Monday with his Syrian and Turkish counterparts to discuss regional developments and their repercussions for regional security and stability."
+  },
   {
    "title": "Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid",
    "category": "ai",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md",
    "publishedAt": "2026-12-28T02:45:57.328Z",
    "excerpt": "The wealthiest 10% of US households hold a record $4.0 trillion in money market fund assets, while the bottom 50% hold $56 billion, according to the post."
-  },
-  {
-   "title": "American Warship Spotted Off Cuba's Coast",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md",
-   "publishedAt": "2026-12-28T02:10:56.594Z",
-   "excerpt": "An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba."
-  },
-  {
-   "title": "Bitcoin Journalist Joe Nakamoto Tests Mining Odds",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md",
-   "publishedAt": "2026-12-28T02:06:57.680Z",
-   "excerpt": "Bitcoin journalist Joe Nakamoto is testing whether an individual can beat Bitcoin mining odds. He linked to a full video of the experiment and to services that let users rent mining power."
-  },
-  {
-   "title": "JPMorgan discloses $540 million in Bitcoin ETF holdings",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md",
-   "publishedAt": "2026-12-28T02:06:56.693Z",
-   "excerpt": "JPMorgan disclosed $540 million in Bitcoin ETF holdings, which the post says underscores a gap between Wall Street rhetoric and portfolio positioning. The filing contrasts with Jamie Dimon’s long-running criticism of Bitcoin, and Wendy O said investors should watch actions, not words."
-  },
-  {
-   "title": "Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
-   "publishedAt": "2026-12-28T01:47:57.452Z",
-   "excerpt": "Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history."
   }
  ]
 }

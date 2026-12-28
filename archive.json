@@ -1,8 +1,67 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T20:26:33.333Z",
+ "updatedAt": "2026-12-28T21:14:23.697Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587213848061022288",
+   "path": "economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
+   "title": "Social media post claims Trump attacked Cuba and bombed Havana",
+   "summary": "A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke.",
+   "desk": "economy",
+   "date": "2026-12-28T21:01:10.385Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/yHvfSzuQ0T"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md"
+  },
+  {
+   "id": "1587213842889445446",
+   "path": "economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
+   "title": "Cuban exile in Miami reacts to U.S. airstrikes in Havana",
+   "summary": "Felipe, who left Cuba for Miami seven years ago, said he cried over U.S. airstrikes in Havana and hopes to return to a free Cuba.",
+   "desk": "economy",
+   "date": "2026-12-28T21:01:09.152Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/4HIEkxC64k",
+    "https://t.co/ISpW9FcyGB"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md"
+  },
+  {
+   "id": "1587213089877528817",
+   "path": "economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
+   "title": "Podcast host questions Cuba's political transition options",
+   "summary": "Rebecca Patterson of The Spillover podcast asked whether Cuba would see regime change or U.S. intervention followed by a withdrawal and private business involvement, while Michael Froman, CFR President, said the Cuban president aims to finish tasks his predecessors left.",
+   "desk": "economy",
+   "date": "2026-12-28T20:58:09.620Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md"
+  },
+  {
+   "id": "1587212848692723783",
+   "path": "economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
+   "title": "Saudi Foreign Minister Calls Syrian and Turkish Counterparts",
+   "summary": "Saudi Foreign Minister Prince Faisal bin Farhan held separate phone calls on Monday with his Syrian and Turkish counterparts to discuss regional developments and their repercussions for regional security and stability.",
+   "desk": "economy",
+   "date": "2026-12-28T20:57:12.117Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/HM7tuKrUpu"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md"
+  },
   {
    "id": "1587202518646259903",
    "path": "ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
