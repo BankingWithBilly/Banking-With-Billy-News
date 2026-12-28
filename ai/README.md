@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](../ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md)
+<sub>2026-12-28 16:08 UTC</sub>
+
+Brett Caughran said Opus 5.5/5.6 now covers most investment-banking tasks, with comparable open-weight models trailing by 3-6 months or less. He also argued that focus on Rogo's -167% gross margins misses rapid model-layer convergence.
+
 ### [Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It](../ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md)
 <sub>2026-12-28 12:01 UTC</sub>
 

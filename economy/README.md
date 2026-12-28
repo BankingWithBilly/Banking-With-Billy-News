@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](../economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md)
+<sub>2026-12-28 17:01 UTC</sub>
+
+President Trump said the U.S. will begin land operations in Mexico to combat drug trafficking. He also claimed Mexico is totally controlled by the cartels.
+
 ### [Global primary energy demand projected to rise 23% by 2050](../economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md)
 <sub>2026-12-28 16:01 UTC</sub>
 

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-184 articles · last updated 2026-12-28 16:18 UTC
+188 articles · last updated 2026-12-28 17:08 UTC
 
 </div>
 
 ## Top story
-### [Global primary energy demand projected to rise 23% by 2050](./economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md)
-Global primary energy demand is expected to grow from 312 million barrels of oil equivalent per day in 2025 to nearly 383 mboe/d in 2050, an average annual increase of 0.8%. The post says most growth will come from developing countries, while demand in developed countries may rise only slightly or decline.
+### [United States Natural Gas Fund Shares Fall 10.46% to $9.07](./markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md)
+UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more than 9% slide in the January Nymex natural gas contract after holiday-weekend weather model runs turned sharply warmer.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 17:01 | 🏛️ Economy | [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](./economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md) |
+| 12-28 16:50 | 📈 Markets | [US stocks fall at midday as tech weighs on market](./markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md) |
+| 12-28 16:08 | 🤖 AI | [Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks](./ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md) |
+| 12-28 16:01 | 🏛️ Economy | [Global primary energy demand projected to rise 23% by 2050](./economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md) |
 | 12-28 16:01 | 📈 Markets | [U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982](./markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md) |
 | 12-28 15:59 | 🏛️ Economy | [Trump warns Cuba against retaliation after claimed US strike](./economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md) |
 | 12-28 15:53 | ⚛️ Quantum Computing | [Quantum Stocks Fall Again Amid Sector Weakness](./quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md) |
@@ -38,23 +42,19 @@ Global primary energy demand is expected to grow from 312 million barrels of oil
 | 12-28 10:40 | 🪙 Crypto | [Ethereum Targets $1,600 Recovery After Monday Dip](./crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md) |
 | 12-28 10:16 | 📈 Markets | [U.S. Equity Funds See Biggest Inflows in Five Weeks](./markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md) |
 | 12-28 10:16 | 🏛️ Economy | [People in Little Havana take to streets after US strikes in Cuba](./economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md) |
-| 12-28 10:10 | 🏛️ Economy | [Trump Tells NYT Strikes Were Response to Cuban Weapons](./economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md) |
-| 12-28 10:06 | 🏛️ Economy | [Sabatini and Riley Discuss US Strikes Against Cuba on LBC](./economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md) |
-| 12-28 10:02 | 🏛️ Economy | [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](./economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md) |
-| 12-28 10:02 | 🏛️ Economy | [US says it detected weapons in Cuba that could strike American cities within minutes](./economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 43 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 45 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 18 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 15 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 72 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 25 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 73 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 26 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 11 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 12 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

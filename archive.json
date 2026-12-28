@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T16:18:14.422Z",
+ "updatedAt": "2026-12-28T17:08:39.431Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587154186791944349",
+   "path": "markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md",
+   "title": "United States Natural Gas Fund Shares Fall 10.46% to $9.07",
+   "summary": "UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more than 9% slide in the January Nymex natural gas contract after holiday-weekend weather model runs turned sharply warmer.",
+   "desk": "markets",
+   "date": "2026-12-28T17:04:06.030Z",
+   "tickers": [
+    "UNG"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/XzzqyUSW5H"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md"
+  },
+  {
+   "id": "1587153471063199806",
+   "path": "economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md",
+   "title": "Trump says U.S. will begin land operations in Mexico to combat drug trafficking",
+   "summary": "President Trump said the U.S. will begin land operations in Mexico to combat drug trafficking. He also claimed Mexico is totally controlled by the cartels.",
+   "desk": "economy",
+   "date": "2026-12-28T17:01:15.387Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md"
+  },
+  {
+   "id": "1587150663513673929",
+   "path": "markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md",
+   "title": "US stocks fall at midday as tech weighs on market",
+   "summary": "US stocks were lower at midday, with the S&P 500 down 0.5% and the Nasdaq off 0.9%, as a military strike on a Havana drone shipyard and new China chip export rules weighed on tech.",
+   "desk": "markets",
+   "date": "2026-12-28T16:50:06.015Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md"
+  },
+  {
+   "id": "1587140094505263276",
+   "path": "ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md",
+   "title": "Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks",
+   "summary": "Brett Caughran said Opus 5.5/5.6 now covers most investment-banking tasks, with comparable open-weight models trailing by 3-6 months or less. He also argued that focus on Rogo's -167% gross margins misses rapid model-layer convergence.",
+   "desk": "ai",
+   "date": "2026-12-28T16:08:06.167Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md"
+  },
   {
    "id": "1587138380796535008",
    "path": "economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",

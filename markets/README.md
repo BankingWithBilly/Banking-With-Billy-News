@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [United States Natural Gas Fund Shares Fall 10.46% to $9.07](../markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md)
+<sub>2026-12-28 17:04 UTC</sub>
+
+UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more than 9% slide in the January Nymex natural gas contract after holiday-weekend weather model runs turned sharply warmer.
+
+### [US stocks fall at midday as tech weighs on market](../markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md)
+<sub>2026-12-28 16:50 UTC</sub>
+
+US stocks were lower at midday, with the S&P 500 down 0.5% and the Nasdaq off 0.9%, as a military strike on a Havana drone shipyard and new China chip export rules weighed on tech.
+
 ### [U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982](../markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md)
 <sub>2026-12-28 16:01 UTC</sub>
 

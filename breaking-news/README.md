@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Trump says U.S. will begin land operations in Mexico to combat drug trafficking](../economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md)
+<sub>2026-12-28 17:01 UTC</sub>
+
+President Trump said the U.S. will begin land operations in Mexico to combat drug trafficking. He also claimed Mexico is totally controlled by the cartels.
+
 ### [Cuban President Says Forces Combat-Ready After U.S. Strike](../economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md)
 <sub>2026-12-28 11:28 UTC</sub>
 
