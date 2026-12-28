@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Attackers Drain About 220 Million VELO Tokens From 733 Wallets](../crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md)
+<sub>2026-12-28 19:45 UTC</sub>
+
+Attackers used lingering Velo Finance contract permissions to drain roughly 220 million tokens from 733 wallets on Dec 27. The funds were moved without new authorization.
+
 ### [Crypto commentator Ivan Liljeqvist calls market "so boring"](../crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md)
 <sub>2026-12-28 18:57 UTC</sub>
 

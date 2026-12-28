@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T19:04:14.633Z",
+ "updatedAt": "2026-12-28T19:53:12.584Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587194982450860116",
+   "path": "ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
+   "title": "OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner",
+   "summary": "OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It credited bug reports from its community and Anthropic’s scanner for open-source software.",
+   "desk": "ai",
+   "date": "2026-12-28T19:46:12.473Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md"
+  },
+  {
+   "id": "1587194977148993656",
+   "path": "economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
+   "title": "Trump justifies US strikes on Cuba, cites threat to America",
+   "summary": "President Donald Trump said US strikes on Cuba were justified because the Communist-run island posed a threat to America. He left questions unanswered about the operation, described as his third major military operation of the year.",
+   "desk": "economy",
+   "date": "2026-12-28T19:46:11.209Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/IhOBD9z7i3"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md"
+  },
+  {
+   "id": "1587194964608024627",
+   "path": "economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
+   "title": "US says it attacked Cuba after months of pressure",
+   "summary": "The United States said it attacked Cuba after months of escalating diplomatic, economic and military pressure from the Trump administration, according to the post.",
+   "desk": "economy",
+   "date": "2026-12-28T19:46:08.219Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ql2LkZa5L9"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md"
+  },
+  {
+   "id": "1587194718700183666",
+   "path": "crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
+   "title": "Attackers Drain About 220 Million VELO Tokens From 733 Wallets",
+   "summary": "Attackers used lingering Velo Finance contract permissions to drain roughly 220 million tokens from 733 wallets on Dec 27. The funds were moved without new authorization.",
+   "desk": "crypto",
+   "date": "2026-12-28T19:45:09.590Z",
+   "tickers": [
+    "VELO"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md"
+  },
   {
    "id": "1587182631445995602",
    "path": "crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",

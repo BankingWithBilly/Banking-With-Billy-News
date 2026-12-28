@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump justifies US strikes on Cuba, cites threat to America](../economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md)
+<sub>2026-12-28 19:46 UTC</sub>
+
+President Donald Trump said US strikes on Cuba were justified because the Communist-run island posed a threat to America. He left questions unanswered about the operation, described as his third major military operation of the year.
+
+### [US says it attacked Cuba after months of pressure](../economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md)
+<sub>2026-12-28 19:46 UTC</sub>
+
+The United States said it attacked Cuba after months of escalating diplomatic, economic and military pressure from the Trump administration, according to the post.
+
 ### [Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard](../economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md)
 <sub>2026-12-28 18:54 UTC</sub>
 

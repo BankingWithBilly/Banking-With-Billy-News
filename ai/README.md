@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](../ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md)
+<sub>2026-12-28 19:46 UTC</sub>
+
+OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It credited bug reports from its community and Anthropic’s scanner for open-source software.
+
 ### [Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse](../ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md)
 <sub>2026-12-28 18:52 UTC</sub>
 

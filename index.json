@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T19:04:14.633Z",
+ "updatedAt": "2026-12-28T19:53:12.584Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
+   "publishedAt": "2026-12-28T19:46:12.473Z",
+   "excerpt": "OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It credited bug reports from its community and Anthropic’s scanner for open-source software."
+  },
+  {
+   "title": "Trump justifies US strikes on Cuba, cites threat to America",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
+   "publishedAt": "2026-12-28T19:46:11.209Z",
+   "excerpt": "President Donald Trump said US strikes on Cuba were justified because the Communist-run island posed a threat to America. He left questions unanswered about the operation, described as his third major military operation of the year."
+  },
+  {
+   "title": "US says it attacked Cuba after months of pressure",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
+   "publishedAt": "2026-12-28T19:46:08.219Z",
+   "excerpt": "The United States said it attacked Cuba after months of escalating diplomatic, economic and military pressure from the Trump administration, according to the post."
+  },
+  {
+   "title": "Attackers Drain About 220 Million VELO Tokens From 733 Wallets",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
+   "publishedAt": "2026-12-28T19:45:09.590Z",
+   "excerpt": "Attackers used lingering Velo Finance contract permissions to drain roughly 220 million tokens from 733 wallets on Dec 27. The funds were moved without new authorization."
+  },
   {
    "title": "Crypto commentator Ivan Liljeqvist calls market \"so boring\"",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md",
    "publishedAt": "2026-12-28T00:41:55.122Z",
    "excerpt": "A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased."
-  },
-  {
-   "title": "Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md",
-   "publishedAt": "2026-12-28T00:41:54.076Z",
-   "excerpt": "Research on Fed speeches and addresses finds that frequency peaked in 2013 and speeches have become shorter, while composition has stayed consistent."
-  },
-  {
-   "title": "Israel denies involvement in latest Beirut air strikes, media report",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md",
-   "publishedAt": "2026-12-28T00:39:53.772Z",
-   "excerpt": "Israeli media, citing sources in the Israeli military, report that Israel is denying involvement or prior knowledge of the latest air strikes in Beirut."
-  },
-  {
-   "title": "Rocket Lab says 105th launch succeeded, keeping 2026 success rate",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md",
-   "publishedAt": "2026-12-28T00:38:54.157Z",
-   "excerpt": "Rocket Lab said its 105th launch succeeded, its 26th flight of the year, keeping a 100% mission success rate across every Electron and HASTE launch in 2026. RKLB closed Thursday at $56.44, down 1.7%."
-  },
-  {
-   "title": "Preston Byrne urges crypto industry to join open-weights AI fight",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
-   "publishedAt": "2026-12-28T00:11:55.385Z",
-   "excerpt": "Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate."
   }
  ]
 }
