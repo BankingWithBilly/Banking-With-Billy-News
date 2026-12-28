@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:10:13.362Z",
+ "updatedAt": "2026-12-28T06:21:33.456Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Three Crypto Stocks to Watch This Week",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
+   "publishedAt": "2026-12-28T06:16:02.352Z",
+   "excerpt": "Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases."
+  },
+  {
+   "title": "Mount Fuji's volcanic risks draw renewed public awareness efforts",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
+   "publishedAt": "2026-12-28T06:16:02.136Z",
+   "excerpt": "Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant."
+  },
+  {
+   "title": "Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
+   "publishedAt": "2026-12-28T06:14:01.360Z",
+   "excerpt": "Willem Middelkoop said a fact-finding mission to Argentina will begin Jan. 5, signaling continued investor focus on the country’s mining sector. He said his group has invested in Argentine mining for more than 15 years."
+  },
+  {
+   "title": "Late Pontiff's Private Diary Becomes Literary Hit",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
+   "publishedAt": "2026-12-28T06:13:01.513Z",
+   "excerpt": "The late pontiff's private diary has become a literary hit. Italian journalist and author Mattia Ferraresi explores why it has resonated with readers."
+  },
   {
    "title": "Bitcoin miners saw revenue fall in 2026 as hashprice dropped",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
    "publishedAt": "2026-12-23T20:59:48.648Z",
    "excerpt": "Perplexity Teammates now offers a Cryptography Engineer that audits stacks for post-quantum readiness. It maps public-key cryptography across GitHub, Wiz, and Cloudflare and rates usage against NIST and NSA guidance."
-  },
-  {
-   "title": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.",
-   "category": "ai",
-   "filePath": "ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
-   "publishedAt": "2026-12-21T19:00:11.459Z",
-   "excerpt": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion. • Its December 21 Nasdaq-100 debut followed a sharp pre-inclusion rally, including…"
-  },
-  {
-   "title": "🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT!",
-   "category": "ai",
-   "filePath": "ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-21-anthropic-ant-takes-a-sharp-hit-759273.md",
-   "publishedAt": "2026-12-21T16:00:18.392Z",
-   "excerpt": "🚨 ANTHROPIC ($ANT) TAKES A SHARP HIT! 📉 DOWN 11.5% IN JUST THE FIRST TWO HOURS OF TRADING TODAY."
-  },
-  {
-   "title": "Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and…",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-21-toyota-is-trading-6-19-up-at-219-01-in-pre-market-on-december-21-159518.md",
-   "publishedAt": "2026-12-21T13:00:22.523Z",
-   "excerpt": "Toyota is trading 6.19% up at $219.01 in pre-market on December 21, 2026, amid a broader risk-on session with global equities advancing and U.S. futures higher. - Toyota shares in Japan were also higher, up 3.80%,…"
-  },
-  {
-   "title": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading",
-   "category": "markets",
-   "filePath": "markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
-   "publishedAt": "2026-12-21T01:00:12.747Z",
-   "excerpt": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading"
   }
  ]
 }

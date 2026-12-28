@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-136 articles · last updated 2026-12-28 06:10 UTC
+140 articles · last updated 2026-12-28 06:21 UTC
 
 </div>
 
 ## Top story
-### [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](./crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md)
-Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January.
+### [Three Crypto Stocks to Watch This Week](./stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md)
+Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 06:16 | 🏛️ Economy | [Mount Fuji's volcanic risks draw renewed public awareness efforts](./economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md) |
+| 12-28 06:14 | 📈 Markets | [Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5](./markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md) |
+| 12-28 06:13 | 🏛️ Economy | [Late Pontiff's Private Diary Becomes Literary Hit](./economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md) |
+| 12-28 06:03 | 🪙 Crypto | [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](./crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md) |
 | 12-28 05:57 | 🏛️ Economy | [Sheikh Hasina seen at India border ahead of planned return](./economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md) |
 | 12-28 05:54 | 🏦 Banking | [Maybank Singapore cyberattack reportedly affects 138 customers](./banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md) |
 | 12-28 05:51 | 🏛️ Economy | [Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot](./economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md) |
@@ -38,19 +42,15 @@ Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while ha
 | 12-28 03:16 | 🤖 AI | [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](./ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md) |
 | 12-28 02:59 | 🏛️ Economy | [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](./economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md) |
 | 12-28 02:58 | 🏛️ Economy | [Bangladesh tightens security ahead of Sheikh Hasina's possible return](./economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md) |
-| 12-28 02:45 | 🤖 AI | [China's AI bill proposes varied rules, liability for safety failures](./ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md) |
-| 12-28 02:45 | 🏛️ Economy | [US wealth divide widens as top 10% hold record money market assets](./economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md) |
-| 12-28 02:10 | 🏛️ Economy | [American Warship Spotted Off Cuba's Coast](./economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md) |
-| 12-28 02:06 | 🪙 Crypto | [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](./crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 37 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 15 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 38 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 12 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 39 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 41 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

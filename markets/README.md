@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5](../markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md)
+<sub>2026-12-28 06:14 UTC</sub>
+
+Willem Middelkoop said a fact-finding mission to Argentina will begin Jan. 5, signaling continued investor focus on the country’s mining sector. He said his group has invested in Argentine mining for more than 15 years.
+
 ### [CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy](../markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md)
 <sub>2026-12-28 05:22 UTC</sub>
 

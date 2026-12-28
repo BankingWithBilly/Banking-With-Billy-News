@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Mount Fuji's volcanic risks draw renewed public awareness efforts](../economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md)
+<sub>2026-12-28 06:16 UTC</sub>
+
+Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant.
+
+### [Late Pontiff's Private Diary Becomes Literary Hit](../economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md)
+<sub>2026-12-28 06:13 UTC</sub>
+
+The late pontiff's private diary has become a literary hit. Italian journalist and author Mattia Ferraresi explores why it has resonated with readers.
+
 ### [Sheikh Hasina seen at India border ahead of planned return](../economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md)
 <sub>2026-12-28 05:57 UTC</sub>
 

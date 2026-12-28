@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Three Crypto Stocks to Watch This Week](../stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md)
+<sub>2026-12-28 06:16 UTC</sub>
+
+Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases.
+
 ### [NVDA aims to surpass Apple's record stock buyback run](../stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md)
 <sub>2026-12-28 05:03 UTC</sub>
 

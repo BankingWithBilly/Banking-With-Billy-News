@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T06:10:13.362Z",
+ "updatedAt": "2026-12-28T06:21:33.456Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586991096825913447",
+   "path": "stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
+   "title": "Three Crypto Stocks to Watch This Week",
+   "summary": "Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases.",
+   "desk": "stocks",
+   "date": "2026-12-28T06:16:02.352Z",
+   "tickers": [
+    "CRCL",
+    "HOOD",
+    "COIN"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md"
+  },
+  {
+   "id": "1586991095919812650",
+   "path": "economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
+   "title": "Mount Fuji's volcanic risks draw renewed public awareness efforts",
+   "summary": "Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant.",
+   "desk": "economy",
+   "date": "2026-12-28T06:16:02.136Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/7Ygf2duYba"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md"
+  },
+  {
+   "id": "1586990589348544586",
+   "path": "markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
+   "title": "Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5",
+   "summary": "Willem Middelkoop said a fact-finding mission to Argentina will begin Jan. 5, signaling continued investor focus on the country’s mining sector. He said his group has invested in Argentine mining for more than 15 years.",
+   "desk": "markets",
+   "date": "2026-12-28T06:14:01.360Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md"
+  },
+  {
+   "id": "1586990338332037156",
+   "path": "economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
+   "title": "Late Pontiff's Private Diary Becomes Literary Hit",
+   "summary": "The late pontiff's private diary has become a literary hit. Italian journalist and author Mattia Ferraresi explores why it has resonated with readers.",
+   "desk": "economy",
+   "date": "2026-12-28T06:13:01.513Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/6qHpRATryH"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md"
+  },
   {
    "id": "1586987821623804034",
    "path": "crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
