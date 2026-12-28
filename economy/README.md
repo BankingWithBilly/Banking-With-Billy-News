@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Nigeria's 2026 presidential election set for January 16 as Tinubu seeks second term](../economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md)
+<sub>2026-12-28 09:01 UTC</sub>
+
+Nigeria will hold a presidential election on 16 January 2026, with insecurity, the cost of living and fuel subsidies dominating debate. President Bola Tinubu is seeking a second term, though he and the ruling APC are not especially popular.
+
+### [Trump says 32 precision-guided bombs hit Cuba, Rubio talks Cuban leadership](../economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md)
+<sub>2026-12-28 08:54 UTC</sub>
+
+President Trump told Fox News that 32 precision-guided bombs were dropped on Cuba from fighter jets, and Secretary of State Marco Rubio is speaking with Cuban leadership to contain the situation.
+
+### [Bangladesh sends troops and armored vehicles as former PM vows return](../economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md)
+<sub>2026-12-28 08:53 UTC</sub>
+
+Bangladesh has deployed military forces and armored vehicles amid escalating violence, while former Prime Minister Sheikh Hasina pledges to return from exile despite a death sentence.
+
 ### [Trump says US launched precision strike against Cuba](../economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md)
 <sub>2026-12-28 08:42 UTC</sub>
 

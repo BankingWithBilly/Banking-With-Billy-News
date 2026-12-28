@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T08:50:27.105Z",
+ "updatedAt": "2026-12-28T09:15:33.196Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587032644418412626",
+   "path": "markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md",
+   "title": "U.S. stock futures fall as AI chip export restrictions pressure semiconductors",
+   "summary": "U.S. stock futures are trading lower as proposed AI chip export restrictions to China weigh on the semiconductor sector. Major indexes show early declines after Asian markets fell and most European exchanges closed for holidays.",
+   "desk": "markets",
+   "date": "2026-12-28T09:01:08.070Z",
+   "tickers": [
+    "GLOBAL"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md"
+  },
+  {
+   "id": "1587032628370874418",
+   "path": "economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md",
+   "title": "Nigeria's 2026 presidential election set for January 16 as Tinubu seeks second term",
+   "summary": "Nigeria will hold a presidential election on 16 January 2026, with insecurity, the cost of living and fuel subsidies dominating debate. President Bola Tinubu is seeking a second term, though he and the ruling APC are not especially popular.",
+   "desk": "economy",
+   "date": "2026-12-28T09:01:04.244Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/nRUMCtvpXD"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md"
+  },
+  {
+   "id": "1587030862204248097",
+   "path": "economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md",
+   "title": "Trump says 32 precision-guided bombs hit Cuba, Rubio talks Cuban leadership",
+   "summary": "President Trump told Fox News that 32 precision-guided bombs were dropped on Cuba from fighter jets, and Secretary of State Marco Rubio is speaking with Cuban leadership to contain the situation.",
+   "desk": "economy",
+   "date": "2026-12-28T08:54:03.157Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/eUFrdtbIQu"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md"
+  },
+  {
+   "id": "1587030609551954083",
+   "path": "economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md",
+   "title": "Bangladesh sends troops and armored vehicles as former PM vows return",
+   "summary": "Bangladesh has deployed military forces and armored vehicles amid escalating violence, while former Prime Minister Sheikh Hasina pledges to return from exile despite a death sentence.",
+   "desk": "economy",
+   "date": "2026-12-28T08:53:02.920Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md"
+  },
   {
    "id": "1587027844360568883",
    "path": "economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",

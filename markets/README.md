@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [U.S. stock futures fall as AI chip export restrictions pressure semiconductors](../markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md)
+<sub>2026-12-28 09:01 UTC</sub>
+
+U.S. stock futures are trading lower as proposed AI chip export restrictions to China weigh on the semiconductor sector. Major indexes show early declines after Asian markets fell and most European exchanges closed for holidays.
+
 ### [Yen nears July low that triggered US-Japan intervention](../markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
 <sub>2026-12-28 07:03 UTC</sub>
 

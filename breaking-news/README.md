@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Bangladesh sends troops and armored vehicles as former PM vows return](../economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md)
+<sub>2026-12-28 08:53 UTC</sub>
+
+Bangladesh has deployed military forces and armored vehicles amid escalating violence, while former Prime Minister Sheikh Hasina pledges to return from exile despite a death sentence.
+
 ### [Yen nears July low that triggered US-Japan intervention](../markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md)
 <sub>2026-12-28 07:03 UTC</sub>
 
