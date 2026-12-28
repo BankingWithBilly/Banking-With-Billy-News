@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Sheikh Hasina seen at India border ahead of planned return](../economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md)
+<sub>2026-12-28 05:57 UTC</sub>
+
+Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home.
+
+### [Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot](../economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md)
+<sub>2026-12-28 05:51 UTC</sub>
+
+Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI.
+
 ### [Russian drone strikes Kyiv building, killing at least one, mayor says](../economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md)
 <sub>2026-12-28 05:31 UTC</sub>
 

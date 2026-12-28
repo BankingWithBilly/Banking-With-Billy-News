@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T05:34:44.162Z",
+ "updatedAt": "2026-12-28T06:10:13.362Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586987821623804034",
+   "path": "crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
+   "title": "Bitcoin miners saw revenue fall in 2026 as hashprice dropped",
+   "summary": "Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January.",
+   "desk": "crypto",
+   "date": "2026-12-28T06:03:01.483Z",
+   "tickers": [
+    "BTC"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md"
+  },
+  {
+   "id": "1586986312752304158",
+   "path": "economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
+   "title": "Sheikh Hasina seen at India border ahead of planned return",
+   "summary": "Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home.",
+   "desk": "economy",
+   "date": "2026-12-28T05:57:01.740Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md"
+  },
+  {
+   "id": "1586985557882445876",
+   "path": "banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
+   "title": "Maybank Singapore cyberattack reportedly affects 138 customers",
+   "summary": "A post says a cyberattack on Maybank Singapore affected 138 customers, with unauthorized transfers reportedly causing losses of S$227,000 (about US$175,000). It also asks how banks can strengthen protection against digital fund theft.",
+   "desk": "banking",
+   "date": "2026-12-28T05:54:01.765Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md"
+  },
+  {
+   "id": "1586984801427001394",
+   "path": "economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
+   "title": "Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot",
+   "summary": "Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI.",
+   "desk": "economy",
+   "date": "2026-12-28T05:51:01.412Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md"
+  },
   {
    "id": "1586979769566634004",
    "path": "economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
@@ -595,6 +653,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md"
+  },
+  {
+   "id": "recap-2026-12-27",
+   "path": "daily-recaps/2026-12-27.md",
+   "title": "Daily Recap: December 27, 2026",
+   "summary": "82 stories. Leading: Sheikh Hasina seen at India border ahead of planned return",
+   "desk": "daily-recaps",
+   "date": "2026-12-27T23:59:00.000Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-27.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-27.md"
   },
   {
    "id": "1586896182733447289",

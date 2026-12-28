@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T05:34:44.162Z",
+ "updatedAt": "2026-12-28T06:10:13.362Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Bitcoin miners saw revenue fall in 2026 as hashprice dropped",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
+   "publishedAt": "2026-12-28T06:03:01.483Z",
+   "excerpt": "Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January."
+  },
+  {
+   "title": "Sheikh Hasina seen at India border ahead of planned return",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
+   "publishedAt": "2026-12-28T05:57:01.740Z",
+   "excerpt": "Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home."
+  },
+  {
+   "title": "Maybank Singapore cyberattack reportedly affects 138 customers",
+   "category": "banking",
+   "filePath": "banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
+   "publishedAt": "2026-12-28T05:54:01.765Z",
+   "excerpt": "A post says a cyberattack on Maybank Singapore affected 138 customers, with unauthorized transfers reportedly causing losses of S$227,000 (about US$175,000). It also asks how banks can strengthen protection against digital fund theft."
+  },
+  {
+   "title": "Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
+   "publishedAt": "2026-12-28T05:51:01.412Z",
+   "excerpt": "Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI."
+  },
   {
    "title": "Russian drone strikes Kyiv building, killing at least one, mayor says",
    "category": "economy",
@@ -332,6 +364,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
    "publishedAt": "2026-12-28T00:00:55.496Z",
    "excerpt": "A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived."
+  },
+  {
+   "title": "Daily Recap: December 27, 2026",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2026-12-27.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-27.md",
+   "publishedAt": "2026-12-27T23:59:00.000Z",
+   "excerpt": "82 stories. Leading: Sheikh Hasina seen at India border ahead of planned return"
   },
   {
    "title": "Mistral says unauthorized third-party access involving Vibe sandboxes contained",
@@ -764,46 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-21-asia-open-santa-claus-rally-nvidia-faces-new-china-chip-restrict-747682.md",
    "publishedAt": "2026-12-21T01:00:12.747Z",
    "excerpt": "Asia OPEN | Santa Claus Rally? Nvidia Faces New China Chip Restrictions | US 23/5 Trading"
-  },
-  {
-   "title": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes,…",
-   "category": "markets",
-   "filePath": "markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-nicole-detommaso-says-vc-will-likely-shift-toward-funds-built-ar-515527.md",
-   "publishedAt": "2026-12-20T22:00:45.676Z",
-   "excerpt": "Nicole DeTommaso says VC will likely shift toward funds built around highly specific talent networks rather than industry themes, increasing competition for tier-one founders, especially among GPs without strong track…"
-  },
-  {
-   "title": "Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He…",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-20-patrick-karim-warns-the-u-s-dollar-index-has-a-history-of-rocket-443038.md",
-   "publishedAt": "2026-12-20T19:00:12.087Z",
-   "excerpt": "Patrick Karim warns the U.S. dollar index has a history of rocket-ship rallies, cautioning investors against betting on more weakness. He adds that declines in gold, silver and mining stocks may still be unfolding."
-  },
-  {
-   "title": "Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision…",
-   "category": "markets",
-   "filePath": "markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-navy-pilots-were-encountering-mysterious-objects-off-the-virgini-750484.md",
-   "publishedAt": "2026-12-20T16:00:12.291Z",
-   "excerpt": "Navy pilots were encountering mysterious objects off the Virginia coast so frequently that a squadron commander warned a midair collision could be just a matter of time. Newly released Pentagon UFO files span nearly 80…"
-  },
-  {
-   "title": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-20-just-in-michael-saylor-hints-at-another-bitcoin-announcement-tom-377135.md",
-   "publishedAt": "2026-12-20T13:00:13.242Z",
-   "excerpt": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow 👀 \"An orange dot for Christmas.\""
-  },
-  {
-   "title": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in…",
-   "category": "markets",
-   "filePath": "markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-20-emily-in-paris-star-lily-collins-bails-on-a-reception-for-her-ow-645586.md",
-   "publishedAt": "2026-12-20T01:00:22.634Z",
-   "excerpt": "“Emily in Paris” star Lily Collins bails on a reception for her own show’s final season after learning Vice President JD Vance would be in the room, according to a report. While the actress reportedly skipped the event…"
   }
  ]
 }

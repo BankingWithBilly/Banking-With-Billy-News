@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](../crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md)
+<sub>2026-12-28 06:03 UTC</sub>
+
+Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January.
+
 ### [Jason Pizzino warns Bitcoin could face multi-year bear market](../crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md)
 <sub>2026-12-28 04:07 UTC</sub>
 

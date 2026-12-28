@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: December 27, 2026](../daily-recaps/2026-12-27.md)
+<sub>2026-12-27 23:59 UTC</sub>
+
+82 stories. Leading: Sheikh Hasina seen at India border ahead of planned return
+
 ### [Daily Recap: December 26, 2026](../daily-recaps/2026-12-26.md)
 <sub>2026-12-26 23:59 UTC</sub>
 

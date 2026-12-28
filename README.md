@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-131 articles · last updated 2026-12-28 05:34 UTC
+136 articles · last updated 2026-12-28 06:10 UTC
 
 </div>
 
 ## Top story
-### [Russian drone strikes Kyiv building, killing at least one, mayor says](./economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md)
-A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired.
+### [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](./crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md)
+Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 05:57 | 🏛️ Economy | [Sheikh Hasina seen at India border ahead of planned return](./economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md) |
+| 12-28 05:54 | 🏦 Banking | [Maybank Singapore cyberattack reportedly affects 138 customers](./banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md) |
+| 12-28 05:51 | 🏛️ Economy | [Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot](./economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md) |
+| 12-28 05:31 | 🏛️ Economy | [Russian drone strikes Kyiv building, killing at least one, mayor says](./economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md) |
 | 12-28 05:24 | 🏛️ Economy | [US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty](./economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md) |
 | 12-28 05:22 | 📈 Markets | [CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy](./markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md) |
 | 12-28 05:21 | 🏦 Banking | [Highest-earning associates can earn about $700,000 a year with bonuses](./banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md) |
@@ -38,10 +42,6 @@ A Russian drone struck a five-story residential building in Kyiv, killing at lea
 | 12-28 02:45 | 🏛️ Economy | [US wealth divide widens as top 10% hold record money market assets](./economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md) |
 | 12-28 02:10 | 🏛️ Economy | [American Warship Spotted Off Cuba's Coast](./economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md) |
 | 12-28 02:06 | 🪙 Crypto | [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](./crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md) |
-| 12-28 02:06 | 🪙 Crypto | [JPMorgan discloses $540 million in Bitcoin ETF holdings](./crypto/2026-12-28-jpmorgan-discloses-540-million-in-bitcoin-etf-holdings-451842.md) |
-| 12-28 01:47 | 📈 Markets | [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](./markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md) |
-| 12-28 01:47 | 🤖 AI | [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](./ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md) |
-| 12-28 01:47 | 🏢 Stocks | [Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility](./stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md) |
 
 ## Desks
 
@@ -49,13 +49,13 @@ A Russian drone struck a five-story residential building in Kyiv, killing at lea
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 37 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 15 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 11 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 37 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 12 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 39 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 4 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 6 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Maybank Singapore cyberattack reportedly affects 138 customers](../banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md)
+<sub>2026-12-28 05:54 UTC</sub>
+
+A post says a cyberattack on Maybank Singapore affected 138 customers, with unauthorized transfers reportedly causing losses of S$227,000 (about US$175,000). It also asks how banks can strengthen protection against digital fund theft.
+
 ### [Highest-earning associates can earn about $700,000 a year with bonuses](../banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md)
 <sub>2026-12-28 05:21 UTC</sub>
 
