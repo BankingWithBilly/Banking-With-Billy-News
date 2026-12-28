@@ -1,8 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T00:07:32.098Z",
+ "updatedAt": "2026-12-28T00:22:12.809Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586899464004698233",
+   "path": "crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
+   "title": "Preston Byrne urges crypto industry to join open-weights AI fight",
+   "summary": "Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate.",
+   "desk": "crypto",
+   "date": "2026-12-28T00:11:55.385Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md"
+  },
+  {
+   "id": "1586898447104217263",
+   "path": "ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md",
+   "title": "Former Flock Engineer Warns About AI Surveillance Network as Staff Quit",
+   "summary": "A former Flock engineer warned that the company's AI surveillance network is watching people in ways they did not know. Employees have quit over ethical concerns.",
+   "desk": "ai",
+   "date": "2026-12-28T00:07:52.937Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md"
+  },
   {
    "id": "1586897691760136326",
    "path": "markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md",
@@ -58,6 +84,34 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md"
+  },
+  {
+   "id": "1586896182733447289",
+   "path": "ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md",
+   "title": "Mistral says unauthorized third-party access involving Vibe sandboxes contained",
+   "summary": "Mistral said unauthorized third-party access involving Vibe sandboxes was contained within hours. It said stolen credentials were revoked, affected environments decommissioned, and impacted customers notified following an independent investigation.",
+   "desk": "ai",
+   "date": "2026-12-27T23:58:53.069Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md"
+  },
+  {
+   "id": "1586894671882485943",
+   "path": "economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md",
+   "title": "Israeli air strikes hit Beirut suburbs and Bekaa Valley",
+   "summary": "The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley.",
+   "desk": "economy",
+   "date": "2026-12-27T23:52:52.854Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [
+    "https://t.co/xDkyNVOAQz"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md"
   },
   {
    "id": "1586891908255588373",

@@ -5,21 +5,25 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-91 articles · last updated 2026-12-28 00:07 UTC
+95 articles · last updated 2026-12-28 00:22 UTC
 
 </div>
 
 ## Top story
-### [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md)
-Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders took a cautious approach. Supply risks remained elevated, but expectations of a 2027 oil glut and no confirmed major disruptions limited gains.
+### [Preston Byrne urges crypto industry to join open-weights AI fight](./crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md)
+Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 00:07 | 🤖 AI | [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](./ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md) |
+| 12-28 00:04 | 📈 Markets | [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md) |
 | 12-28 00:01 | 🏛️ Economy | [Study estimates the economic cost faced by obese American women](./economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md) |
 | 12-28 00:00 | 🪙 Crypto | [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](./crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md) |
 | 12-28 00:00 | 🏛️ Economy | [Boat capsizes off Ecuador coast, killing at least six](./economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md) |
+| 12-27 23:58 | 🤖 AI | [Mistral says unauthorized third-party access involving Vibe sandboxes contained](./ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md) |
+| 12-27 23:52 | 🏛️ Economy | [Israeli air strikes hit Beirut suburbs and Bekaa Valley](./economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md) |
 | 12-27 23:41 | 🏛️ Economy | [Suspected drunk driver rescued after car enters Wisconsin lake](./economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md) |
 | 12-27 23:40 | 📈 Markets | [US markets closed New Year's Day; chip export bill on radar](./markets/2026-12-27-us-markets-closed-new-year-s-day-chip-export-bill-on-radar-149018.md) |
 | 12-27 23:36 | 🤖 AI | [Alex Jones calls video dystopian vision of post-AI America](./ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md) |
@@ -38,10 +42,6 @@ Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders to
 | 12-27 22:55 | 📈 Markets | [Post flags semiconductor volatility and geopolitical uncertainty](./markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md) |
 | 12-27 22:04 | 📈 Markets | [Trump says Cuba is building missile and drone capabilities](./markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md) |
 | 12-27 22:04 | 📈 Markets | [Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks](./markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md) |
-| 12-27 22:03 | 🏛️ Economy | [Dr Hussam Abu Safia enters third year in Israeli detention without charge](./economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md) |
-| 12-27 21:30 | 🏦 Banking | [Axis Bank reports cybersecurity incident; services unaffected](./banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md) |
-| 12-27 21:13 | 📈 Markets | [Trump says U.S. has chance to free Cuba, cites drones and missiles](./markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md) |
-| 12-27 21:11 | 🤖 AI | [Allegedly ChatGPT-hallucinated complaint triggers journal review](./ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md) |
 
 ## Desks
 
@@ -49,12 +49,12 @@ Brent slipped 1% to $89.89 a barrel and WTI dropped 0.9% to $80.24 as traders to
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 31 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 6 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 21 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 18 | 2026-12-27 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🪙 [**Crypto**](./crypto/) | 7 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 22 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 20 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 2 | 2026-12-27 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 4 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

@@ -2,6 +2,16 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](../ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md)
+<sub>2026-12-28 00:07 UTC</sub>
+
+A former Flock engineer warned that the company's AI surveillance network is watching people in ways they did not know. Employees have quit over ethical concerns.
+
+### [Israeli air strikes hit Beirut suburbs and Bekaa Valley](../economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md)
+<sub>2026-12-27 23:52 UTC</sub>
+
+The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley.
+
 ### [US Stock Futures Fall at Open Amid US-Cuba Tensions](../markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md)
 <sub>2026-12-27 23:34 UTC</sub>
 

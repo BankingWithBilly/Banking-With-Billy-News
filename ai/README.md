@@ -2,6 +2,16 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](../ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md)
+<sub>2026-12-28 00:07 UTC</sub>
+
+A former Flock engineer warned that the company's AI surveillance network is watching people in ways they did not know. Employees have quit over ethical concerns.
+
+### [Mistral says unauthorized third-party access involving Vibe sandboxes contained](../ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md)
+<sub>2026-12-27 23:58 UTC</sub>
+
+Mistral said unauthorized third-party access involving Vibe sandboxes was contained within hours. It said stolen credentials were revoked, affected environments decommissioned, and impacted customers notified following an independent investigation.
+
 ### [Alex Jones calls video dystopian vision of post-AI America](../ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md)
 <sub>2026-12-27 23:36 UTC</sub>
 

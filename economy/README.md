@@ -12,6 +12,11 @@ A new study offers one of the clearest estimates of the price that obese America
 
 A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived.
 
+### [Israeli air strikes hit Beirut suburbs and Bekaa Valley](../economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md)
+<sub>2026-12-27 23:52 UTC</sub>
+
+The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley.
+
 ### [Suspected drunk driver rescued after car enters Wisconsin lake](../economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
 <sub>2026-12-27 23:41 UTC</sub>
 

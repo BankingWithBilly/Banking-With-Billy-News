@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Preston Byrne urges crypto industry to join open-weights AI fight](../crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md)
+<sub>2026-12-28 00:11 UTC</sub>
+
+Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate.
+
 ### [17 Guests Discuss AI Agents, Crypto, and Trust in New Video Series](../crypto/2026-12-28-17-guests-discuss-ai-agents-crypto-and-trust-in-new-video-series-772347.md)
 <sub>2026-12-28 00:00 UTC</sub>
 
