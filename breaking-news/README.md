@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [US says it detected weapons in Cuba that could strike American cities within minutes](../economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md)
+<sub>2026-12-28 10:02 UTC</sub>
+
+The US says it detected weapons in Cuba that could be used to strike American cities within minutes. The US also says its intelligence has been monitoring a Cuban military buildup for months.
+
 ### [Bangladesh sends troops and armored vehicles as former PM vows return](../economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md)
 <sub>2026-12-28 08:53 UTC</sub>
 

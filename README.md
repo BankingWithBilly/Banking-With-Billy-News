@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-156 articles · last updated 2026-12-28 09:15 UTC
+160 articles · last updated 2026-12-28 10:09 UTC
 
 </div>
 
 ## Top story
-### [U.S. stock futures fall as AI chip export restrictions pressure semiconductors](./markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md)
-U.S. stock futures are trading lower as proposed AI chip export restrictions to China weigh on the semiconductor sector. Major indexes show early declines after Asian markets fell and most European exchanges closed for holidays.
+### [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](./economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md)
+The FAA has issued an emergency order restricting U.S. aircraft from operating at any altitude in the Havana Flight Information Region. The restrictions remain in effect until 2 p.m. ET Monday.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 10:02 | 🏛️ Economy | [US says it detected weapons in Cuba that could strike American cities within minutes](./economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md) |
+| 12-28 10:01 | 🏛️ Economy | [South Asia lacks regional integration as countries look beyond SAARC](./economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md) |
+| 12-28 10:01 | 🏛️ Economy | [Vanessa Frazier Urges World Leaders to Invest in Children Affected by Conflict](./economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md) |
+| 12-28 09:01 | 📈 Markets | [U.S. stock futures fall as AI chip export restrictions pressure semiconductors](./markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md) |
 | 12-28 09:01 | 🏛️ Economy | [Nigeria's 2026 presidential election set for January 16 as Tinubu seeks second term](./economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md) |
 | 12-28 08:54 | 🏛️ Economy | [Trump says 32 precision-guided bombs hit Cuba, Rubio talks Cuban leadership](./economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md) |
 | 12-28 08:53 | 🏛️ Economy | [Bangladesh sends troops and armored vehicles as former PM vows return](./economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md) |
@@ -38,10 +42,6 @@ U.S. stock futures are trading lower as proposed AI chip export restrictions to 
 | 12-28 06:13 | 🏛️ Economy | [Late Pontiff's Private Diary Becomes Literary Hit](./economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md) |
 | 12-28 06:03 | 🪙 Crypto | [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](./crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md) |
 | 12-28 05:57 | 🏛️ Economy | [Sheikh Hasina seen at India border ahead of planned return](./economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md) |
-| 12-28 05:54 | 🏦 Banking | [Maybank Singapore cyberattack reportedly affects 138 customers](./banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md) |
-| 12-28 05:51 | 🏛️ Economy | [Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot](./economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md) |
-| 12-28 05:31 | 🏛️ Economy | [Russian drone strikes Kyiv building, killing at least one, mayor says](./economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md) |
-| 12-28 05:24 | 🏛️ Economy | [US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty](./economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md) |
 
 ## Desks
 
@@ -50,11 +50,11 @@ U.S. stock futures are trading lower as proposed AI chip export restrictions to 
 | 📈 [**Markets**](./markets/) | 40 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 14 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 52 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 56 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 24 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 9 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 10 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

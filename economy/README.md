@@ -2,6 +2,26 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](../economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md)
+<sub>2026-12-28 10:02 UTC</sub>
+
+The FAA has issued an emergency order restricting U.S. aircraft from operating at any altitude in the Havana Flight Information Region. The restrictions remain in effect until 2 p.m. ET Monday.
+
+### [US says it detected weapons in Cuba that could strike American cities within minutes](../economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md)
+<sub>2026-12-28 10:02 UTC</sub>
+
+The US says it detected weapons in Cuba that could be used to strike American cities within minutes. The US also says its intelligence has been monitoring a Cuban military buildup for months.
+
+### [South Asia lacks regional integration as countries look beyond SAARC](../economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md)
+<sub>2026-12-28 10:01 UTC</sub>
+
+South Asia is the world's fastest growing yet least integrated region, and SAARC has not held a summit since 2014 while members seek ties beyond the region.
+
+### [Vanessa Frazier Urges World Leaders to Invest in Children Affected by Conflict](../economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md)
+<sub>2026-12-28 10:01 UTC</sub>
+
+Vanessa Frazier urged world leaders to invest in children and protect their future in a new year's message. The post highlighted children affected by conflict in Sudan, Ukraine, and beyond during a devastating 2026.
+
 ### [Nigeria's 2026 presidential election set for January 16 as Tinubu seeks second term](../economy/2026-12-28-nigeria-s-2026-presidential-election-set-for-january-16-as-tinub-874418.md)
 <sub>2026-12-28 09:01 UTC</sub>
 

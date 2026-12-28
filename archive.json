@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T09:15:33.196Z",
+ "updatedAt": "2026-12-28T10:09:07.313Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587047979133435905",
+   "path": "economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md",
+   "title": "FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes",
+   "summary": "The FAA has issued an emergency order restricting U.S. aircraft from operating at any altitude in the Havana Flight Information Region. The restrictions remain in effect until 2 p.m. ET Monday.",
+   "desk": "economy",
+   "date": "2026-12-28T10:02:04.151Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FtwMKan5P4"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md"
+  },
+  {
+   "id": "1587047973966323884",
+   "path": "economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md",
+   "title": "US says it detected weapons in Cuba that could strike American cities within minutes",
+   "summary": "The US says it detected weapons in Cuba that could be used to strike American cities within minutes. The US also says its intelligence has been monitoring a Cuban military buildup for months.",
+   "desk": "economy",
+   "date": "2026-12-28T10:02:02.919Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md"
+  },
+  {
+   "id": "1587047737147396300",
+   "path": "economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md",
+   "title": "South Asia lacks regional integration as countries look beyond SAARC",
+   "summary": "South Asia is the world's fastest growing yet least integrated region, and SAARC has not held a summit since 2014 while members seek ties beyond the region.",
+   "desk": "economy",
+   "date": "2026-12-28T10:01:06.457Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/rF1BwrcfYl"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md"
+  },
+  {
+   "id": "1587047733099888734",
+   "path": "economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md",
+   "title": "Vanessa Frazier Urges World Leaders to Invest in Children Affected by Conflict",
+   "summary": "Vanessa Frazier urged world leaders to invest in children and protect their future in a new year's message. The post highlighted children affected by conflict in Sudan, Ukraine, and beyond during a devastating 2026.",
+   "desk": "economy",
+   "date": "2026-12-28T10:01:05.492Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FEelgY4SAZ"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md"
+  },
   {
    "id": "1587032644418412626",
    "path": "markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md",
