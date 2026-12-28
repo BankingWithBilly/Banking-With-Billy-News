@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Quantum Stocks Fall Again Amid Sector Weakness](../quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md)
+<sub>2026-12-28 15:53 UTC</sub>
+
+Quantum stocks declined again, with $RGTI down about 6% and $IONQ and $QBTS both off around 5%, as the group remains shaky after tighter US chip export controls on China dented sentiment.
+
 ### [Injective approves Frontier post-quantum testnet powered by ML-DSA-65](../quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md)
 <sub>2026-12-27 19:45 UTC</sub>
 

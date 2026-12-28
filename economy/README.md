@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Global primary energy demand projected to rise 23% by 2050](../economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md)
+<sub>2026-12-28 16:01 UTC</sub>
+
+Global primary energy demand is expected to grow from 312 million barrels of oil equivalent per day in 2025 to nearly 383 mboe/d in 2050, an average annual increase of 0.8%. The post says most growth will come from developing countries, while demand in developed countries may rise only slightly or decline.
+
+### [Trump warns Cuba against retaliation after claimed US strike](../economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md)
+<sub>2026-12-28 15:59 UTC</sub>
+
+Donald Trump said retaliating would be "the most foolish thing" Cuba could do and warned they would be met with a force like they've never seen. He claimed the US launched a precision strike against Cuba to eliminate its offensive drone and missile programme.
+
 ### [Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event](../economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md)
 <sub>2026-12-28 12:02 UTC</sub>
 

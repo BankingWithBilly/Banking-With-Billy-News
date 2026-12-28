@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982](../markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md)
+<sub>2026-12-28 16:01 UTC</sub>
+
+The U.S. Strategic Petroleum Reserve fell to 255.7 million barrels as of Dec. 25, the lowest in weekly records since 1982, the Energy Department said. The reserve has lost 38% of its crude since the Iran war began at the end of February.
+
 ### [Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead](../markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md)
 <sub>2026-12-28 12:02 UTC</sub>
 

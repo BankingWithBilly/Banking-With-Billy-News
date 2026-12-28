@@ -1,8 +1,70 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T12:10:23.807Z",
+ "updatedAt": "2026-12-28T16:18:14.422Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587138380796535008",
+   "path": "economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
+   "title": "Global primary energy demand projected to rise 23% by 2050",
+   "summary": "Global primary energy demand is expected to grow from 312 million barrels of oil equivalent per day in 2025 to nearly 383 mboe/d in 2050, an average annual increase of 0.8%. The post says most growth will come from developing countries, while demand in developed countries may rise only slightly or decline.",
+   "desk": "economy",
+   "date": "2026-12-28T16:01:17.587Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md"
+  },
+  {
+   "id": "1587138372424442137",
+   "path": "markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
+   "title": "U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982",
+   "summary": "The U.S. Strategic Petroleum Reserve fell to 255.7 million barrels as of Dec. 25, the lowest in weekly records since 1982, the Energy Department said. The reserve has lost 38% of its crude since the Iran war began at the end of February.",
+   "desk": "markets",
+   "date": "2026-12-28T16:01:15.591Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/SAYiyjucQS"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md"
+  },
+  {
+   "id": "1587137829304008755",
+   "path": "economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
+   "title": "Trump warns Cuba against retaliation after claimed US strike",
+   "summary": "Donald Trump said retaliating would be \"the most foolish thing\" Cuba could do and warned they would be met with a force like they've never seen. He claimed the US launched a precision strike against Cuba to eliminate its offensive drone and missile programme.",
+   "desk": "economy",
+   "date": "2026-12-28T15:59:06.101Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/zJNrJwmF18"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md"
+  },
+  {
+   "id": "1587136332419956808",
+   "path": "quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
+   "title": "Quantum Stocks Fall Again Amid Sector Weakness",
+   "summary": "Quantum stocks declined again, with $RGTI down about 6% and $IONQ and $QBTS both off around 5%, as the group remains shaky after tighter US chip export controls on China dented sentiment.",
+   "desk": "quantum-computing",
+   "date": "2026-12-28T15:53:09.216Z",
+   "tickers": [
+    "RGTI",
+    "IONQ",
+    "QBTS"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/Wez6FJxxHp"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md"
+  },
   {
    "id": "1587078179338850357",
    "path": "economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",

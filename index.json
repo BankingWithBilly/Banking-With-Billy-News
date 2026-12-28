@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T12:10:23.807Z",
+ "updatedAt": "2026-12-28T16:18:14.422Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Global primary energy demand projected to rise 23% by 2050",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
+   "publishedAt": "2026-12-28T16:01:17.587Z",
+   "excerpt": "Global primary energy demand is expected to grow from 312 million barrels of oil equivalent per day in 2025 to nearly 383 mboe/d in 2050, an average annual increase of 0.8%. The post says most growth will come from developing countries, while demand in developed countries may rise only slightly or decline."
+  },
+  {
+   "title": "U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
+   "publishedAt": "2026-12-28T16:01:15.591Z",
+   "excerpt": "The U.S. Strategic Petroleum Reserve fell to 255.7 million barrels as of Dec. 25, the lowest in weekly records since 1982, the Energy Department said. The reserve has lost 38% of its crude since the Iran war began at the end of February."
+  },
+  {
+   "title": "Trump warns Cuba against retaliation after claimed US strike",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
+   "publishedAt": "2026-12-28T15:59:06.101Z",
+   "excerpt": "Donald Trump said retaliating would be \"the most foolish thing\" Cuba could do and warned they would be met with a force like they've never seen. He claimed the US launched a precision strike against Cuba to eliminate its offensive drone and missile programme."
+  },
+  {
+   "title": "Quantum Stocks Fall Again Amid Sector Weakness",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
+   "publishedAt": "2026-12-28T15:53:09.216Z",
+   "excerpt": "Quantum stocks declined again, with $RGTI down about 6% and $IONQ and $QBTS both off around 5%, as the group remains shaky after tighter US chip export controls on China dented sentiment."
+  },
   {
    "title": "Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md",
    "publishedAt": "2026-12-27T23:36:53.002Z",
    "excerpt": "According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%."
-  },
-  {
-   "title": "US Stock Futures Fall at Open Amid US-Cuba Tensions",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md",
-   "publishedAt": "2026-12-27T23:34:53.040Z",
-   "excerpt": "US stock market futures fell at the open as investors reacted to rising US-Cuba tensions. Major equity futures declined while VIX futures rose."
-  },
-  {
-   "title": "Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md",
-   "publishedAt": "2026-12-27T23:30:57.078Z",
-   "excerpt": "Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country."
-  },
-  {
-   "title": "Astronauts complete second ISS spacewalk to fix cooling system; more work needed",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md",
-   "publishedAt": "2026-12-27T23:30:53.787Z",
-   "excerpt": "Two astronauts carried out a second spacewalk Sunday to repair a broken cooling system on the International Space Station, but NASA said another excursion will be required."
-  },
-  {
-   "title": "Noah Smith Says Old Japanese Firm Practices May Suit AI Era",
-   "category": "ai",
-   "filePath": "ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
-   "publishedAt": "2026-12-27T23:26:52.025Z",
-   "excerpt": "Noah Smith argues that practices once blamed for weakening Japanese firms may be better suited to the AI era than modern orthodoxy suggests. He cites hiring generalists, broad diversification, and lifetime employment."
   }
  ]
 }
