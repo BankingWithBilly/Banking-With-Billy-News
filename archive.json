@@ -1,8 +1,70 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:22:23.327Z",
+ "updatedAt": "2026-12-28T10:56:13.699Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587058801075298355",
+   "path": "economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
+   "title": "Ousted Bangladeshi PM unlikely to return until government changes, son says",
+   "summary": "Sheikh Hasina is unlikely to attempt another return home until the government changes, her son Sajeeb Wazed told Reuters.",
+   "desk": "economy",
+   "date": "2026-12-28T10:45:04.303Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md"
+  },
+  {
+   "id": "1587058293396996106",
+   "path": "economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
+   "title": "India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka",
+   "summary": "India’s decision to shelter Sheikh Hasina and its refusal to extradite her, despite repeated demands from Dhaka, have strained relations between the two neighbouring countries.",
+   "desk": "economy",
+   "date": "2026-12-28T10:43:03.263Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ICHKEdggPV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md"
+  },
+  {
+   "id": "1587057811727187969",
+   "path": "economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
+   "title": "Prediction markets put U.S. recession odds near 25%",
+   "summary": "The post says prediction markets put the chance of a recession in America in the coming year at nearly 25%, a scenario it says could take down the global economy. It asks what the world can do to avoid a crash.",
+   "desk": "economy",
+   "date": "2026-12-28T10:41:08.424Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/GL8waMIwCH"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md"
+  },
+  {
+   "id": "1587057538216493138",
+   "path": "crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
+   "title": "Ethereum Targets $1,600 Recovery After Monday Dip",
+   "summary": "Ethereum is eyeing a recovery toward $1,600 following a price dip on Monday. The post questions whether buying momentum can return and break a key resistance level.",
+   "desk": "crypto",
+   "date": "2026-12-28T10:40:03.214Z",
+   "tickers": [
+    "ETH"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/l3mC3t2Ljp"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md"
+  },
   {
    "id": "1587051505725476888",
    "path": "markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",

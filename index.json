@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:22:23.327Z",
+ "updatedAt": "2026-12-28T10:56:13.699Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Ousted Bangladeshi PM unlikely to return until government changes, son says",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
+   "publishedAt": "2026-12-28T10:45:04.303Z",
+   "excerpt": "Sheikh Hasina is unlikely to attempt another return home until the government changes, her son Sajeeb Wazed told Reuters."
+  },
+  {
+   "title": "India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
+   "publishedAt": "2026-12-28T10:43:03.263Z",
+   "excerpt": "India’s decision to shelter Sheikh Hasina and its refusal to extradite her, despite repeated demands from Dhaka, have strained relations between the two neighbouring countries."
+  },
+  {
+   "title": "Prediction markets put U.S. recession odds near 25%",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
+   "publishedAt": "2026-12-28T10:41:08.424Z",
+   "excerpt": "The post says prediction markets put the chance of a recession in America in the coming year at nearly 25%, a scenario it says could take down the global economy. It asks what the world can do to avoid a crash."
+  },
+  {
+   "title": "Ethereum Targets $1,600 Recovery After Monday Dip",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
+   "publishedAt": "2026-12-28T10:40:03.214Z",
+   "excerpt": "Ethereum is eyeing a recovery toward $1,600 following a price dip on Monday. The post questions whether buying momentum can return and break a key resistance level."
+  },
   {
    "title": "U.S. Equity Funds See Biggest Inflows in Five Weeks",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md",
    "publishedAt": "2026-12-27T21:30:50.081Z",
    "excerpt": "Axis Bank, described as India’s third-largest private bank with 54 million customers, reported a cybersecurity incident. The bank said digital banking and payment services were unaffected and an investigation is underway."
-  },
-  {
-   "title": "Trump says U.S. has chance to free Cuba, cites drones and missiles",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-says-u-s-has-chance-to-free-cuba-cites-drones-and-missiles-275087.md",
-   "publishedAt": "2026-12-27T21:13:46.463Z",
-   "excerpt": "President Trump told Fox News that the U.S. has a chance to free Cuba, saying the country is building drones and missiles, while declining to comment on possible military action."
-  },
-  {
-   "title": "Allegedly ChatGPT-hallucinated complaint triggers journal review",
-   "category": "ai",
-   "filePath": "ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
-   "publishedAt": "2026-12-27T21:11:46.795Z",
-   "excerpt": "An allegedly ChatGPT-hallucinated investor complaint helped trigger a journal review, raising concern that AI is now being used to police AI. Kevin McKernan called it a “circular loop of confusion,” as debate over AI uncertainty spills into bitcoin commentary."
-  },
-  {
-   "title": "Surveillance Footage Shows Panic at New Jersey Mall After Gunfire",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md",
-   "publishedAt": "2026-12-27T21:09:46.312Z",
-   "excerpt": "Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall."
-  },
-  {
-   "title": "Most EU countries spend larger GDP share on health than before COVID-19",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
-   "publishedAt": "2026-12-27T21:00:54.207Z",
-   "excerpt": "Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries."
   }
  ]
 }

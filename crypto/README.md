@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Ethereum Targets $1,600 Recovery After Monday Dip](../crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md)
+<sub>2026-12-28 10:40 UTC</sub>
+
+Ethereum is eyeing a recovery toward $1,600 following a price dip on Monday. The post questions whether buying momentum can return and break a key resistance level.
+
 ### [Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg](../crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md)
 <sub>2026-12-28 07:01 UTC</sub>
 

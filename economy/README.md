@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Ousted Bangladeshi PM unlikely to return until government changes, son says](../economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md)
+<sub>2026-12-28 10:45 UTC</sub>
+
+Sheikh Hasina is unlikely to attempt another return home until the government changes, her son Sajeeb Wazed told Reuters.
+
+### [India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka](../economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md)
+<sub>2026-12-28 10:43 UTC</sub>
+
+India’s decision to shelter Sheikh Hasina and its refusal to extradite her, despite repeated demands from Dhaka, have strained relations between the two neighbouring countries.
+
+### [Prediction markets put U.S. recession odds near 25%](../economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md)
+<sub>2026-12-28 10:41 UTC</sub>
+
+The post says prediction markets put the chance of a recession in America in the coming year at nearly 25%, a scenario it says could take down the global economy. It asks what the world can do to avoid a crash.
+
 ### [People in Little Havana take to streets after US strikes in Cuba](../economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md)
 <sub>2026-12-28 10:16 UTC</sub>
 
