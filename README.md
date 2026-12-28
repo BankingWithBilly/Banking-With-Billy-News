@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-95 articles · last updated 2026-12-28 00:22 UTC
+99 articles · last updated 2026-12-28 00:53 UTC
 
 </div>
 
 ## Top story
-### [Preston Byrne urges crypto industry to join open-weights AI fight](./crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md)
-Preston Byrne said the crypto industry needs to join the open-weights AI fight quickly or risk core primitives being controlled by OpenAI, Anthropic and Google. He described open models as a strategic necessity rather than a side debate.
+### [Young Israeli man calls for death of Arabs, exclusion from country](./economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md)
+A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 00:41 | 🏛️ Economy | [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](./economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md) |
+| 12-28 00:39 | 🏛️ Economy | [Israel denies involvement in latest Beirut air strikes, media report](./economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md) |
+| 12-28 00:38 | 🏢 Stocks | [Rocket Lab says 105th launch succeeded, keeping 2026 success rate](./stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md) |
+| 12-28 00:11 | 🪙 Crypto | [Preston Byrne urges crypto industry to join open-weights AI fight](./crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md) |
 | 12-28 00:07 | 🤖 AI | [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](./ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md) |
 | 12-28 00:04 | 📈 Markets | [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md) |
 | 12-28 00:01 | 🏛️ Economy | [Study estimates the economic cost faced by obese American women](./economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md) |
@@ -38,19 +42,15 @@ Preston Byrne said the crypto industry needs to join the open-weights AI fight q
 | 12-27 23:12 | 🏛️ Economy | [Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs](./economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md) |
 | 12-27 23:03 | 🏛️ Economy | [Trump Vows Not to Sign AI Chip Export Restriction Bill](./economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md) |
 | 12-27 23:00 | 🏛️ Economy | [Radomir Saicic projected to win Serbia presidential election](./economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md) |
-| 12-27 23:00 | 🏛️ Economy | [America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks](./economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md) |
-| 12-27 22:55 | 📈 Markets | [Post flags semiconductor volatility and geopolitical uncertainty](./markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md) |
-| 12-27 22:04 | 📈 Markets | [Trump says Cuba is building missile and drone capabilities](./markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md) |
-| 12-27 22:04 | 📈 Markets | [Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks](./markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 31 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 10 | 2026-12-27 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 11 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 7 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 22 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 25 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 20 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Young Israeli man calls for death of Arabs, exclusion from country](../economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md)
+<sub>2026-12-28 00:41 UTC</sub>
+
+A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.
+
+### [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](../economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md)
+<sub>2026-12-28 00:41 UTC</sub>
+
+Research on Fed speeches and addresses finds that frequency peaked in 2013 and speeches have become shorter, while composition has stayed consistent.
+
+### [Israel denies involvement in latest Beirut air strikes, media report](../economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md)
+<sub>2026-12-28 00:39 UTC</sub>
+
+Israeli media, citing sources in the Israeli military, report that Israel is denying involvement or prior knowledge of the latest air strikes in Beirut.
+
 ### [Study estimates the economic cost faced by obese American women](../economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md)
 <sub>2026-12-28 00:01 UTC</sub>
 

@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Rocket Lab says 105th launch succeeded, keeping 2026 success rate](../stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md)
+<sub>2026-12-28 00:38 UTC</sub>
+
+Rocket Lab said its 105th launch succeeded, its 26th flight of the year, keeping a 100% mission success rate across every Electron and HASTE launch in 2026. RKLB closed Thursday at $56.44, down 1.7%.
+
 ### [Alphabet's Anthropic and SpaceX investments raise concentration risk questions](../stocks/2026-12-27-alphabet-s-anthropic-and-spacex-investments-raise-concentration-470868.md)
 <sub>2026-12-27 19:52 UTC</sub>
 

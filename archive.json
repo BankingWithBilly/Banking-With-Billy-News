@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T00:22:12.809Z",
+ "updatedAt": "2026-12-28T00:53:04.172Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586907012648931391",
+   "path": "economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md",
+   "title": "Young Israeli man calls for death of Arabs, exclusion from country",
+   "summary": "A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.",
+   "desk": "economy",
+   "date": "2026-12-28T00:41:55.122Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md"
+  },
+  {
+   "id": "1586907008261431367",
+   "path": "economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md",
+   "title": "Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows",
+   "summary": "Research on Fed speeches and addresses finds that frequency peaked in 2013 and speeches have become shorter, while composition has stayed consistent.",
+   "desk": "economy",
+   "date": "2026-12-28T00:41:54.076Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/F4ubJGesub"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md"
+  },
+  {
+   "id": "1586906503669882890",
+   "path": "economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md",
+   "title": "Israel denies involvement in latest Beirut air strikes, media report",
+   "summary": "Israeli media, citing sources in the Israeli military, report that Israel is denying involvement or prior knowledge of the latest air strikes in Beirut.",
+   "desk": "economy",
+   "date": "2026-12-28T00:39:53.772Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/XxSGDTS4Cq"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md"
+  },
+  {
+   "id": "1586906253626708063",
+   "path": "stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md",
+   "title": "Rocket Lab says 105th launch succeeded, keeping 2026 success rate",
+   "summary": "Rocket Lab said its 105th launch succeeded, its 26th flight of the year, keeping a 100% mission success rate across every Electron and HASTE launch in 2026. RKLB closed Thursday at $56.44, down 1.7%.",
+   "desk": "stocks",
+   "date": "2026-12-28T00:38:54.157Z",
+   "tickers": [
+    "RKLB"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/u80PWOXPkj"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md"
+  },
   {
    "id": "1586899464004698233",
    "path": "crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md",
