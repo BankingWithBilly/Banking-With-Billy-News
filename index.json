@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:56:13.699Z",
+ "updatedAt": "2026-12-28T11:08:44.363Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
+   "publishedAt": "2026-12-28T11:02:03.406Z",
+   "excerpt": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart."
+  },
+  {
+   "title": "Korea birth rate reported as lowest in OECD at 0.8",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
+   "publishedAt": "2026-12-28T11:01:10.701Z",
+   "excerpt": "A source post states that Korea's birth rate is the lowest in the OECD at 0.8 children per woman in 2025. It asks what factors are contributing to the decline and what Korea has been doing to tackle it, with a link to more reading."
+  },
+  {
+   "title": "UN Secretary-General Guterres steps down Thursday after a decade",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
+   "publishedAt": "2026-12-28T11:01:09.720Z",
+   "excerpt": "Antonio Guterres is stepping down on Thursday after a decade running the UN, according to a post that described his legacy as tainted by unresolved conflicts and institutional rot."
+  },
+  {
+   "title": "China's 2025 export controls on rare earth elements target US",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
+   "publishedAt": "2026-12-28T11:01:07.695Z",
+   "excerpt": "In 2025 China imposed export controls on rare earth elements vital to US vehicles, aerospace, electronics and defence, prompting Donald Trump to climb down on Liberation Day tariffs."
+  },
   {
    "title": "Ousted Bangladeshi PM unlikely to return until government changes, son says",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
    "publishedAt": "2026-12-27T22:55:53.150Z",
    "excerpt": "A post says the semiconductor industry has recorded 33 trading sessions in 2026 with daily index moves of at least 5%, the highest frequency since 2002, and that a latest development adds uncertainty heading into 2027."
-  },
-  {
-   "title": "Trump says Cuba is building missile and drone capabilities",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-trump-says-cuba-is-building-missile-and-drone-capabilities-500903.md",
-   "publishedAt": "2026-12-27T22:04:51.450Z",
-   "excerpt": "President Trump told Fox News that Cuba is building up missile and drone capabilities as tensions with Washington escalate. He also addressed Iran's military activity and Israel's strike against Hezbollah."
-  },
-  {
-   "title": "Middle East Tensions Escalate Amid Israel-Hezbollah Strike and Oil Risks",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-middle-east-tensions-escalate-amid-israel-hezbollah-strike-and-o-618018.md",
-   "publishedAt": "2026-12-27T22:04:50.703Z",
-   "excerpt": "Tensions rose after Israel killed Hezbollah’s military chief in Lebanon, alongside Houthi attacks, embassy threats, and tanker strikes. Tehran says the US-Iran war is deadlocked, while Gulf disruptions add risks to oil supplies and shipping."
-  },
-  {
-   "title": "Dr Hussam Abu Safia enters third year in Israeli detention without charge",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md",
-   "publishedAt": "2026-12-27T22:03:50.909Z",
-   "excerpt": "Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, is entering his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged solitary confinement, and demand his release."
-  },
-  {
-   "title": "Axis Bank reports cybersecurity incident; services unaffected",
-   "category": "banking",
-   "filePath": "banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-27-axis-bank-reports-cybersecurity-incident-services-unaffected-342770.md",
-   "publishedAt": "2026-12-27T21:30:50.081Z",
-   "excerpt": "Axis Bank, described as India’s third-largest private bank with 54 million customers, reported a cybersecurity incident. The bank said digital banking and payment services were unaffected and an investigation is underway."
   }
  ]
 }

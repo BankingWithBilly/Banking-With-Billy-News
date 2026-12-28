@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Korea birth rate reported as lowest in OECD at 0.8](../economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md)
+<sub>2026-12-28 11:01 UTC</sub>
+
+A source post states that Korea's birth rate is the lowest in the OECD at 0.8 children per woman in 2025. It asks what factors are contributing to the decline and what Korea has been doing to tackle it, with a link to more reading.
+
+### [UN Secretary-General Guterres steps down Thursday after a decade](../economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md)
+<sub>2026-12-28 11:01 UTC</sub>
+
+Antonio Guterres is stepping down on Thursday after a decade running the UN, according to a post that described his legacy as tainted by unresolved conflicts and institutional rot.
+
+### [China's 2025 export controls on rare earth elements target US](../economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md)
+<sub>2026-12-28 11:01 UTC</sub>
+
+In 2025 China imposed export controls on rare earth elements vital to US vehicles, aerospace, electronics and defence, prompting Donald Trump to climb down on Liberation Day tariffs.
+
 ### [Ousted Bangladeshi PM unlikely to return until government changes, son says](../economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md)
 <sub>2026-12-28 10:45 UTC</sub>
 

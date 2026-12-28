@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-168 articles · last updated 2026-12-28 10:56 UTC
+172 articles · last updated 2026-12-28 11:08 UTC
 
 </div>
 
 ## Top story
-### [Ousted Bangladeshi PM unlikely to return until government changes, son says](./economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md)
-Sheikh Hasina is unlikely to attempt another return home until the government changes, her son Sajeeb Wazed told Reuters.
+### [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](./stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md)
+Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 11:01 | 🏛️ Economy | [Korea birth rate reported as lowest in OECD at 0.8](./economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md) |
+| 12-28 11:01 | 🏛️ Economy | [UN Secretary-General Guterres steps down Thursday after a decade](./economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md) |
+| 12-28 11:01 | 🏛️ Economy | [China's 2025 export controls on rare earth elements target US](./economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md) |
+| 12-28 10:45 | 🏛️ Economy | [Ousted Bangladeshi PM unlikely to return until government changes, son says](./economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md) |
 | 12-28 10:43 | 🏛️ Economy | [India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka](./economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md) |
 | 12-28 10:41 | 🏛️ Economy | [Prediction markets put U.S. recession odds near 25%](./economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md) |
 | 12-28 10:40 | 🪙 Crypto | [Ethereum Targets $1,600 Recovery After Monday Dip](./crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md) |
@@ -38,19 +42,15 @@ Sheikh Hasina is unlikely to attempt another return home until the government ch
 | 12-28 08:31 | 🏛️ Economy | [Demonstrators March in Mexico City in Solidarity With Cuba](./economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md) |
 | 12-28 07:03 | 📈 Markets | [Yen nears July low that triggered US-Japan intervention](./markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md) |
 | 12-28 07:01 | 🏛️ Economy | [Chatham House experts outline 2027 flashpoints across regions](./economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md) |
-| 12-28 07:01 | 🪙 Crypto | [Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg](./crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md) |
-| 12-28 07:01 | 🏛️ Economy | [Violence in Sudan's Gedaref displaces thousands; polio campaign launched](./economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md) |
-| 12-28 06:46 | 🪙 Crypto | [Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers](./crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md) |
-| 12-28 06:46 | 🏛️ Economy | [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](./economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 41 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 17 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 15 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 62 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 65 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 24 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

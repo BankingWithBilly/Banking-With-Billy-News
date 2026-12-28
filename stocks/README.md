@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](../stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md)
+<sub>2026-12-28 11:02 UTC</sub>
+
+Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart.
+
 ### [Three Crypto Stocks to Watch This Week](../stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md)
 <sub>2026-12-28 06:16 UTC</sub>
 

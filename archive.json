@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:56:13.699Z",
+ "updatedAt": "2026-12-28T11:08:44.363Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587063075503341628",
+   "path": "stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
+   "title": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion",
+   "summary": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart.",
+   "desk": "stocks",
+   "date": "2026-12-28T11:02:03.406Z",
+   "tickers": [
+    "NVDA"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md"
+  },
+  {
+   "id": "1587062854442426408",
+   "path": "economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
+   "title": "Korea birth rate reported as lowest in OECD at 0.8",
+   "summary": "A source post states that Korea's birth rate is the lowest in the OECD at 0.8 children per woman in 2025. It asks what factors are contributing to the decline and what Korea has been doing to tackle it, with a link to more reading.",
+   "desk": "economy",
+   "date": "2026-12-28T11:01:10.701Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/VlhM2i4wdt"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md"
+  },
+  {
+   "id": "1587062850327675040",
+   "path": "economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
+   "title": "UN Secretary-General Guterres steps down Thursday after a decade",
+   "summary": "Antonio Guterres is stepping down on Thursday after a decade running the UN, according to a post that described his legacy as tainted by unresolved conflicts and institutional rot.",
+   "desk": "economy",
+   "date": "2026-12-28T11:01:09.720Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/g65xK8uVwA"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md"
+  },
+  {
+   "id": "1587062841834217533",
+   "path": "economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
+   "title": "China's 2025 export controls on rare earth elements target US",
+   "summary": "In 2025 China imposed export controls on rare earth elements vital to US vehicles, aerospace, electronics and defence, prompting Donald Trump to climb down on Liberation Day tariffs.",
+   "desk": "economy",
+   "date": "2026-12-28T11:01:07.695Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/PPhY8hUhQH"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md"
+  },
   {
    "id": "1587058801075298355",
    "path": "economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
