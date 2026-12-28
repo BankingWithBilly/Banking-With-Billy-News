@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T01:12:59.260Z",
+ "updatedAt": "2026-12-28T02:10:53.782Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
+   "publishedAt": "2026-12-28T01:47:57.452Z",
+   "excerpt": "Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history."
+  },
+  {
+   "title": "Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md",
+   "publishedAt": "2026-12-28T01:47:56.603Z",
+   "excerpt": "Senator Bernie Sanders said that OpenAI CEO Sam Altman and other billionaires are preparing for doomsday by building bunkers."
+  },
+  {
+   "title": "Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md",
+   "publishedAt": "2026-12-28T01:47:56.457Z",
+   "excerpt": "Ed Yardeni still sees the S&P 500 reaching 8,500 but cautions the first half of the year could be volatile. He cited Hormuz risk and AI-driven chip and electronics prices as short-term inflationary factors while saying he does not see a recession."
+  },
   {
    "title": "Wells Fargo Projects Memory to Reach 55% of Chip Revenue",
    "category": "markets",
@@ -510,6 +534,14 @@
    "excerpt": "Asia OPEN | AI Stocks Bounce Back! Nvidia's Trump Test & Christmas Eve Rally | US 23/5 Trading"
   },
   {
+   "title": "Perplexity Teammates Launches Cryptography Engineer for Post-Quantum Audits",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
+   "publishedAt": "2026-12-23T20:59:48.648Z",
+   "excerpt": "Perplexity Teammates now offers a Cryptography Engineer that audits stacks for post-quantum readiness. It maps public-key cryptography across GitHub, Wiz, and Cloudflare and rates usage against NIST and NSA guidance."
+  },
+  {
    "title": "Anthropic is trading at $138.90, down 10.43%, as support from anticipated index-fund buying faded after its Nasdaq-100 inclusion.",
    "category": "ai",
    "filePath": "ai/2026-12-21-anthropic-is-trading-at-138-90-down-10-43-as-support-from-antici-651196.md",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-a-massachusetts-hockey-coach-is-facing-several-charges-including-829362.md",
    "publishedAt": "2026-12-13T22:00:20.716Z",
    "excerpt": "A Massachusetts hockey coach is facing several charges, including felony assault, after allegedly attacking a referee during a game in Attleboro on Saturday. [▻]("
-  },
-  {
-   "title": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry…",
-   "category": "markets",
-   "filePath": "markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-jordan-kerridge-expects-the-bank-of-japan-to-raise-interest-rate-560348.md",
-   "publishedAt": "2026-12-13T19:00:20.268Z",
-   "excerpt": "Jordan Kerridge expects the Bank of Japan to raise interest rates to 1.5% on Dec. 18. A move higher could renew pressure on the yen carry trade, a key funding channel for higher-yielding bets."
-  },
-  {
-   "title": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is…",
-   "category": "markets",
-   "filePath": "markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-charlie-bilello-says-his-weekly-letter-to-tens-of-thousands-of-i-552974.md",
-   "publishedAt": "2026-12-13T16:00:22.146Z",
-   "excerpt": "Charlie Bilello says his weekly letter to tens of thousands of investors highlights key market charts and themes. He notes the S&P 500 is down 8% from its Oct. 6 peak and warns of sharp swings in both directions."
-  },
-  {
-   "title": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks.",
-   "category": "markets",
-   "filePath": "markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-13-after-145-years-chicago-is-moving-to-strip-president-andrew-jack-473372.md",
-   "publishedAt": "2026-12-13T13:00:18.642Z",
-   "excerpt": "After 145 years, Chicago is moving to strip President Andrew Jackson’s name from one of its most historic parks. Democratic Mayor Brandon Johnson and the Obama Foundation are backing a proposal to rename the 550-acre…"
-  },
-  {
-   "title": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8%…",
-   "category": "ai",
-   "filePath": "ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-13-oracle-is-expected-to-report-q4-2026-fiscal-q2-2027-ended-nov-30-364413.md",
-   "publishedAt": "2026-12-13T01:00:14.122Z",
-   "excerpt": "Oracle is expected to report Q4 2026 (fiscal Q2 2027 ended Nov 30) revenue of $21.31 billion (+32.7% YoY) and adjusted EPS of $1.88 (-16.8% YoY), with shares around $97.18 well below the $224.33 average target.…"
   }
  ]
 }

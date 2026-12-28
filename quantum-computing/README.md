@@ -7,5 +7,10 @@ Quantum hardware, algorithms, post-quantum cryptography, and quantum industry ne
 
 Injective has approved a Frontier post-quantum testnet, according to the post. The post says the testnet is powered by NIST-standardized ML-DSA-65.
 
+### [Perplexity Teammates Launches Cryptography Engineer for Post-Quantum Audits](../quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md)
+<sub>2026-12-23 20:59 UTC</sub>
+
+Perplexity Teammates now offers a Cryptography Engineer that audits stacks for post-quantum readiness. It maps public-key cryptography across GitHub, Wiz, and Cloudflare and rates usage against NIST and NSA guidance.
+
 ---
 [← All desks](../README.md)

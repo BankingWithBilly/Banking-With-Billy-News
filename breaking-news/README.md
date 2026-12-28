@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](../ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md)
+<sub>2026-12-28 01:47 UTC</sub>
+
+Senator Bernie Sanders said that OpenAI CEO Sam Altman and other billionaires are preparing for doomsday by building bunkers.
+
 ### [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](../ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md)
 <sub>2026-12-28 00:07 UTC</sub>
 

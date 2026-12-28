@@ -1,8 +1,51 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T01:12:59.260Z",
+ "updatedAt": "2026-12-28T02:10:53.782Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586923631865372775",
+   "path": "markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
+   "title": "Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market",
+   "summary": "Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history.",
+   "desk": "markets",
+   "date": "2026-12-28T01:47:57.452Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md"
+  },
+  {
+   "id": "1586923628304269547",
+   "path": "ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md",
+   "title": "Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers",
+   "summary": "Senator Bernie Sanders said that OpenAI CEO Sam Altman and other billionaires are preparing for doomsday by building bunkers.",
+   "desk": "ai",
+   "date": "2026-12-28T01:47:56.603Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md"
+  },
+  {
+   "id": "1586923627692040386",
+   "path": "stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md",
+   "title": "Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility",
+   "summary": "Ed Yardeni still sees the S&P 500 reaching 8,500 but cautions the first half of the year could be volatile. He cited Hormuz risk and AI-driven chip and electronics prices as short-term inflationary factors while saying he does not see a recession.",
+   "desk": "stocks",
+   "date": "2026-12-28T01:47:56.457Z",
+   "tickers": [
+    "SPY"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FykipbXiDD"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md"
+  },
   {
    "id": "1586912301322338366",
    "path": "markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md",
@@ -913,6 +956,21 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-24-asia-open-ai-stocks-bounce-back-nvidia-s-trump-test-christmas-ev-954729.md"
+  },
+  {
+   "id": "1585401565903061163",
+   "path": "quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
+   "title": "Perplexity Teammates Launches Cryptography Engineer for Post-Quantum Audits",
+   "summary": "Perplexity Teammates now offers a Cryptography Engineer that audits stacks for post-quantum readiness. It maps public-key cryptography across GitHub, Wiz, and Cloudflare and rates usage against NIST and NSA guidance.",
+   "desk": "quantum-computing",
+   "date": "2026-12-23T20:59:48.648Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/dEEu6XoUTS"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-23-perplexity-teammates-launches-cryptography-engineer-for-post-qua-061163.md"
   },
   {
    "id": "651196",

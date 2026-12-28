@@ -5,18 +5,21 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-103 articles · last updated 2026-12-28 01:12 UTC
+107 articles · last updated 2026-12-28 02:10 UTC
 
 </div>
 
 ## Top story
-### [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](./markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md)
-Wells Fargo projects memory will account for roughly 55% of total semiconductor industry revenue, exceeding all other chip categories combined, even as DRAM and NAND prices are forecast to decline between 2027 and 2029.
+### [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](./markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md)
+Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 01:47 | 🤖 AI | [Senator Bernie Sanders says OpenAI CEO Sam Altman and others are building bunkers](./ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md) |
+| 12-28 01:47 | 🏢 Stocks | [Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility](./stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md) |
+| 12-28 01:02 | 📈 Markets | [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](./markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md) |
 | 12-28 01:01 | 🏛️ Economy | [Economist Says WSJ Story Missed Competitive Market Response Point](./economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md) |
 | 12-28 01:01 | 🏛️ Economy | [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](./economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md) |
 | 12-28 01:00 | 📈 Markets | [Texas Fine Arts Theatre to reopen after restoration begun in 2019](./markets/2026-12-28-texas-fine-arts-theatre-to-reopen-after-restoration-begun-in-201-376273.md) |
@@ -39,22 +42,19 @@ Wells Fargo projects memory will account for roughly 55% of total semiconductor 
 | 12-27 23:34 | 📈 Markets | [US Stock Futures Fall at Open Amid US-Cuba Tensions](./markets/2026-12-27-us-stock-futures-fall-at-open-amid-us-cuba-tensions-052463.md) |
 | 12-27 23:30 | 🏛️ Economy | [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](./economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md) |
 | 12-27 23:30 | 🏛️ Economy | [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](./economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md) |
-| 12-27 23:26 | 🤖 AI | [Noah Smith Says Old Japanese Firm Practices May Suit AI Era](./ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md) |
-| 12-27 23:26 | 📈 Markets | [Brian Shannon flags weekly video note on markets, Bitcoin and GLD](./markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md) |
-| 12-27 23:15 | 🏛️ Economy | [Serbia election key moment for student-backed protest movement](./economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 33 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 11 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 34 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 12 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 7 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 27 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 20 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 1 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| 🤖 [**AI**](./ai/) | 21 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 2 | 2026-12-27 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 4 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 5 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 2 | 2026-12-26 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

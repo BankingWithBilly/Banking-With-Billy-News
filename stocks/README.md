@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility](../stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md)
+<sub>2026-12-28 01:47 UTC</sub>
+
+Ed Yardeni still sees the S&P 500 reaching 8,500 but cautions the first half of the year could be volatile. He cited Hormuz risk and AI-driven chip and electronics prices as short-term inflationary factors while saying he does not see a recession.
+
 ### [Rocket Lab says 105th launch succeeded, keeping 2026 success rate](../stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md)
 <sub>2026-12-28 00:38 UTC</sub>
 

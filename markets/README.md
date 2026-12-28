@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Daniela Gabor: Trichet's market discipline push nearly blew up €7 trillion repo market](../markets/2026-12-28-daniela-gabor-trichet-s-market-discipline-push-nearly-blew-up-7-372775.md)
+<sub>2026-12-28 01:47 UTC</sub>
+
+Daniela Gabor says Jean-Claude Trichet’s push for market discipline during the euro-area debt crisis nearly blew up the €7 trillion repo market, and that today’s “let it rip” commentary ignores that history.
+
 ### [Wells Fargo Projects Memory to Reach 55% of Chip Revenue](../markets/2026-12-28-wells-fargo-projects-memory-to-reach-55-of-chip-revenue-338366.md)
 <sub>2026-12-28 01:02 UTC</sub>
 
