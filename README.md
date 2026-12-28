@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-172 articles · last updated 2026-12-28 11:08 UTC
+176 articles · last updated 2026-12-28 11:31 UTC
 
 </div>
 
 ## Top story
-### [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](./stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md)
-Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart.
+### [Cuban President Says Forces Combat-Ready After U.S. Strike](./economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md)
+Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 11:21 | 🏛️ Economy | [Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry](./economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md) |
+| 12-28 11:21 | 🏛️ Economy | [Sanaa residents say fighting is straining families and small businesses](./economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md) |
+| 12-28 11:20 | 🏛️ Economy | [Cuba Rejects U.S. Strike Justification, Puts Military on High Alert](./economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md) |
+| 12-28 11:02 | 🏢 Stocks | [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](./stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md) |
 | 12-28 11:01 | 🏛️ Economy | [Korea birth rate reported as lowest in OECD at 0.8](./economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md) |
 | 12-28 11:01 | 🏛️ Economy | [UN Secretary-General Guterres steps down Thursday after a decade](./economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md) |
 | 12-28 11:01 | 🏛️ Economy | [China's 2025 export controls on rare earth elements target US](./economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md) |
@@ -38,10 +42,6 @@ Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion,
 | 12-28 08:53 | 🏛️ Economy | [Bangladesh sends troops and armored vehicles as former PM vows return](./economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md) |
 | 12-28 08:42 | 🏛️ Economy | [Trump says US launched precision strike against Cuba](./economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md) |
 | 12-28 08:41 | 🏛️ Economy | [Serbia elects student-backed chemistry professor Radomir Saicic as president](./economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md) |
-| 12-28 08:32 | 🤖 AI | [Ethan Mollick says boards and auditors will need AI agents](./ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md) |
-| 12-28 08:31 | 🏛️ Economy | [Demonstrators March in Mexico City in Solidarity With Cuba](./economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md) |
-| 12-28 07:03 | 📈 Markets | [Yen nears July low that triggered US-Japan intervention](./markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md) |
-| 12-28 07:01 | 🏛️ Economy | [Chatham House experts outline 2027 flashpoints across regions](./economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md) |
 
 ## Desks
 
@@ -50,11 +50,11 @@ Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion,
 | 📈 [**Markets**](./markets/) | 41 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 17 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 15 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 65 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 69 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 24 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 10 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 11 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

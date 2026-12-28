@@ -2,6 +2,26 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Cuban President Says Forces Combat-Ready After U.S. Strike](../economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md)
+<sub>2026-12-28 11:28 UTC</sub>
+
+Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire.
+
+### [Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry](../economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md)
+<sub>2026-12-28 11:21 UTC</sub>
+
+Ousted Bangladesh prime minister Sheikh Hasina said on Monday that she was refused entry into Bangladesh while attempting to return from two years of exile in India.
+
+### [Sanaa residents say fighting is straining families and small businesses](../economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md)
+<sub>2026-12-28 11:21 UTC</sub>
+
+Residents and small business owners in Sanaa, Yemen, say escalating fighting is leaving families struggling to afford basic necessities and forcing some businesses to close as incomes shrink and customers disappear.
+
+### [Cuba Rejects U.S. Strike Justification, Puts Military on High Alert](../economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md)
+<sub>2026-12-28 11:20 UTC</sub>
+
+Cuban President Miguel Díaz-Canel denied that Cuba possesses offensive weapons intended to strike U.S. territory and said its armed forces are fully combat-ready after a limited U.S. strike injured one person.
+
 ### [Korea birth rate reported as lowest in OECD at 0.8](../economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md)
 <sub>2026-12-28 11:01 UTC</sub>
 

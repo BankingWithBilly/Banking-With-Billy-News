@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T11:08:44.363Z",
+ "updatedAt": "2026-12-28T11:31:55.686Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Cuban President Says Forces Combat-Ready After U.S. Strike",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
+   "publishedAt": "2026-12-28T11:28:03.577Z",
+   "excerpt": "Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire."
+  },
+  {
+   "title": "Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
+   "publishedAt": "2026-12-28T11:21:06.596Z",
+   "excerpt": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday that she was refused entry into Bangladesh while attempting to return from two years of exile in India."
+  },
+  {
+   "title": "Sanaa residents say fighting is straining families and small businesses",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
+   "publishedAt": "2026-12-28T11:21:05.514Z",
+   "excerpt": "Residents and small business owners in Sanaa, Yemen, say escalating fighting is leaving families struggling to afford basic necessities and forcing some businesses to close as incomes shrink and customers disappear."
+  },
+  {
+   "title": "Cuba Rejects U.S. Strike Justification, Puts Military on High Alert",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
+   "publishedAt": "2026-12-28T11:20:04.589Z",
+   "excerpt": "Cuban President Miguel Díaz-Canel denied that Cuba possesses offensive weapons intended to strike U.S. territory and said its armed forces are fully combat-ready after a limited U.S. strike injured one person."
+  },
   {
    "title": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion",
    "category": "stocks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
    "publishedAt": "2026-12-27T23:12:50.727Z",
    "excerpt": "Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years."
-  },
-  {
-   "title": "Trump Vows Not to Sign AI Chip Export Restriction Bill",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md",
-   "publishedAt": "2026-12-27T23:03:50.550Z",
-   "excerpt": "President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China."
-  },
-  {
-   "title": "Radomir Saicic projected to win Serbia presidential election",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md",
-   "publishedAt": "2026-12-27T23:00:51.484Z",
-   "excerpt": "A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote."
-  },
-  {
-   "title": "America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md",
-   "publishedAt": "2026-12-27T23:00:51.061Z",
-   "excerpt": "The United States celebrated its 250th year in 2026 with events including UFC on the South Lawn, IndyCar races past the Capitol, and fireworks at Mount Rushmore. President Trump said “The best is yet to come.”"
-  },
-  {
-   "title": "Post flags semiconductor volatility and geopolitical uncertainty",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-post-flags-semiconductor-volatility-and-geopolitical-uncertainty-327956.md",
-   "publishedAt": "2026-12-27T22:55:53.150Z",
-   "excerpt": "A post says the semiconductor industry has recorded 33 trading sessions in 2026 with daily index moves of at least 5%, the highest frequency since 2002, and that a latest development adds uncertainty heading into 2027."
   }
  ]
 }

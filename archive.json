@@ -1,8 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T11:08:44.363Z",
+ "updatedAt": "2026-12-28T11:31:55.686Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587069619334684705",
+   "path": "economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
+   "title": "Cuban President Says Forces Combat-Ready After U.S. Strike",
+   "summary": "Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire.",
+   "desk": "economy",
+   "date": "2026-12-28T11:28:03.577Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [
+    "https://t.co/5K9DQ4E64T"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md"
+  },
+  {
+   "id": "1587067870389604447",
+   "path": "economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
+   "title": "Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry",
+   "summary": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday that she was refused entry into Bangladesh while attempting to return from two years of exile in India.",
+   "desk": "economy",
+   "date": "2026-12-28T11:21:06.596Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/uByCnEq2Mf"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md"
+  },
+  {
+   "id": "1587067865851240621",
+   "path": "economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
+   "title": "Sanaa residents say fighting is straining families and small businesses",
+   "summary": "Residents and small business owners in Sanaa, Yemen, say escalating fighting is leaving families struggling to afford basic necessities and forcing some businesses to close as incomes shrink and customers disappear.",
+   "desk": "economy",
+   "date": "2026-12-28T11:21:05.514Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/BCbkUgEkxM"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md"
+  },
+  {
+   "id": "1587067610313523242",
+   "path": "economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
+   "title": "Cuba Rejects U.S. Strike Justification, Puts Military on High Alert",
+   "summary": "Cuban President Miguel Díaz-Canel denied that Cuba possesses offensive weapons intended to strike U.S. territory and said its armed forces are fully combat-ready after a limited U.S. strike injured one person.",
+   "desk": "economy",
+   "date": "2026-12-28T11:20:04.589Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md"
+  },
   {
    "id": "1587063075503341628",
    "path": "stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",

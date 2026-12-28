@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Cuban President Says Forces Combat-Ready After U.S. Strike](../economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md)
+<sub>2026-12-28 11:28 UTC</sub>
+
+Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire.
+
 ### [US says it detected weapons in Cuba that could strike American cities within minutes](../economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md)
 <sub>2026-12-28 10:02 UTC</sub>
 
