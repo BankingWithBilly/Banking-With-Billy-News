@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Former military spokesman appointed national spokesman and head of public diplomacy](../economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md)
+<sub>2026-12-28 20:00 UTC</sub>
+
+Daniel Hagari, previously Israel’s military spokesman, has been appointed as the country’s national spokesman and head of its public diplomacy directorate.
+
+### [Cuban President Addresses Crowd Outside US Embassy in Havana](../economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md)
+<sub>2026-12-28 19:59 UTC</sub>
+
+Thousands of Cubans gathered outside the US Embassy in Havana as President Miguel Díaz-Canel spoke, according to the post. The president delivered a message of defiance.
+
+### [Jeffries Says House Democrats Will Advance Cuba War Powers Resolution](../economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md)
+<sub>2026-12-28 19:56 UTC</sub>
+
+Incoming House Speaker Hakeem Jeffries said House Democrats will advance a war powers resolution next week to prohibit further military hostilities against Cuba. The announcement comes just days before Democrats take control of Congress.
+
 ### [Trump justifies US strikes on Cuba, cites threat to America](../economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md)
 <sub>2026-12-28 19:46 UTC</sub>
 

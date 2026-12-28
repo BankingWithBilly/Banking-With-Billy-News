@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-200 articles · last updated 2026-12-28 19:53 UTC
+204 articles · last updated 2026-12-28 20:05 UTC
 
 </div>
 
 ## Top story
-### [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](./ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md)
-OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It credited bug reports from its community and Anthropic’s scanner for open-source software.
+### [Former military spokesman appointed national spokesman and head of public diplomacy](./economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md)
+Daniel Hagari, previously Israel’s military spokesman, has been appointed as the country’s national spokesman and head of its public diplomacy directorate.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 19:59 | 🏛️ Economy | [Cuban President Addresses Crowd Outside US Embassy in Havana](./economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md) |
+| 12-28 19:56 | 🏛️ Economy | [Jeffries Says House Democrats Will Advance Cuba War Powers Resolution](./economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md) |
+| 12-28 19:53 | 📈 Markets | [Interview with Bryan Roney postponed over legal developments](./markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md) |
+| 12-28 19:46 | 🤖 AI | [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](./ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md) |
 | 12-28 19:46 | 🏛️ Economy | [Trump justifies US strikes on Cuba, cites threat to America](./economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md) |
 | 12-28 19:46 | 🏛️ Economy | [US says it attacked Cuba after months of pressure](./economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md) |
 | 12-28 19:45 | 🪙 Crypto | [Attackers Drain About 220 Million VELO Tokens From 733 Wallets](./crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md) |
@@ -38,19 +42,15 @@ OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It
 | 12-28 15:53 | ⚛️ Quantum Computing | [Quantum Stocks Fall Again Amid Sector Weakness](./quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md) |
 | 12-28 12:02 | 🏛️ Economy | [Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event](./economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md) |
 | 12-28 12:02 | 📈 Markets | [Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead](./markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md) |
-| 12-28 12:01 | 🤖 AI | [Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It](./ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md) |
-| 12-28 12:01 | 🏢 Stocks | [Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal](./stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md) |
-| 12-28 11:28 | 🏛️ Economy | [Cuban President Says Forces Combat-Ready After U.S. Strike](./economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md) |
-| 12-28 11:21 | 🏛️ Economy | [Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry](./economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 46 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 20 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 78 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 81 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 28 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

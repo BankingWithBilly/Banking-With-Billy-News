@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T19:53:12.584Z",
+ "updatedAt": "2026-12-28T20:05:23.440Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587198492437250049",
+   "path": "economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md",
+   "title": "Former military spokesman appointed national spokesman and head of public diplomacy",
+   "summary": "Daniel Hagari, previously Israel’s military spokesman, has been appointed as the country’s national spokesman and head of its public diplomacy directorate.",
+   "desk": "economy",
+   "date": "2026-12-28T20:00:09.319Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ucQmgduKva"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md"
+  },
+  {
+   "id": "1587198235699576902",
+   "path": "economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md",
+   "title": "Cuban President Addresses Crowd Outside US Embassy in Havana",
+   "summary": "Thousands of Cubans gathered outside the US Embassy in Havana as President Miguel Díaz-Canel spoke, according to the post. The president delivered a message of defiance.",
+   "desk": "economy",
+   "date": "2026-12-28T19:59:08.108Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md"
+  },
+  {
+   "id": "1587197483812004033",
+   "path": "economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md",
+   "title": "Jeffries Says House Democrats Will Advance Cuba War Powers Resolution",
+   "summary": "Incoming House Speaker Hakeem Jeffries said House Democrats will advance a war powers resolution next week to prohibit further military hostilities against Cuba. The announcement comes just days before Democrats take control of Congress.",
+   "desk": "economy",
+   "date": "2026-12-28T19:56:08.844Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FtwMKan5P4"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md"
+  },
+  {
+   "id": "1587196725813182629",
+   "path": "markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md",
+   "title": "Interview with Bryan Roney postponed over legal developments",
+   "summary": "The author of Gemma's Story has temporarily postponed the release of an exclusive interview with Bryan Roney due to recent legal developments. Fay's interview is also being kept private for now.",
+   "desk": "markets",
+   "date": "2026-12-28T19:53:08.123Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md"
+  },
   {
    "id": "1587194982450860116",
    "path": "ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",

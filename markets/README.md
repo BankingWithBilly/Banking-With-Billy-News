@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Interview with Bryan Roney postponed over legal developments](../markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md)
+<sub>2026-12-28 19:53 UTC</sub>
+
+The author of Gemma's Story has temporarily postponed the release of an exclusive interview with Bryan Roney due to recent legal developments. Fay's interview is also being kept private for now.
+
 ### [US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield](../markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md)
 <sub>2026-12-28 18:03 UTC</sub>
 
