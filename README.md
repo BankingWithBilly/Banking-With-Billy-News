@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-119 articles · last updated 2026-12-28 03:35 UTC
+123 articles · last updated 2026-12-28 04:21 UTC
 
 </div>
 
 ## Top story
-### [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](./economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md)
-Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post.
+### [Jason Pizzino warns Bitcoin could face multi-year bear market](./crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md)
+Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 04:02 | 🪙 Crypto | [BTC liquidations reach $94.67 million, ETH follows with $47.96 million](./crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md) |
+| 12-28 04:01 | 🏢 Stocks | [SK hynix, Samsung shares fall after Trump chip export bill comment](./stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md) |
+| 12-28 04:01 | 🏢 Stocks | [Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed](./stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md) |
+| 12-28 03:30 | 🏛️ Economy | [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](./economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md) |
 | 12-28 03:27 | 📈 Markets | [Silver on track for worst year since 1981 as futures fall 39%](./markets/2026-12-28-silver-on-track-for-worst-year-since-1981-as-futures-fall-39-514891.md) |
 | 12-28 03:18 | 🏦 Banking | [U.S. Bank Employment Fell by 13,700 in Q3 2026](./banking/2026-12-28-u-s-bank-employment-fell-by-13-700-in-q3-2026-745835.md) |
 | 12-28 03:16 | 🤖 AI | [Goldman Sachs: Productivity Above 2% in 2027 as AI Spending Grows](./ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md) |
@@ -38,18 +42,14 @@ Photos show Awami League supporters boarding buses in Kolkata, India, heading to
 | 12-28 00:41 | 🏛️ Economy | [Young Israeli man calls for death of Arabs, exclusion from country](./economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md) |
 | 12-28 00:41 | 🏛️ Economy | [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](./economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md) |
 | 12-28 00:39 | 🏛️ Economy | [Israel denies involvement in latest Beirut air strikes, media report](./economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md) |
-| 12-28 00:38 | 🏢 Stocks | [Rocket Lab says 105th launch succeeded, keeping 2026 success rate](./stocks/2026-12-28-rocket-lab-says-105th-launch-succeeded-keeping-2026-success-rate-708063.md) |
-| 12-28 00:11 | 🪙 Crypto | [Preston Byrne urges crypto industry to join open-weights AI fight](./crypto/2026-12-28-preston-byrne-urges-crypto-industry-to-join-open-weights-ai-figh-698233.md) |
-| 12-28 00:07 | 🤖 AI | [Former Flock Engineer Warns About AI Surveillance Network as Staff Quit](./ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md) |
-| 12-28 00:04 | 📈 Markets | [Oil prices fall as Hormuz tensions persist and supply risks stay elevated](./markets/2026-12-28-oil-prices-fall-as-hormuz-tensions-persist-and-supply-risks-stay-136326.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 35 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 12 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 9 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏢 [**Stocks**](./stocks/) | 14 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 11 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 33 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 23 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |

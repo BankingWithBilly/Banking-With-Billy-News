@@ -2,6 +2,16 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Jason Pizzino warns Bitcoin could face multi-year bear market](../crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md)
+<sub>2026-12-28 04:07 UTC</sub>
+
+Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008.
+
+### [BTC liquidations reach $94.67 million, ETH follows with $47.96 million](../crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md)
+<sub>2026-12-28 04:02 UTC</sub>
+
+Bitcoin recorded $94.67 million in liquidations over 24 hours, with longs making up 60.6 percent. Ethereum followed with $47.96 million in liquidations, 63.5 percent of which were long positions.
+
 ### [Bitcoin Journalist Joe Nakamoto Tests Mining Odds](../crypto/2026-12-28-bitcoin-journalist-joe-nakamoto-tests-mining-odds-356917.md)
 <sub>2026-12-28 02:06 UTC</sub>
 

@@ -2,6 +2,16 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [SK hynix, Samsung shares fall after Trump chip export bill comment](../stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md)
+<sub>2026-12-28 04:01 UTC</sub>
+
+SK hynix shares fell 3.1% and Samsung Electronics dropped 2% in late morning trading in Seoul on Monday after Trump said he would let the US chip export bill move forward without his signature.
+
+### [Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed](../stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md)
+<sub>2026-12-28 04:01 UTC</sub>
+
+Shein, a Chinese e-retailer, has spent years sounding out various potential stock market listings. Its valuation has collapsed.
+
 ### [Ed Yardeni Holds S&P 500 Target at 8,500, Warns of Volatility](../stocks/2026-12-28-ed-yardeni-holds-s-p-500-target-at-8-500-warns-of-volatility-040386.md)
 <sub>2026-12-28 01:47 UTC</sub>
 

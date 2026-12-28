@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T03:35:28.171Z",
+ "updatedAt": "2026-12-28T04:21:24.175Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Jason Pizzino warns Bitcoin could face multi-year bear market",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
+   "publishedAt": "2026-12-28T04:07:00.488Z",
+   "excerpt": "Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008."
+  },
+  {
+   "title": "BTC liquidations reach $94.67 million, ETH follows with $47.96 million",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
+   "publishedAt": "2026-12-28T04:02:00.351Z",
+   "excerpt": "Bitcoin recorded $94.67 million in liquidations over 24 hours, with longs making up 60.6 percent. Ethereum followed with $47.96 million in liquidations, 63.5 percent of which were long positions."
+  },
+  {
+   "title": "SK hynix, Samsung shares fall after Trump chip export bill comment",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
+   "publishedAt": "2026-12-28T04:01:05.007Z",
+   "excerpt": "SK hynix shares fell 3.1% and Samsung Electronics dropped 2% in late morning trading in Seoul on Monday after Trump said he would let the US chip export bill move forward without his signature."
+  },
+  {
+   "title": "Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
+   "publishedAt": "2026-12-28T04:01:02.107Z",
+   "excerpt": "Shein, a Chinese e-retailer, has spent years sounding out various potential stock market listings. Its valuation has collapsed."
+  },
   {
    "title": "Awami League supporters board buses in Kolkata ahead of Hasina's planned return",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-18-erika-kirk-on-the-road-to-2028-we-either-adapt-or-we-lose-649445.md",
    "publishedAt": "2026-12-18T01:00:12.174Z",
    "excerpt": "ERIKA KIRK on the road to 2028: “We either adapt or we lose.” “We have to be a little bit more bold and creative and even a little bit more fearless to save this country.” Download the Fox News app or go to for more.…"
-  },
-  {
-   "title": "Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current…",
-   "category": "ai",
-   "filePath": "ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-17-micron-technology-mu-has-announced-its-financial-results-for-the-922771.md",
-   "publishedAt": "2026-12-17T22:00:11.330Z",
-   "excerpt": "Micron Technology (MU) has announced its financial results for the first quarter of fiscal 2027, which ended December 3, 2026. The current report serves as the formal notification of the earnings release, with the full…"
-  },
-  {
-   "title": "Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says…",
-   "category": "markets",
-   "filePath": "markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-crescat-capital-s-otavio-costa-says-gold-s-higher-low-is-an-extr-792669.md",
-   "publishedAt": "2026-12-17T19:00:17.030Z",
-   "excerpt": "Crescat Capital’s Otavio Costa says gold’s higher low is an extremely bullish signal, arguing that market bottoms are a process. He says gold is at $3,700/oz after a correction deeper than in the financial crisis, in a…"
-  },
-  {
-   "title": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas.",
-   "category": "banking",
-   "filePath": "banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-17-tsmc-is-trading-at-brl-252-10-up-5-15-after-confirming-plans-for-626596.md",
-   "publishedAt": "2026-12-17T16:00:17.467Z",
-   "excerpt": "TSMC is trading at BRL 252.10, up +5.15%, after confirming plans for a $22.6 billion semiconductor campus in Texas. • Goldman Sachs reaffirmed Buy and raised its ADR target from $660 to $700. • A broader chip rally…"
-  },
-  {
-   "title": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally…",
-   "category": "markets",
-   "filePath": "markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-17-a-resurfaced-2023-dashcam-video-sheds-new-light-on-a-prior-road-260402.md",
-   "publishedAt": "2026-12-17T01:00:25.333Z",
-   "excerpt": "A resurfaced 2023 dashcam video sheds new light on a prior road-rage incident involving Olivia Kim Quinn, the San Francisco teacher fatally shot last week by an off-duty CBP agent. Here’s where the investigation…"
   }
  ]
 }

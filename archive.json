@@ -1,8 +1,65 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T03:35:28.171Z",
+ "updatedAt": "2026-12-28T04:21:24.175Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1586958625094504572",
+   "path": "crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
+   "title": "Jason Pizzino warns Bitcoin could face multi-year bear market",
+   "summary": "Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008.",
+   "desk": "crypto",
+   "date": "2026-12-28T04:07:00.488Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md"
+  },
+  {
+   "id": "1586957366228951061",
+   "path": "crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
+   "title": "BTC liquidations reach $94.67 million, ETH follows with $47.96 million",
+   "summary": "Bitcoin recorded $94.67 million in liquidations over 24 hours, with longs making up 60.6 percent. Ethereum followed with $47.96 million in liquidations, 63.5 percent of which were long positions.",
+   "desk": "crypto",
+   "date": "2026-12-28T04:02:00.351Z",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md"
+  },
+  {
+   "id": "1586957134099124336",
+   "path": "stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
+   "title": "SK hynix, Samsung shares fall after Trump chip export bill comment",
+   "summary": "SK hynix shares fell 3.1% and Samsung Electronics dropped 2% in late morning trading in Seoul on Monday after Trump said he would let the US chip export bill move forward without his signature.",
+   "desk": "stocks",
+   "date": "2026-12-28T04:01:05.007Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md"
+  },
+  {
+   "id": "1586957121935638540",
+   "path": "stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
+   "title": "Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed",
+   "summary": "Shein, a Chinese e-retailer, has spent years sounding out various potential stock market listings. Its valuation has collapsed.",
+   "desk": "stocks",
+   "date": "2026-12-28T04:01:02.107Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/nus0tR33Fx"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md"
+  },
   {
    "id": "1586949561618800721",
    "path": "economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md",
