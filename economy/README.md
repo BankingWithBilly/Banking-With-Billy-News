@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [People in Little Havana take to streets after US strikes in Cuba](../economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md)
+<sub>2026-12-28 10:16 UTC</sub>
+
+People in Little Havana, a neighbourhood in Miami, Florida, took to the streets after the US launched strikes against facilities in Cuba, according to the post. Former UK defence minister Tobias Ellwood reacted to the scenes.
+
+### [Trump Tells NYT Strikes Were Response to Cuban Weapons](../economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md)
+<sub>2026-12-28 10:10 UTC</sub>
+
+Donald Trump told The New York Times in a brief telephone interview that strikes were carried out in response to what he described as a large accumulation of weapons allegedly amassed by Cuba.
+
+### [Sabatini and Riley Discuss US Strikes Against Cuba on LBC](../economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md)
+<sub>2026-12-28 10:06 UTC</sub>
+
+Chris Sabatini joined Henry Riley on LBC earlier this morning to discuss US military strikes against Cuba. The post compares the situation to an escalatory logic involving threats, blockades and military build-up.
+
 ### [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](../economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md)
 <sub>2026-12-28 10:02 UTC</sub>
 

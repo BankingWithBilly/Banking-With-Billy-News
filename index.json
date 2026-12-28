@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:09:07.313Z",
+ "updatedAt": "2026-12-28T10:22:23.327Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "U.S. Equity Funds See Biggest Inflows in Five Weeks",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
+   "publishedAt": "2026-12-28T10:16:04.956Z",
+   "excerpt": "U.S. equity funds attracted $34.45 billion in the week ending December 23, their largest weekly inflow since November 18, according to LSEG Lipper. Bond funds lost $9.29 billion for a third consecutive week."
+  },
+  {
+   "title": "People in Little Havana take to streets after US strikes in Cuba",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
+   "publishedAt": "2026-12-28T10:16:03.936Z",
+   "excerpt": "People in Little Havana, a neighbourhood in Miami, Florida, took to the streets after the US launched strikes against facilities in Cuba, according to the post. Former UK defence minister Tobias Ellwood reacted to the scenes."
+  },
+  {
+   "title": "Trump Tells NYT Strikes Were Response to Cuban Weapons",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
+   "publishedAt": "2026-12-28T10:10:02.944Z",
+   "excerpt": "Donald Trump told The New York Times in a brief telephone interview that strikes were carried out in response to what he described as a large accumulation of weapons allegedly amassed by Cuba."
+  },
+  {
+   "title": "Sabatini and Riley Discuss US Strikes Against Cuba on LBC",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
+   "publishedAt": "2026-12-28T10:06:03.123Z",
+   "excerpt": "Chris Sabatini joined Henry Riley on LBC earlier this morning to discuss US military strikes against Cuba. The post compares the situation to an escalatory logic involving threats, blockades and military build-up."
+  },
   {
    "title": "FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md",
    "publishedAt": "2026-12-27T21:00:54.207Z",
    "excerpt": "Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries."
-  },
-  {
-   "title": "15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md",
-   "publishedAt": "2026-12-27T21:00:53.196Z",
-   "excerpt": "In 35 rich countries, a typical 15-year-old now reads no better than a 14-year-old did a decade ago, according to the source post. The post calls the trend a slow-motion disaster and says it explains what must be done to stop it."
-  },
-  {
-   "title": "Avengers: Doomsday leads Christmas box office with $118M",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-avengers-doomsday-leads-christmas-box-office-with-118m-684052.md",
-   "publishedAt": "2026-12-27T21:00:49.167Z",
-   "excerpt": "Marvel's 'Avengers: Doomsday' earned $118 million in North America over Christmas weekend and passed $1.5 billion worldwide, according to industry estimates Sunday."
-  },
-  {
-   "title": "Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md",
-   "publishedAt": "2026-12-27T21:00:48.069Z",
-   "excerpt": "Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post."
-  },
-  {
-   "title": "Trump says he will ban US-to-Somalia remittances via executive order",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md",
-   "publishedAt": "2026-12-27T21:00:46.565Z",
-   "excerpt": "Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns."
   }
  ]
 }

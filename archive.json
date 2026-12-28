@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T10:09:07.313Z",
+ "updatedAt": "2026-12-28T10:22:23.327Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587051505725476888",
+   "path": "markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
+   "title": "U.S. Equity Funds See Biggest Inflows in Five Weeks",
+   "summary": "U.S. equity funds attracted $34.45 billion in the week ending December 23, their largest weekly inflow since November 18, according to LSEG Lipper. Bond funds lost $9.29 billion for a third consecutive week.",
+   "desk": "markets",
+   "date": "2026-12-28T10:16:04.956Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md"
+  },
+  {
+   "id": "1587051501447159818",
+   "path": "economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
+   "title": "People in Little Havana take to streets after US strikes in Cuba",
+   "summary": "People in Little Havana, a neighbourhood in Miami, Florida, took to the streets after the US launched strikes against facilities in Cuba, according to the post. Former UK defence minister Tobias Ellwood reacted to the scenes.",
+   "desk": "economy",
+   "date": "2026-12-28T10:16:03.936Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md"
+  },
+  {
+   "id": "1587049987337097319",
+   "path": "economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
+   "title": "Trump Tells NYT Strikes Were Response to Cuban Weapons",
+   "summary": "Donald Trump told The New York Times in a brief telephone interview that strikes were carried out in response to what he described as a large accumulation of weapons allegedly amassed by Cuba.",
+   "desk": "economy",
+   "date": "2026-12-28T10:10:02.944Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/nXmndOQOsz"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md"
+  },
+  {
+   "id": "1587048981454913678",
+   "path": "economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
+   "title": "Sabatini and Riley Discuss US Strikes Against Cuba on LBC",
+   "summary": "Chris Sabatini joined Henry Riley on LBC earlier this morning to discuss US military strikes against Cuba. The post compares the situation to an escalatory logic involving threats, blockades and military build-up.",
+   "desk": "economy",
+   "date": "2026-12-28T10:06:03.123Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md"
+  },
   {
    "id": "1587047979133435905",
    "path": "economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md",

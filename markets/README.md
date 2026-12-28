@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [U.S. Equity Funds See Biggest Inflows in Five Weeks](../markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md)
+<sub>2026-12-28 10:16 UTC</sub>
+
+U.S. equity funds attracted $34.45 billion in the week ending December 23, their largest weekly inflow since November 18, according to LSEG Lipper. Bond funds lost $9.29 billion for a third consecutive week.
+
 ### [U.S. stock futures fall as AI chip export restrictions pressure semiconductors](../markets/2026-12-28-u-s-stock-futures-fall-as-ai-chip-export-restrictions-pressure-s-412626.md)
 <sub>2026-12-28 09:01 UTC</sub>
 

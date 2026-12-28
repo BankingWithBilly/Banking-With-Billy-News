@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-160 articles · last updated 2026-12-28 10:09 UTC
+164 articles · last updated 2026-12-28 10:22 UTC
 
 </div>
 
 ## Top story
-### [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](./economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md)
-The FAA has issued an emergency order restricting U.S. aircraft from operating at any altitude in the Havana Flight Information Region. The restrictions remain in effect until 2 p.m. ET Monday.
+### [U.S. Equity Funds See Biggest Inflows in Five Weeks](./markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md)
+U.S. equity funds attracted $34.45 billion in the week ending December 23, their largest weekly inflow since November 18, according to LSEG Lipper. Bond funds lost $9.29 billion for a third consecutive week.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-28 10:16 | 🏛️ Economy | [People in Little Havana take to streets after US strikes in Cuba](./economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md) |
+| 12-28 10:10 | 🏛️ Economy | [Trump Tells NYT Strikes Were Response to Cuban Weapons](./economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md) |
+| 12-28 10:06 | 🏛️ Economy | [Sabatini and Riley Discuss US Strikes Against Cuba on LBC](./economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md) |
+| 12-28 10:02 | 🏛️ Economy | [FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes](./economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md) |
 | 12-28 10:02 | 🏛️ Economy | [US says it detected weapons in Cuba that could strike American cities within minutes](./economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md) |
 | 12-28 10:01 | 🏛️ Economy | [South Asia lacks regional integration as countries look beyond SAARC](./economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md) |
 | 12-28 10:01 | 🏛️ Economy | [Vanessa Frazier Urges World Leaders to Invest in Children Affected by Conflict](./economy/2026-12-28-vanessa-frazier-urges-world-leaders-to-invest-in-children-affect-888734.md) |
@@ -38,19 +42,15 @@ The FAA has issued an emergency order restricting U.S. aircraft from operating a
 | 12-28 06:34 | 🏛️ Economy | [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](./economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md) |
 | 12-28 06:16 | 🏢 Stocks | [Three Crypto Stocks to Watch This Week](./stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md) |
 | 12-28 06:16 | 🏛️ Economy | [Mount Fuji's volcanic risks draw renewed public awareness efforts](./economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md) |
-| 12-28 06:14 | 📈 Markets | [Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5](./markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md) |
-| 12-28 06:13 | 🏛️ Economy | [Late Pontiff's Private Diary Becomes Literary Hit](./economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md) |
-| 12-28 06:03 | 🪙 Crypto | [Bitcoin miners saw revenue fall in 2026 as hashprice dropped](./crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md) |
-| 12-28 05:57 | 🏛️ Economy | [Sheikh Hasina seen at India border ahead of planned return](./economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 40 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 41 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 16 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 14 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 56 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 59 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 24 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 2 | 2026-12-27 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
