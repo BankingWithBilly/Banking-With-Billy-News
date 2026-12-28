@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It](../ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md)
+<sub>2026-12-28 12:01 UTC</sub>
+
+The post says Hollywood appears to have begun making peace with artificial intelligence. It also says a growing number of voices are urging moviemakers to get on board with the technology or risk being left behind.
+
 ### [Ethan Mollick says boards and auditors will need AI agents](../ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md)
 <sub>2026-12-28 08:32 UTC</sub>
 

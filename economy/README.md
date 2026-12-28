@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event](../economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md)
+<sub>2026-12-28 12:02 UTC</sub>
+
+Governor UEDA made a speech titled “AI and Japan’s Economy” at the Meeting of Councillors of Keidanren (Japan Business Federation) on December 24, 2026.
+
 ### [Cuban President Says Forces Combat-Ready After U.S. Strike](../economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md)
 <sub>2026-12-28 11:28 UTC</sub>
 

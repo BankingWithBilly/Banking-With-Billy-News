@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T11:31:55.686Z",
+ "updatedAt": "2026-12-28T12:10:23.807Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event",
+   "category": "economy",
+   "filePath": "economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
+   "publishedAt": "2026-12-28T12:02:04.441Z",
+   "excerpt": "Governor UEDA made a speech titled “AI and Japan’s Economy” at the Meeting of Councillors of Keidanren (Japan Business Federation) on December 24, 2026."
+  },
+  {
+   "title": "Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
+   "publishedAt": "2026-12-28T12:02:03.984Z",
+   "excerpt": "Craig Shapiro said the Federal Reserve is tightening into a slowdown and that any policy backstop sits far below current market levels. He said the first panic is over but the final one remains ahead."
+  },
+  {
+   "title": "Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It",
+   "category": "ai",
+   "filePath": "ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
+   "publishedAt": "2026-12-28T12:01:12.740Z",
+   "excerpt": "The post says Hollywood appears to have begun making peace with artificial intelligence. It also says a growing number of voices are urging moviemakers to get on board with the technology or risk being left behind."
+  },
+  {
+   "title": "Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
+   "publishedAt": "2026-12-28T12:01:03.859Z",
+   "excerpt": "Rocket Lab shares rebounded 22.8% after FCC clearance and the closing of an approximately $8 billion Iridium acquisition. The deal adds a 66-satellite constellation, L-band spectrum rights, and 2.62 million subscribers."
+  },
   {
    "title": "Cuban President Says Forces Combat-Ready After U.S. Strike",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
    "publishedAt": "2026-12-27T23:26:52.025Z",
    "excerpt": "Noah Smith argues that practices once blamed for weakening Japanese firms may be better suited to the AI era than modern orthodoxy suggests. He cites hiring generalists, broad diversification, and lifetime employment."
-  },
-  {
-   "title": "Brian Shannon flags weekly video note on markets, Bitcoin and GLD",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-brian-shannon-flags-weekly-video-note-on-markets-bitcoin-and-gld-571917.md",
-   "publishedAt": "2026-12-27T23:26:50.983Z",
-   "excerpt": "Brian Shannon flagged a weekly video note covering stock market, Bitcoin and GLD analysis for the week ending Dec. 24. The note lists focus tickers including SPY, QQQ, IWM, SMH, XBI, MU, NVDA, ANF and TLT."
-  },
-  {
-   "title": "Serbia election key moment for student-backed protest movement",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md",
-   "publishedAt": "2026-12-27T23:15:51.112Z",
-   "excerpt": "Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial."
-  },
-  {
-   "title": "Futures point lower after Christmas break; chip bill and Iran tanker reports in focus",
-   "category": "markets",
-   "filePath": "markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-27-futures-point-lower-after-christmas-break-chip-bill-and-iran-tan-309246.md",
-   "publishedAt": "2026-12-27T23:14:51.928Z",
-   "excerpt": "Futures reopened after the Christmas break with modest declines, led by the Nasdaq, while traders also weighed Trump's stance on a chip export bill and reports of mines near the Strait of Hormuz."
-  },
-  {
-   "title": "Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs",
-   "category": "economy",
-   "filePath": "economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md",
-   "publishedAt": "2026-12-27T23:12:50.727Z",
-   "excerpt": "Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years."
   }
  ]
 }

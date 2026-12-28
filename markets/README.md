@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead](../markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md)
+<sub>2026-12-28 12:02 UTC</sub>
+
+Craig Shapiro said the Federal Reserve is tightening into a slowdown and that any policy backstop sits far below current market levels. He said the first panic is over but the final one remains ahead.
+
 ### [U.S. Equity Funds See Biggest Inflows in Five Weeks](../markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md)
 <sub>2026-12-28 10:16 UTC</sub>
 

@@ -1,8 +1,69 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T11:31:55.686Z",
+ "updatedAt": "2026-12-28T12:10:23.807Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587078179338850357",
+   "path": "economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
+   "title": "Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event",
+   "summary": "Governor UEDA made a speech titled “AI and Japan’s Economy” at the Meeting of Councillors of Keidanren (Japan Business Federation) on December 24, 2026.",
+   "desk": "economy",
+   "date": "2026-12-28T12:02:04.441Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/aL8V2LQ6Cu"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md"
+  },
+  {
+   "id": "1587078177421922427",
+   "path": "markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
+   "title": "Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead",
+   "summary": "Craig Shapiro said the Federal Reserve is tightening into a slowdown and that any policy backstop sits far below current market levels. He said the first panic is over but the final one remains ahead.",
+   "desk": "markets",
+   "date": "2026-12-28T12:02:03.984Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md"
+  },
+  {
+   "id": "1587077962489004285",
+   "path": "ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
+   "title": "Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It",
+   "summary": "The post says Hollywood appears to have begun making peace with artificial intelligence. It also says a growing number of voices are urging moviemakers to get on board with the technology or risk being left behind.",
+   "desk": "ai",
+   "date": "2026-12-28T12:01:12.740Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/aUHD1XHjAx"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md"
+  },
+  {
+   "id": "1587077925239259157",
+   "path": "stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
+   "title": "Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal",
+   "summary": "Rocket Lab shares rebounded 22.8% after FCC clearance and the closing of an approximately $8 billion Iridium acquisition. The deal adds a 66-satellite constellation, L-band spectrum rights, and 2.62 million subscribers.",
+   "desk": "stocks",
+   "date": "2026-12-28T12:01:03.859Z",
+   "tickers": [
+    "RKLB",
+    "SPRCX"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/47rIb6jOdC"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md"
+  },
   {
    "id": "1587069619334684705",
    "path": "economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",

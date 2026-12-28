@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal](../stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md)
+<sub>2026-12-28 12:01 UTC</sub>
+
+Rocket Lab shares rebounded 22.8% after FCC clearance and the closing of an approximately $8 billion Iridium acquisition. The deal adds a 66-satellite constellation, L-band spectrum rights, and 2.62 million subscribers.
+
 ### [Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion](../stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md)
 <sub>2026-12-28 11:02 UTC</sub>
 
