@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T06:07:21.540Z",
+ "updatedAt": "2026-12-29T08:09:15.089Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "African companies increase use of capital markets for financing",
+   "category": "markets",
+   "filePath": "markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
+   "publishedAt": "2026-12-29T08:04:15.445Z",
+   "excerpt": "African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital."
+  },
+  {
+   "title": "Theresa May advises Andy Burnham against rejoining EU",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
+   "publishedAt": "2026-12-29T08:01:15.381Z",
+   "excerpt": "Theresa May has advised Andy Burnham to stop thinking about rejoining the European Union, saying it is not an easy option. The comments were made in an interview with Mike Higgins for the winter issue of The World Today."
+  },
+  {
+   "title": "NEXTDC rejects board and asset-swap proposal involving rival CEOs",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
+   "publishedAt": "2026-12-29T07:34:15.194Z",
+   "excerpt": "Australian data center operator NEXTDC unanimously rejected a proposal that would have placed the CEOs of rivals Goodman and Digital Realty on its board and swapped shares for Digital Realty’s Australian and New Zealand data center assets."
+  },
+  {
+   "title": "India Tightens Crackdown on Fraudulent Digital Loan Apps",
+   "category": "banking",
+   "filePath": "banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
+   "publishedAt": "2026-12-29T07:31:15.363Z",
+   "excerpt": "Indian authorities are stepping up efforts to curb illegal digital lending platforms and protect borrowers from predatory digital loan practices, according to the post."
+  },
   {
    "title": "Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
    "publishedAt": "2026-12-28T06:41:02.627Z",
    "excerpt": "A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits."
-  },
-  {
-   "title": "Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md",
-   "publishedAt": "2026-12-28T06:34:02.551Z",
-   "excerpt": "Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is \"going back\" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh."
-  },
-  {
-   "title": "Three Crypto Stocks to Watch This Week",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-three-crypto-stocks-to-watch-this-week-913447.md",
-   "publishedAt": "2026-12-28T06:16:02.352Z",
-   "excerpt": "Circle (CRCL), Robinhood Crypto (HOOD), and Coinbase (COIN) are identified as crypto stocks to watch this week. Investors are tracking interest rate expectations, trading activity, and technical levels ahead of key U.S. economic releases."
-  },
-  {
-   "title": "Mount Fuji's volcanic risks draw renewed public awareness efforts",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md",
-   "publishedAt": "2026-12-28T06:16:02.136Z",
-   "excerpt": "Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant."
-  },
-  {
-   "title": "Willem Middelkoop: Argentina mining fact-finding mission starts Jan. 5",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
-   "publishedAt": "2026-12-28T06:14:01.360Z",
-   "excerpt": "Willem Middelkoop said a fact-finding mission to Argentina will begin Jan. 5, signaling continued investor focus on the country’s mining sector. He said his group has invested in Argentine mining for more than 15 years."
   }
  ]
 }

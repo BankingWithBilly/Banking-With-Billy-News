@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T06:07:21.540Z",
+ "updatedAt": "2026-12-29T08:09:15.089Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587380718697320600",
+   "path": "markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
+   "title": "African companies increase use of capital markets for financing",
+   "summary": "African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital.",
+   "desk": "markets",
+   "date": "2026-12-29T08:04:15.445Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ZZGp3OHfbV"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md"
+  },
+  {
+   "id": "1587379963454033992",
+   "path": "economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
+   "title": "Theresa May advises Andy Burnham against rejoining EU",
+   "summary": "Theresa May has advised Andy Burnham to stop thinking about rejoining the European Union, saying it is not an easy option. The comments were made in an interview with Mike Higgins for the winter issue of The World Today.",
+   "desk": "economy",
+   "date": "2026-12-29T08:01:15.381Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/PfnCA9cLWF"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md"
+  },
+  {
+   "id": "1587373167897215038",
+   "path": "stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
+   "title": "NEXTDC rejects board and asset-swap proposal involving rival CEOs",
+   "summary": "Australian data center operator NEXTDC unanimously rejected a proposal that would have placed the CEOs of rivals Goodman and Digital Realty on its board and swapped shares for Digital Realty’s Australian and New Zealand data center assets.",
+   "desk": "stocks",
+   "date": "2026-12-29T07:34:15.194Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md"
+  },
+  {
+   "id": "1587372413631594507",
+   "path": "banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
+   "title": "India Tightens Crackdown on Fraudulent Digital Loan Apps",
+   "summary": "Indian authorities are stepping up efforts to curb illegal digital lending platforms and protect borrowers from predatory digital loan practices, according to the post.",
+   "desk": "banking",
+   "date": "2026-12-29T07:31:15.363Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md"
+  },
   {
    "id": "1587350007412166666",
    "path": "markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-237 articles · last updated 2026-12-29 06:07 UTC
+241 articles · last updated 2026-12-29 08:09 UTC
 
 </div>
 
 ## Top story
-### [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](./markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md)
-Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz.
+### [African companies increase use of capital markets for financing](./markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md)
+African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 08:01 | 🏛️ Economy | [Theresa May advises Andy Burnham against rejoining EU](./economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md) |
+| 12-29 07:34 | 🏢 Stocks | [NEXTDC rejects board and asset-swap proposal involving rival CEOs](./stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md) |
+| 12-29 07:31 | 🏦 Banking | [India Tightens Crackdown on Fraudulent Digital Loan Apps](./banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md) |
+| 12-29 06:02 | 📈 Markets | [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](./markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md) |
 | 12-29 06:01 | 🏛️ Economy | [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](./economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md) |
 | 12-29 05:48 | 🏛️ Economy | [Cubans March With Díaz-Canel to Condemn US Strikes](./economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md) |
 | 12-29 03:58 | 🪙 Crypto | [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md) |
@@ -38,22 +42,18 @@ Iran’s foreign minister Abbas Araghchi called the US a “significant and urge
 | 12-28 22:20 | 📈 Markets | [S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes](./markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md) |
 | 12-28 22:02 | 🏛️ Economy | [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md) |
 | 12-28 22:01 | 🏛️ Economy | [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](./economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md) |
-| 12-28 21:45 | 🏢 Stocks | [Major 13F adjustments see large cuts and new buys](./stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md) |
-| 12-28 21:01 | 🏛️ Economy | [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md) |
-| 12-28 21:01 | 🏛️ Economy | [Cuban exile in Miami reacts to U.S. airstrikes in Havana](./economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md) |
-| 12-28 20:58 | 🏛️ Economy | [Podcast host questions Cuba's political transition options](./economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 50 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 26 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 51 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 27 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 20 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 98 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 99 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 31 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 14 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
 

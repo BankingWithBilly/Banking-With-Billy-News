@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [African companies increase use of capital markets for financing](../markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md)
+<sub>2026-12-29 08:04 UTC</sub>
+
+African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital.
+
 ### [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](../markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md)
 <sub>2026-12-29 06:02 UTC</sub>
 

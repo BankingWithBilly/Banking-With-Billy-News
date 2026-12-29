@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [India Tightens Crackdown on Fraudulent Digital Loan Apps](../banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md)
+<sub>2026-12-29 07:31 UTC</sub>
+
+Indian authorities are stepping up efforts to curb illegal digital lending platforms and protect borrowers from predatory digital loan practices, according to the post.
+
 ### [Maybank Singapore cyberattack reportedly affects 138 customers](../banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md)
 <sub>2026-12-28 05:54 UTC</sub>
 

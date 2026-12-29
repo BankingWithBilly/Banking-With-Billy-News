@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Theresa May advises Andy Burnham against rejoining EU](../economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md)
+<sub>2026-12-29 08:01 UTC</sub>
+
+Theresa May has advised Andy Burnham to stop thinking about rejoining the European Union, saying it is not an easy option. The comments were made in an interview with Mike Higgins for the winter issue of The World Today.
+
 ### [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](../economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md)
 <sub>2026-12-29 06:01 UTC</sub>
 

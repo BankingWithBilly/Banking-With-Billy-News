@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [NEXTDC rejects board and asset-swap proposal involving rival CEOs](../stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md)
+<sub>2026-12-29 07:34 UTC</sub>
+
+Australian data center operator NEXTDC unanimously rejected a proposal that would have placed the CEOs of rivals Goodman and Digital Realty on its board and swapped shares for Digital Realty’s Australian and New Zealand data center assets.
+
 ### [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](../stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md)
 <sub>2026-12-29 02:00 UTC</sub>
 
