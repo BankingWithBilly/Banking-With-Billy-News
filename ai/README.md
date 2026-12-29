@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Alex Jones alleges Google AI code theft and Anthropic scanner](../ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md)
+<sub>2026-12-29 17:56 UTC</sub>
+
+Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities.
+
 ### [Indian self-driving startup Minus Zero shuts down after five years](../ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md)
 <sub>2026-12-29 11:54 UTC</sub>
 

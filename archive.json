@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T16:10:25.128Z",
+ "updatedAt": "2026-12-29T18:09:21.323Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587531001096314891",
+   "path": "economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
+   "title": "Venezuela Fell In Line After Maduro Capture; Cuba May Resist",
+   "summary": "Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily.",
+   "desk": "economy",
+   "date": "2026-12-29T18:01:25.561Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LxnKYNGXu8"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md"
+  },
+  {
+   "id": "1587530983173922876",
+   "path": "economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
+   "title": "Mike Waltz Defends U.S. Military Action Against Cuba at U.N.",
+   "summary": "At a U.N. Security Council meeting on Tuesday, U.S. ambassador Mike Waltz defended U.S. military action against Cuba. Ian Ralby, president of Auxilium Worldwide, shared his thoughts in accompanying material.",
+   "desk": "economy",
+   "date": "2026-12-29T18:01:21.288Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ZC06nB0nro"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md"
+  },
+  {
+   "id": "1587529724794642463",
+   "path": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "title": "Alex Jones alleges Google AI code theft and Anthropic scanner",
+   "summary": "Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities.",
+   "desk": "ai",
+   "date": "2026-12-29T17:56:21.267Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md"
+  },
+  {
+   "id": "1587528970176307352",
+   "path": "stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
+   "title": "Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures",
+   "summary": "A federal judge has blocked the CFTC's approval of perpetual futures on individual U.S. stocks and ordered trading platforms to halt activity while the lawsuit continues.",
+   "desk": "stocks",
+   "date": "2026-12-29T17:53:21.352Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md"
+  },
   {
    "id": "1587501031959568649",
    "path": "economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",

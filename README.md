@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-249 articles · last updated 2026-12-29 16:10 UTC
+253 articles · last updated 2026-12-29 18:09 UTC
 
 </div>
 
 ## Top story
-### [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](./economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md)
-An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants.
+### [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](./economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md)
+Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 18:01 | 🏛️ Economy | [Mike Waltz Defends U.S. Military Action Against Cuba at U.N.](./economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md) |
+| 12-29 17:56 | 🤖 AI | [Alex Jones alleges Google AI code theft and Anthropic scanner](./ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md) |
+| 12-29 17:53 | 🏢 Stocks | [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](./stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md) |
+| 12-29 16:02 | 🏛️ Economy | [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](./economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md) |
 | 12-29 16:01 | 🏛️ Economy | [China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited](./economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md) |
 | 12-29 15:16 | 📈 Markets | [Kingdom Holding raises $2 billion by divesting shares in 12 companies](./markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md) |
 | 12-29 15:16 | ⚛️ Quantum Computing | [IonQ to join S&P MidCap 400 on January 4; shares up 15%](./quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md) |
@@ -38,23 +42,19 @@ An analyst told The World that early indications suggest Havana is working to mi
 | 12-29 02:12 | 🪙 Crypto | [Wendy O says investors miss key Bitcoin point, cites AI and quantum fears](./crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md) |
 | 12-29 02:01 | 🏛️ Economy | [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md) |
 | 12-29 02:01 | 🤖 AI | [Red light may treat more ailments, newer research suggests](./ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md) |
-| 12-29 02:00 | 🏢 Stocks | [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](./stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md) |
-| 12-29 01:43 | 🪙 Crypto | [Jimmy Song splits content by audience, warns on soft fork costs](./crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md) |
-| 12-29 00:03 | 🏛️ Economy | [US F-35s Strike Havana, Officials Cite Drone Threat](./economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md) |
-| 12-29 00:02 | 🏛️ Economy | [Glucksmann Urges France and Europe to Reject US Attack on Cuba](./economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 52 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 27 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🏢 [**Stocks**](./stocks/) | 28 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 102 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 33 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 104 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 34 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 4 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 14 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

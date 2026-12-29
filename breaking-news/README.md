@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](../stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md)
+<sub>2026-12-29 17:53 UTC</sub>
+
+A federal judge has blocked the CFTC's approval of perpetual futures on individual U.S. stocks and ordered trading platforms to halt activity while the lawsuit continues.
+
 ### [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](../markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md)
 <sub>2026-12-29 06:02 UTC</sub>
 

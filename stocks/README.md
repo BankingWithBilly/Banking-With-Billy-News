@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](../stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md)
+<sub>2026-12-29 17:53 UTC</sub>
+
+A federal judge has blocked the CFTC's approval of perpetual futures on individual U.S. stocks and ordered trading platforms to halt activity while the lawsuit continues.
+
 ### [NEXTDC rejects board and asset-swap proposal involving rival CEOs](../stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md)
 <sub>2026-12-29 07:34 UTC</sub>
 

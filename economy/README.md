@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](../economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md)
+<sub>2026-12-29 18:01 UTC</sub>
+
+Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily.
+
+### [Mike Waltz Defends U.S. Military Action Against Cuba at U.N.](../economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md)
+<sub>2026-12-29 18:01 UTC</sub>
+
+At a U.N. Security Council meeting on Tuesday, U.S. ambassador Mike Waltz defended U.S. military action against Cuba. Ian Ralby, president of Auxilium Worldwide, shared his thoughts in accompanying material.
+
 ### [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](../economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md)
 <sub>2026-12-29 16:02 UTC</sub>
 
@@ -491,16 +501,6 @@ Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights grou
 <sub>2026-12-27 21:00 UTC</sub>
 
 Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns.
-
-### [Goldman Sachs: rising price markups show pricing power, tariff cuts affect prices less](../economy/2026-12-27-goldman-sachs-rising-price-markups-show-pricing-power-tariff-cut-271831.md)
-<sub>2026-12-27 20:02 UTC</sub>
-
-Goldman Sachs said studies it cited show price markups have been increasing for years, pointing to firmer corporate pricing power and persistent inflation pressure. According to the same analysis, tariff cuts are transmitted to consumer prices at roughly one‑fourth the rate of tariff increases.
-
-### [Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal…](../economy/2026-12-26-prediction-markets-are-pricing-an-88-chance-of-another-federal-r-913755.md)
-<sub>2026-12-26 13:00 UTC</sub>
-
-Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.
 
 ---
 [← All desks](../README.md)

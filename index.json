@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T16:10:25.128Z",
+ "updatedAt": "2026-12-29T18:09:21.323Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Venezuela Fell In Line After Maduro Capture; Cuba May Resist",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
+   "publishedAt": "2026-12-29T18:01:25.561Z",
+   "excerpt": "Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily."
+  },
+  {
+   "title": "Mike Waltz Defends U.S. Military Action Against Cuba at U.N.",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
+   "publishedAt": "2026-12-29T18:01:21.288Z",
+   "excerpt": "At a U.N. Security Council meeting on Tuesday, U.S. ambassador Mike Waltz defended U.S. military action against Cuba. Ian Ralby, president of Auxilium Worldwide, shared his thoughts in accompanying material."
+  },
+  {
+   "title": "Alex Jones alleges Google AI code theft and Anthropic scanner",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "publishedAt": "2026-12-29T17:56:21.267Z",
+   "excerpt": "Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities."
+  },
+  {
+   "title": "Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
+   "publishedAt": "2026-12-29T17:53:21.352Z",
+   "excerpt": "A federal judge has blocked the CFTC's approval of perpetual futures on individual U.S. stocks and ordered trading platforms to halt activity while the lawsuit continues."
+  },
   {
    "title": "Analyst: Havana seeking to avoid escalation but not ready to deal with Washington",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-32-precision-guided-bombs-hit-cuba-rubio-talks-cuban-248097.md",
    "publishedAt": "2026-12-28T08:54:03.157Z",
    "excerpt": "President Trump told Fox News that 32 precision-guided bombs were dropped on Cuba from fighter jets, and Secretary of State Marco Rubio is speaking with Cuban leadership to contain the situation."
-  },
-  {
-   "title": "Bangladesh sends troops and armored vehicles as former PM vows return",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-sends-troops-and-armored-vehicles-as-former-pm-vows-r-954083.md",
-   "publishedAt": "2026-12-28T08:53:02.920Z",
-   "excerpt": "Bangladesh has deployed military forces and armored vehicles amid escalating violence, while former Prime Minister Sheikh Hasina pledges to return from exile despite a death sentence."
-  },
-  {
-   "title": "Trump says US launched precision strike against Cuba",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md",
-   "publishedAt": "2026-12-28T08:42:03.647Z",
-   "excerpt": "President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions."
-  },
-  {
-   "title": "Serbia elects student-backed chemistry professor Radomir Saicic as president",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md",
-   "publishedAt": "2026-12-28T08:41:02.106Z",
-   "excerpt": "Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power."
-  },
-  {
-   "title": "Ethan Mollick says boards and auditors will need AI agents",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
-   "publishedAt": "2026-12-28T08:32:03.093Z",
-   "excerpt": "Ethan Mollick said boards and independent auditors will eventually need AI agents with broad data access to meet legal duties, while currently boards keep a legal advantage by limiting their knowledge and relying on management."
   }
  ]
 }
