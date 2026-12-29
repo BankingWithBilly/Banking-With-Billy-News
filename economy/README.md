@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](../economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md)
+<sub>2026-12-29 12:00 UTC</sub>
+
+The Kremlin said US President Donald Trump did not inform Russian President Vladimir Putin in advance of the US strikes on Cuba.
+
 ### [Theresa May advises Andy Burnham against rejoining EU](../economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md)
 <sub>2026-12-29 08:01 UTC</sub>
 

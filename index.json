@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T08:09:15.089Z",
+ "updatedAt": "2026-12-29T12:14:24.065Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Kremlin says Trump did not tell Putin about US strikes on Cuba in advance",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
+   "publishedAt": "2026-12-29T12:00:21.699Z",
+   "excerpt": "The Kremlin said US President Donald Trump did not inform Russian President Vladimir Putin in advance of the US strikes on Cuba."
+  },
+  {
+   "title": "Indian self-driving startup Minus Zero shuts down after five years",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "publishedAt": "2026-12-29T11:54:16.368Z",
+   "excerpt": "Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve."
+  },
+  {
+   "title": "Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
+   "publishedAt": "2026-12-29T11:12:41.633Z",
+   "excerpt": "Broadcom's next-generation AI chip draws more than 3,000 watts, according to Frore Systems. Frore Systems worked with Broadcom to design a custom liquid cooling plate for it."
+  },
+  {
+   "title": "Robert Breedlove Reflects on Decades in Bitcoin and Money",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md",
+   "publishedAt": "2026-12-29T10:57:16.217Z",
+   "excerpt": "Robert Breedlove said he has spent about 10 years in Bitcoin and roughly 20 years in the money \"rabbit hole.\" The longtime Bitcoin advocate has previously argued the token could reach millions per coin in the 2030s."
+  },
   {
    "title": "African companies increase use of capital markets for financing",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
    "publishedAt": "2026-12-28T07:01:05.194Z",
    "excerpt": "The poster previewed shows on Strategy's 2026 plans, including a 32 Bitcoin sale and a de-peg, while distinguishing personal Bitcoin advice from potential company sales."
-  },
-  {
-   "title": "Violence in Sudan's Gedaref displaces thousands; polio campaign launched",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md",
-   "publishedAt": "2026-12-28T07:01:03.311Z",
-   "excerpt": "The post reported that escalating violence in Sudan’s Gedaref state has forced thousands to flee, and said the health ministry, with WHO and UNICEF support, began a second polio vaccination round targeting 6.6 million children."
-  },
-  {
-   "title": "Bitget's Reality Ranks Among Top Four Tokenized Equity Issuers",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitget-s-reality-ranks-among-top-four-tokenized-equity-issuers-790480.md",
-   "publishedAt": "2026-12-28T06:46:03.040Z",
-   "excerpt": "Reality recorded $219.44 million in market cap and 3,322 listings as of December 13, according to CoinGecko's 2026 report. Bitget also ranked second among CEXs for tokenized equity spot volume."
-  },
-  {
-   "title": "Ousted Bangladesh PM Hasina accuses Yunus of sowing division",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md",
-   "publishedAt": "2026-12-28T06:46:01.670Z",
-   "excerpt": "Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader Muhammad Yunus of sowing division. It was her first public appearance in more than two years."
-  },
-  {
-   "title": "Post says tending to microbiome may bring broad health benefits",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md",
-   "publishedAt": "2026-12-28T06:41:02.627Z",
-   "excerpt": "A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits."
   }
  ]
 }

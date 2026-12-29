@@ -2,6 +2,16 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Indian self-driving startup Minus Zero shuts down after five years](../ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md)
+<sub>2026-12-29 11:54 UTC</sub>
+
+Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve.
+
+### [Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says](../ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md)
+<sub>2026-12-29 11:12 UTC</sub>
+
+Broadcom's next-generation AI chip draws more than 3,000 watts, according to Frore Systems. Frore Systems worked with Broadcom to design a custom liquid cooling plate for it.
+
 ### [Red light may treat more ailments, newer research suggests](../ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md)
 <sub>2026-12-29 02:01 UTC</sub>
 

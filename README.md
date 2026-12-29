@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-241 articles · last updated 2026-12-29 08:09 UTC
+245 articles · last updated 2026-12-29 12:14 UTC
 
 </div>
 
 ## Top story
-### [African companies increase use of capital markets for financing](./markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md)
-African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital.
+### [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](./economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md)
+The Kremlin said US President Donald Trump did not inform Russian President Vladimir Putin in advance of the US strikes on Cuba.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 11:54 | 🤖 AI | [Indian self-driving startup Minus Zero shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
+| 12-29 11:12 | 🤖 AI | [Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says](./ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md) |
+| 12-29 10:57 | 🪙 Crypto | [Robert Breedlove Reflects on Decades in Bitcoin and Money](./crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md) |
+| 12-29 08:04 | 📈 Markets | [African companies increase use of capital markets for financing](./markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md) |
 | 12-29 08:01 | 🏛️ Economy | [Theresa May advises Andy Burnham against rejoining EU](./economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md) |
 | 12-29 07:34 | 🏢 Stocks | [NEXTDC rejects board and asset-swap proposal involving rival CEOs](./stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md) |
 | 12-29 07:31 | 🏦 Banking | [India Tightens Crackdown on Fraudulent Digital Loan Apps](./banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md) |
@@ -38,10 +42,6 @@ African companies are making greater use of capital markets to raise financing, 
 | 12-28 23:02 | 🏛️ Economy | [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md) |
 | 12-28 23:01 | 🤖 AI | [Elon Musk Claims AI Could Cause Deflation Through Abundance](./ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md) |
 | 12-28 22:58 | 🏢 Stocks | [SpaceX to give two shares per Trump Account, Bessent says](./stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md) |
-| 12-28 22:55 | 🏛️ Economy | [Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence](./economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md) |
-| 12-28 22:20 | 📈 Markets | [S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes](./markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md) |
-| 12-28 22:02 | 🏛️ Economy | [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md) |
-| 12-28 22:01 | 🏛️ Economy | [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](./economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md) |
 
 ## Desks
 
@@ -49,9 +49,9 @@ African companies are making greater use of capital markets to raise financing, 
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 51 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 27 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 20 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 99 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 31 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 100 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 33 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 14 | 2026-12-29 | High-priority developing stories and rapid market alerts. |

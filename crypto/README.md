@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Robert Breedlove Reflects on Decades in Bitcoin and Money](../crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md)
+<sub>2026-12-29 10:57 UTC</sub>
+
+Robert Breedlove said he has spent about 10 years in Bitcoin and roughly 20 years in the money "rabbit hole." The longtime Bitcoin advocate has previously argued the token could reach millions per coin in the 2030s.
+
 ### [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](../crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md)
 <sub>2026-12-29 03:58 UTC</sub>
 
