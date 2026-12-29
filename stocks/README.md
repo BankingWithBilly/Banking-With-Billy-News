@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](../stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md)
+<sub>2026-12-29 02:00 UTC</sub>
+
+CrowdStrike saw 91 times as many AI-assisted intrusions in November as in July, according to the Kobeissi Letter. Marc Benioff wants faster post-quantum encryption, and CRWD and CRM shares traded lower at 1:00 PM PT.
+
 ### [SpaceX to give two shares per Trump Account, Bessent says](../stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md)
 <sub>2026-12-28 22:58 UTC</sub>
 

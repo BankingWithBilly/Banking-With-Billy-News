@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Jimmy Song splits content by audience, warns on soft fork costs](../crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md)
+<sub>2026-12-29 01:43 UTC</sub>
+
+Jimmy Song said free posts cover research fraud and productivity, while paid posts focus on Bitcoin and Lightning. He also warned that a soft fork would create lasting support costs.
+
 ### [Attackers Drain About 220 Million VELO Tokens From 733 Wallets](../crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md)
 <sub>2026-12-28 19:45 UTC</sub>
 

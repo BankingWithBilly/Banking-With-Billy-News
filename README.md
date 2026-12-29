@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-224 articles · last updated 2026-12-29 00:09 UTC
+228 articles · last updated 2026-12-29 02:09 UTC
 
 </div>
 
 ## Top story
-### [US F-35s Strike Havana, Officials Cite Drone Threat](./economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md)
-Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore.
+### [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md)
+Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 02:01 | 🤖 AI | [Red light may treat more ailments, newer research suggests](./ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md) |
+| 12-29 02:00 | 🏢 Stocks | [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](./stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md) |
+| 12-29 01:43 | 🪙 Crypto | [Jimmy Song splits content by audience, warns on soft fork costs](./crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md) |
+| 12-29 00:03 | 🏛️ Economy | [US F-35s Strike Havana, Officials Cite Drone Threat](./economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md) |
 | 12-29 00:02 | 🏛️ Economy | [Glucksmann Urges France and Europe to Reject US Attack on Cuba](./economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md) |
 | 12-29 00:01 | 📈 Markets | [Wall Street buybacks reach record $1.2 trillion as buyers shift](./markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md) |
 | 12-28 23:02 | 🏛️ Economy | [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md) |
@@ -38,20 +42,16 @@ Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth sai
 | 12-28 20:05 | 🏢 Stocks | [Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis](./stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md) |
 | 12-28 20:00 | 🏛️ Economy | [Former military spokesman appointed national spokesman and head of public diplomacy](./economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md) |
 | 12-28 19:59 | 🏛️ Economy | [Cuban President Addresses Crowd Outside US Embassy in Havana](./economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md) |
-| 12-28 19:56 | 🏛️ Economy | [Jeffries Says House Democrats Will Advance Cuba War Powers Resolution](./economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md) |
-| 12-28 19:53 | 📈 Markets | [Interview with Bryan Roney postponed over legal developments](./markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md) |
-| 12-28 19:46 | 🤖 AI | [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](./ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md) |
-| 12-28 19:46 | 🏛️ Economy | [Trump justifies US strikes on Cuba, cites threat to America](./economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 49 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 25 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 92 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 30 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏢 [**Stocks**](./stocks/) | 26 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 18 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 93 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 31 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 13 | 2026-12-28 | High-priority developing stories and rapid market alerts. |

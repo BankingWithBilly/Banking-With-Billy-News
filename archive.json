@@ -1,8 +1,67 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T00:09:04.416Z",
+ "updatedAt": "2026-12-29T02:09:30.067Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587289365967671487",
+   "path": "economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
+   "title": "Taiwan industrial production rises 29.4% in November",
+   "summary": "Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post.",
+   "desk": "economy",
+   "date": "2026-12-29T02:01:15.257Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md"
+  },
+  {
+   "id": "1587289363396562966",
+   "path": "ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
+   "title": "Red light may treat more ailments, newer research suggests",
+   "summary": "Eye and skin experts have long used red light for age-related decline, and newer research suggests it could treat more ailments and diseases, including Alzheimer’s and ADHD.",
+   "desk": "ai",
+   "date": "2026-12-29T02:01:14.644Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/5TAFYLnUtX"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md"
+  },
+  {
+   "id": "1587289098882781318",
+   "path": "stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
+   "title": "CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions",
+   "summary": "CrowdStrike saw 91 times as many AI-assisted intrusions in November as in July, according to the Kobeissi Letter. Marc Benioff wants faster post-quantum encryption, and CRWD and CRM shares traded lower at 1:00 PM PT.",
+   "desk": "stocks",
+   "date": "2026-12-29T02:00:11.579Z",
+   "tickers": [
+    "CRWD",
+    "CRM"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/7vyQipO7Nc"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md"
+  },
+  {
+   "id": "1587284818201284750",
+   "path": "crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
+   "title": "Jimmy Song splits content by audience, warns on soft fork costs",
+   "summary": "Jimmy Song said free posts cover research fraud and productivity, while paid posts focus on Bitcoin and Lightning. He also warned that a soft fork would create lasting support costs.",
+   "desk": "crypto",
+   "date": "2026-12-29T01:43:10.985Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md"
+  },
   {
    "id": "1587259654902390785",
    "path": "economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",

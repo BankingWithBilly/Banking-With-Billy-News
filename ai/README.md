@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Red light may treat more ailments, newer research suggests](../ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md)
+<sub>2026-12-29 02:01 UTC</sub>
+
+Eye and skin experts have long used red light for age-related decline, and newer research suggests it could treat more ailments and diseases, including Alzheimer’s and ADHD.
+
 ### [Elon Musk Claims AI Could Cause Deflation Through Abundance](../ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md)
 <sub>2026-12-28 23:01 UTC</sub>
 

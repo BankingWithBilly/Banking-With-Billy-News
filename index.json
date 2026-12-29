@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T00:09:04.416Z",
+ "updatedAt": "2026-12-29T02:09:30.067Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Taiwan industrial production rises 29.4% in November",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
+   "publishedAt": "2026-12-29T02:01:15.257Z",
+   "excerpt": "Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post."
+  },
+  {
+   "title": "Red light may treat more ailments, newer research suggests",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
+   "publishedAt": "2026-12-29T02:01:14.644Z",
+   "excerpt": "Eye and skin experts have long used red light for age-related decline, and newer research suggests it could treat more ailments and diseases, including Alzheimer’s and ADHD."
+  },
+  {
+   "title": "CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
+   "publishedAt": "2026-12-29T02:00:11.579Z",
+   "excerpt": "CrowdStrike saw 91 times as many AI-assisted intrusions in November as in July, according to the Kobeissi Letter. Marc Benioff wants faster post-quantum encryption, and CRWD and CRM shares traded lower at 1:00 PM PT."
+  },
+  {
+   "title": "Jimmy Song splits content by audience, warns on soft fork costs",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
+   "publishedAt": "2026-12-29T01:43:10.985Z",
+   "excerpt": "Jimmy Song said free posts cover research fraud and productivity, while paid posts focus on Bitcoin and Lightning. He also warned that a soft fork would create lasting support costs."
+  },
   {
    "title": "US F-35s Strike Havana, Officials Cite Drone Threat",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
    "publishedAt": "2026-12-28T05:21:03.271Z",
    "excerpt": "The highest-earning associates in the market can now earn in the region of $700,000 a year including bonuses. High fees and competition to attract top performers are driving up pay in the sector."
-  },
-  {
-   "title": "State Department Faces Unprecedented Talent Exodus, Writers Say",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-state-department-faces-unprecedented-talent-exodus-writers-say-849653.md",
-   "publishedAt": "2026-12-28T05:19:01.775Z",
-   "excerpt": "Writers LindaT_G and Jennifer Davis say the U.S. Department of State has witnessed an unprecedented exodus of career talent over the past two years. They ask how policymakers can repair and reset the U.S. diplomatic corps."
-  },
-  {
-   "title": "Five AI supply chain IPOs in Hong Kong led by XTX Technology and Hefei Youibot Robotics",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-five-ai-supply-chain-ipos-in-hong-kong-led-by-xtx-technology-and-560431.md",
-   "publishedAt": "2026-12-28T05:03:02.205Z",
-   "excerpt": "Shenzhen memory chip provider XTX Technology and industrial robotics maker Hefei Youibot Robotics headline five AI supply chain IPOs raising in Hong Kong this week, according to Bloomberg."
-  },
-  {
-   "title": "NVDA aims to surpass Apple's record stock buyback run",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-nvda-aims-to-surpass-apple-s-record-stock-buyback-run-070320.md",
-   "publishedAt": "2026-12-28T05:03:01.204Z",
-   "excerpt": "NVIDIA has authorized approximately $227 billion in share repurchases and plans to deploy the full amount over five quarters, averaging about $45.4 billion per quarter. This pace is nearly twice Apple’s record quarterly buyback of $25 billion."
-  },
-  {
-   "title": "Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md",
-   "publishedAt": "2026-12-28T05:01:06.126Z",
-   "excerpt": "Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in the country's western zone ahead of Hasina's planned return, according to local media reports."
   }
  ]
 }

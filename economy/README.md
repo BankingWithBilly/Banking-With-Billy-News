@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Taiwan industrial production rises 29.4% in November](../economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md)
+<sub>2026-12-29 02:01 UTC</sub>
+
+Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post.
+
 ### [US F-35s Strike Havana, Officials Cite Drone Threat](../economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md)
 <sub>2026-12-29 00:03 UTC</sub>
 
