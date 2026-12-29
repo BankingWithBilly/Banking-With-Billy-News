@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Hedgeye's McCullough says U.S. dollar peak calls are premature](../markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md)
+<sub>2026-12-29 19:57 UTC</sub>
+
+Keith McCullough of Hedgeye said calls that the U.S. dollar has peaked are premature. He maintains a defensive stance with a lower Bitcoin target and an ongoing crypto sell call.
+
 ### [Kingdom Holding raises $2 billion by divesting shares in 12 companies](../markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md)
 <sub>2026-12-29 15:16 UTC</sub>
 

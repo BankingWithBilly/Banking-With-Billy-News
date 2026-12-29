@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-253 articles · last updated 2026-12-29 18:09 UTC
+257 articles · last updated 2026-12-29 20:08 UTC
 
 </div>
 
 ## Top story
-### [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](./economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md)
-Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily.
+### [Nigeria electoral commission determined to press on with elections](./economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md)
+A post says that before 2023, administrative problems and fear of violence usually forced elections to be postponed in Nigeria, and that this time the electoral commission is determined to press on.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 20:01 | 🏛️ Economy | [Colombia Surrogacy Industry Draws Lawmaker Questions](./economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md) |
+| 12-29 20:00 | 🏛️ Economy | [US faces criticism at UN over Cuba strikes; Russia, China denounce](./economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md) |
+| 12-29 19:57 | 📈 Markets | [Hedgeye's McCullough says U.S. dollar peak calls are premature](./markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md) |
+| 12-29 18:01 | 🏛️ Economy | [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](./economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md) |
 | 12-29 18:01 | 🏛️ Economy | [Mike Waltz Defends U.S. Military Action Against Cuba at U.N.](./economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md) |
 | 12-29 17:56 | 🤖 AI | [Alex Jones alleges Google AI code theft and Anthropic scanner](./ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md) |
 | 12-29 17:53 | 🏢 Stocks | [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](./stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md) |
@@ -38,19 +42,15 @@ Venezuela's interim government quickly fell in line with Washington after Nicol�
 | 12-29 03:58 | 🪙 Crypto | [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md) |
 | 12-29 03:50 | 🏛️ Economy | [Democrats pledge to curb Trump's war powers if they gain Congress](./economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md) |
 | 12-29 03:50 | 🏛️ Economy | [South Korea growth fund approves 34.7 trillion won in strategic sector financing](./economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md) |
-| 12-29 03:45 | 🏛️ Economy | [Cuba's Leader Vows No Surrender After Trump Threat](./economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md) |
-| 12-29 02:12 | 🪙 Crypto | [Wendy O says investors miss key Bitcoin point, cites AI and quantum fears](./crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md) |
-| 12-29 02:01 | 🏛️ Economy | [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md) |
-| 12-29 02:01 | 🤖 AI | [Red light may treat more ailments, newer research suggests](./ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 52 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 53 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 28 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 104 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 107 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 34 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 4 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

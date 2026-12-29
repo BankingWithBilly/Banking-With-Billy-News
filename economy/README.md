@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Nigeria electoral commission determined to press on with elections](../economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md)
+<sub>2026-12-29 20:01 UTC</sub>
+
+A post says that before 2023, administrative problems and fear of violence usually forced elections to be postponed in Nigeria, and that this time the electoral commission is determined to press on.
+
+### [Colombia Surrogacy Industry Draws Lawmaker Questions](../economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md)
+<sub>2026-12-29 20:01 UTC</sub>
+
+Colombia has become one of the world’s main destinations for international commercial surrogacy. Lawmakers are raising questions about the industry.
+
+### [US faces criticism at UN over Cuba strikes; Russia, China denounce](../economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md)
+<sub>2026-12-29 20:00 UTC</sub>
+
+The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with Russia and China denouncing Washington's Cuba strikes while the US envoy defended the bombing.
+
 ### [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](../economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md)
 <sub>2026-12-29 18:01 UTC</sub>
 
@@ -486,21 +501,6 @@ Surveillance footage from American Dream Mall in East Rutherford, New Jersey, sh
 <sub>2026-12-27 21:00 UTC</sub>
 
 Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.
-
-### [15-Year-Olds in 35 Rich Countries Read Like 14-Year-Olds From a Decade Ago](../economy/2026-12-27-15-year-olds-in-35-rich-countries-read-like-14-year-olds-from-a-535091.md)
-<sub>2026-12-27 21:00 UTC</sub>
-
-In 35 rich countries, a typical 15-year-old now reads no better than a 14-year-old did a decade ago, according to the source post. The post calls the trend a slow-motion disaster and says it explains what must be done to stop it.
-
-### [Florida Gov. Ron DeSantis backed CAIR domestic terrorist designation](../economy/2026-12-27-florida-gov-ron-desantis-backed-cair-domestic-terrorist-designat-334154.md)
-<sub>2026-12-27 21:00 UTC</sub>
-
-Florida Gov. Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation. CAIR has challenged the move in court and suspended its Florida operations, according to the post.
-
-### [Trump says he will ban US-to-Somalia remittances via executive order](../economy/2026-12-27-trump-says-he-will-ban-us-to-somalia-remittances-via-executive-o-973975.md)
-<sub>2026-12-27 21:00 UTC</sub>
-
-Trump said on Truth Social that he will ban remittances from the US to Somalia through an upcoming executive order, citing alleged welfare fraud and national security concerns.
 
 ---
 [← All desks](../README.md)
