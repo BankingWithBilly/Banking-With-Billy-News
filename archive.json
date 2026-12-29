@@ -1,8 +1,47 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T23:12:19.929Z",
+ "updatedAt": "2026-12-29T00:09:04.416Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587259654902390785",
+   "path": "economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
+   "title": "US F-35s Strike Havana, Officials Cite Drone Threat",
+   "summary": "Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore.",
+   "desk": "economy",
+   "date": "2026-12-29T00:03:11.587Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md"
+  },
+  {
+   "id": "1587259402019278997",
+   "path": "economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
+   "title": "Glucksmann Urges France and Europe to Reject US Attack on Cuba",
+   "summary": "French presidential candidate Raphael Glucksmann said the US attack on Cuba proves Europe cannot rely on Washington for security and accused Trump of trampling on international law.",
+   "desk": "economy",
+   "date": "2026-12-29T00:02:11.295Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md"
+  },
+  {
+   "id": "1587259173974970370",
+   "path": "markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
+   "title": "Wall Street buybacks reach record $1.2 trillion as buyers shift",
+   "summary": "Wall Street buybacks hit a record $1.2 trillion, with the mix of buyers changing. Buybacks by AI beneficiaries surged while hyperscalers cut theirs sharply, according to FT charts using Deutsche Bank data.",
+   "desk": "markets",
+   "date": "2026-12-29T00:01:16.925Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md"
+  },
   {
    "id": "1587244295373594706",
    "path": "economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
@@ -56,6 +95,19 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md"
+  },
+  {
+   "id": "1587233724955754516",
+   "path": "markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
+   "title": "S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes",
+   "summary": "S&P Dow Jones Indices said Flex will join the S&P 500 and IonQ will join the S&P MidCap 400. Axiom Solutions will replace Aptiv in the S&P 500 effective January 4, 2027, while Aveanna Healthcare will replace Centerspace in the S&P SmallCap 600.",
+   "desk": "markets",
+   "date": "2026-12-28T22:20:09.406Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md"
   },
   {
    "id": "1587229196483043529",

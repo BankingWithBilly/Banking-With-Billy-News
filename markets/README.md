@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Wall Street buybacks reach record $1.2 trillion as buyers shift](../markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md)
+<sub>2026-12-29 00:01 UTC</sub>
+
+Wall Street buybacks hit a record $1.2 trillion, with the mix of buyers changing. Buybacks by AI beneficiaries surged while hyperscalers cut theirs sharply, according to FT charts using Deutsche Bank data.
+
+### [S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes](../markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md)
+<sub>2026-12-28 22:20 UTC</sub>
+
+S&P Dow Jones Indices said Flex will join the S&P 500 and IonQ will join the S&P MidCap 400. Axiom Solutions will replace Aptiv in the S&P 500 effective January 4, 2027, while Aveanna Healthcare will replace Centerspace in the S&P SmallCap 600.
+
 ### [Interview with Bryan Roney postponed over legal developments](../markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md)
 <sub>2026-12-28 19:53 UTC</sub>
 

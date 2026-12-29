@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [US F-35s Strike Havana, Officials Cite Drone Threat](../economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md)
+<sub>2026-12-29 00:03 UTC</sub>
+
+Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore.
+
+### [Glucksmann Urges France and Europe to Reject US Attack on Cuba](../economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md)
+<sub>2026-12-29 00:02 UTC</sub>
+
+French presidential candidate Raphael Glucksmann said the US attack on Cuba proves Europe cannot rely on Washington for security and accused Trump of trampling on international law.
+
 ### [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](../economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md)
 <sub>2026-12-28 23:02 UTC</sub>
 

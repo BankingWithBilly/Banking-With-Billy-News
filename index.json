@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-28T23:12:19.929Z",
+ "updatedAt": "2026-12-29T00:09:04.416Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "US F-35s Strike Havana, Officials Cite Drone Threat",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
+   "publishedAt": "2026-12-29T00:03:11.587Z",
+   "excerpt": "Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore."
+  },
+  {
+   "title": "Glucksmann Urges France and Europe to Reject US Attack on Cuba",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
+   "publishedAt": "2026-12-29T00:02:11.295Z",
+   "excerpt": "French presidential candidate Raphael Glucksmann said the US attack on Cuba proves Europe cannot rely on Washington for security and accused Trump of trampling on international law."
+  },
+  {
+   "title": "Wall Street buybacks reach record $1.2 trillion as buyers shift",
+   "category": "markets",
+   "filePath": "markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
+   "publishedAt": "2026-12-29T00:01:16.925Z",
+   "excerpt": "Wall Street buybacks hit a record $1.2 trillion, with the mix of buyers changing. Buybacks by AI beneficiaries surged while hyperscalers cut theirs sharply, according to FT charts using Deutsche Bank data."
+  },
   {
    "title": "Declassified document shows Blair media guidance linking Islamic terrorism to Israel",
    "category": "economy",
@@ -36,6 +60,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
    "publishedAt": "2026-12-28T22:55:10.614Z",
    "excerpt": "Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture."
+  },
+  {
+   "title": "S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes",
+   "category": "markets",
+   "filePath": "markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
+   "publishedAt": "2026-12-28T22:20:09.406Z",
+   "excerpt": "S&P Dow Jones Indices said Flex will join the S&P 500 and IonQ will join the S&P MidCap 400. Axiom Solutions will replace Aptiv in the S&P 500 effective January 4, 2027, while Aveanna Healthcare will replace Centerspace in the S&P SmallCap 600."
   },
   {
    "title": "US strikes military facility and naval shipyard in Havana port",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md",
    "publishedAt": "2026-12-28T05:01:06.126Z",
    "excerpt": "Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in the country's western zone ahead of Hasina's planned return, according to local media reports."
-  },
-  {
-   "title": "Jason Pizzino warns Bitcoin could face multi-year bear market",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-jason-pizzino-warns-bitcoin-could-face-multi-year-bear-market-504572.md",
-   "publishedAt": "2026-12-28T04:07:00.488Z",
-   "excerpt": "Jason Pizzino says Bitcoin could face a multi-year bear market as an 18-year cycle nears its end. He links the risk to broader market weakness after the Nasdaq and S&P 500 logged their worst November since 2008."
-  },
-  {
-   "title": "BTC liquidations reach $94.67 million, ETH follows with $47.96 million",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-btc-liquidations-reach-94-67-million-eth-follows-with-47-96-mill-951061.md",
-   "publishedAt": "2026-12-28T04:02:00.351Z",
-   "excerpt": "Bitcoin recorded $94.67 million in liquidations over 24 hours, with longs making up 60.6 percent. Ethereum followed with $47.96 million in liquidations, 63.5 percent of which were long positions."
-  },
-  {
-   "title": "SK hynix, Samsung shares fall after Trump chip export bill comment",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-sk-hynix-samsung-shares-fall-after-trump-chip-export-bill-commen-124336.md",
-   "publishedAt": "2026-12-28T04:01:05.007Z",
-   "excerpt": "SK hynix shares fell 3.1% and Samsung Electronics dropped 2% in late morning trading in Seoul on Monday after Trump said he would let the US chip export bill move forward without his signature."
-  },
-  {
-   "title": "Chinese e-retailer Shein spent years exploring stock markets, its valuation has collapsed",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-chinese-e-retailer-shein-spent-years-exploring-stock-markets-its-638540.md",
-   "publishedAt": "2026-12-28T04:01:02.107Z",
-   "excerpt": "Shein, a Chinese e-retailer, has spent years sounding out various potential stock market listings. Its valuation has collapsed."
   }
  ]
 }

@@ -1,25 +1,29 @@
 <div align="center">
 
 # Banking With Billy News
-**Markets, money, technology and the world — updated every hour.**
+**Markets, money, technology and the world — updated every two hours.**
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-220 articles · last updated 2026-12-28 23:12 UTC
+224 articles · last updated 2026-12-29 00:09 UTC
 
 </div>
 
 ## Top story
-### [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md)
-A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon.
+### [US F-35s Strike Havana, Officials Cite Drone Threat](./economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md)
+Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 00:02 | 🏛️ Economy | [Glucksmann Urges France and Europe to Reject US Attack on Cuba](./economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md) |
+| 12-29 00:01 | 📈 Markets | [Wall Street buybacks reach record $1.2 trillion as buyers shift](./markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md) |
+| 12-28 23:02 | 🏛️ Economy | [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md) |
 | 12-28 23:01 | 🤖 AI | [Elon Musk Claims AI Could Cause Deflation Through Abundance](./ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md) |
 | 12-28 22:58 | 🏢 Stocks | [SpaceX to give two shares per Trump Account, Bessent says](./stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md) |
 | 12-28 22:55 | 🏛️ Economy | [Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence](./economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md) |
+| 12-28 22:20 | 📈 Markets | [S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes](./markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md) |
 | 12-28 22:02 | 🏛️ Economy | [US strikes military facility and naval shipyard in Havana port](./economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md) |
 | 12-28 22:01 | 🏛️ Economy | [Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace](./economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md) |
 | 12-28 21:45 | 🏢 Stocks | [Major 13F adjustments see large cuts and new buys](./stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md) |
@@ -38,19 +42,15 @@ A declassified document shows that Tony Blair’s government prepared media guid
 | 12-28 19:53 | 📈 Markets | [Interview with Bryan Roney postponed over legal developments](./markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md) |
 | 12-28 19:46 | 🤖 AI | [OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner](./ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md) |
 | 12-28 19:46 | 🏛️ Economy | [Trump justifies US strikes on Cuba, cites threat to America](./economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md) |
-| 12-28 19:46 | 🏛️ Economy | [US says it attacked Cuba after months of pressure](./economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md) |
-| 12-28 19:45 | 🪙 Crypto | [Attackers Drain About 220 Million VELO Tokens From 733 Wallets](./crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md) |
-| 12-28 18:57 | 🪙 Crypto | [Crypto commentator Ivan Liljeqvist calls market "so boring"](./crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md) |
-| 12-28 18:54 | 🏛️ Economy | [Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard](./economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 47 | 2026-12-28 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 49 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 25 | 2026-12-28 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 17 | 2026-12-28 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 90 | 2026-12-28 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 92 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 30 | 2026-12-28 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
