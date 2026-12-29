@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](../crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md)
+<sub>2026-12-29 03:58 UTC</sub>
+
+A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.
+
 ### [Jimmy Song splits content by audience, warns on soft fork costs](../crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md)
 <sub>2026-12-29 01:43 UTC</sub>
 

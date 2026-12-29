@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Democrats pledge to curb Trump's war powers if they gain Congress](../economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md)
+<sub>2026-12-29 03:50 UTC</sub>
+
+Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba.
+
+### [South Korea growth fund approves 34.7 trillion won in strategic sector financing](../economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md)
+<sub>2026-12-29 03:50 UTC</sub>
+
+South Korea said its public-private growth fund approved 34.7 trillion won ($25.9 billion) in financing this year for chips, AI, biotech and other strategic sectors, exceeding its 30 trillion won target.
+
+### [Cuba's Leader Vows No Surrender After Trump Threat](../economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md)
+<sub>2026-12-29 03:45 UTC</sub>
+
+Cuba's communist leader vowed no surrender amid prospects of more US attacks on Tuesday. The vow followed President Donald Trump's threat to "go all the way" after an initial strike to topple the Havana government.
+
 ### [Taiwan industrial production rises 29.4% in November](../economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md)
 <sub>2026-12-29 02:01 UTC</sub>
 

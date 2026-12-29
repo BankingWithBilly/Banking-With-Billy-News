@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-228 articles · last updated 2026-12-29 02:09 UTC
+232 articles · last updated 2026-12-29 04:11 UTC
 
 </div>
 
 ## Top story
-### [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md)
-Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post.
+### [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md)
+A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 03:50 | 🏛️ Economy | [Democrats pledge to curb Trump's war powers if they gain Congress](./economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md) |
+| 12-29 03:50 | 🏛️ Economy | [South Korea growth fund approves 34.7 trillion won in strategic sector financing](./economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md) |
+| 12-29 03:45 | 🏛️ Economy | [Cuba's Leader Vows No Surrender After Trump Threat](./economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md) |
+| 12-29 02:01 | 🏛️ Economy | [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md) |
 | 12-29 02:01 | 🤖 AI | [Red light may treat more ailments, newer research suggests](./ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md) |
 | 12-29 02:00 | 🏢 Stocks | [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](./stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md) |
 | 12-29 01:43 | 🪙 Crypto | [Jimmy Song splits content by audience, warns on soft fork costs](./crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md) |
@@ -38,10 +42,6 @@ Taiwan's industrial production grew 29.4% year-on-year in November, the largest 
 | 12-28 20:40 | 🏢 Stocks | [Stocks mixed late as traders watch Cuba and China chip response](./stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md) |
 | 12-28 20:16 | 🤖 AI | [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md) |
 | 12-28 20:16 | 🏛️ Economy | [Cuban UN ambassador denies attack plans and US talks](./economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md) |
-| 12-28 20:14 | 🏢 Stocks | [William Blair names 12 large-cap picks for 2027, including Alphabet and Amazon](./stocks/2026-12-28-william-blair-names-12-large-cap-picks-for-2027-including-alphab-318049.md) |
-| 12-28 20:05 | 🏢 Stocks | [Steve Eisman Sells Nvidia Stake, Citing Doubts About Investment Thesis](./stocks/2026-12-28-steve-eisman-sells-nvidia-stake-citing-doubts-about-investment-t-108108.md) |
-| 12-28 20:00 | 🏛️ Economy | [Former military spokesman appointed national spokesman and head of public diplomacy](./economy/2026-12-28-former-military-spokesman-appointed-national-spokesman-and-head-250049.md) |
-| 12-28 19:59 | 🏛️ Economy | [Cuban President Addresses Crowd Outside US Embassy in Havana](./economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md) |
 
 ## Desks
 
@@ -49,8 +49,8 @@ Taiwan's industrial production grew 29.4% year-on-year in November, the largest 
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 49 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 26 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 18 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 93 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 19 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 96 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 31 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

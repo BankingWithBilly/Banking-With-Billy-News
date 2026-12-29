@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T02:09:30.067Z",
+ "updatedAt": "2026-12-29T04:11:19.205Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
+   "publishedAt": "2026-12-29T03:58:11.565Z",
+   "excerpt": "A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027."
+  },
+  {
+   "title": "Democrats pledge to curb Trump's war powers if they gain Congress",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
+   "publishedAt": "2026-12-29T03:50:12.654Z",
+   "excerpt": "Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba."
+  },
+  {
+   "title": "South Korea growth fund approves 34.7 trillion won in strategic sector financing",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
+   "publishedAt": "2026-12-29T03:50:12.013Z",
+   "excerpt": "South Korea said its public-private growth fund approved 34.7 trillion won ($25.9 billion) in financing this year for chips, AI, biotech and other strategic sectors, exceeding its 30 trillion won target."
+  },
+  {
+   "title": "Cuba's Leader Vows No Surrender After Trump Threat",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
+   "publishedAt": "2026-12-29T03:45:11.558Z",
+   "excerpt": "Cuba's communist leader vowed no surrender amid prospects of more US attacks on Tuesday. The vow followed President Donald Trump's threat to \"go all the way\" after an initial strike to topple the Havana government."
+  },
   {
    "title": "Taiwan industrial production rises 29.4% in November",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
    "publishedAt": "2026-12-28T05:51:01.412Z",
    "excerpt": "Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI."
-  },
-  {
-   "title": "Russian drone strikes Kyiv building, killing at least one, mayor says",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md",
-   "publishedAt": "2026-12-28T05:31:01.723Z",
-   "excerpt": "A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired."
-  },
-  {
-   "title": "US group urges Hasina's arrest, says Indian help would breach Bangladesh sovereignty",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-group-urges-hasina-s-arrest-says-indian-help-would-breach-ban-773174.md",
-   "publishedAt": "2026-12-28T05:24:01.825Z",
-   "excerpt": "A US‑based diaspora group linked to Bangladesh’s NCP has called for the immediate arrest of Sheikh Hasina if she returns, warning that any Indian assistance in bringing her to the border would violate Bangladesh’s sovereignty."
-  },
-  {
-   "title": "CoinDCX CEO Sumit Gupta Remembers Ratan Tata's Legacy",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-coindcx-ceo-sumit-gupta-remembers-ratan-tata-s-legacy-351071.md",
-   "publishedAt": "2026-12-28T05:22:02.118Z",
-   "excerpt": "CoinDCX CEO Sumit Gupta said Ratan Tata shaped modern India Inc and left a lasting legacy beyond a business empire."
-  },
-  {
-   "title": "Highest-earning associates can earn about $700,000 a year with bonuses",
-   "category": "banking",
-   "filePath": "banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-highest-earning-associates-can-earn-about-700-000-a-year-with-bo-278825.md",
-   "publishedAt": "2026-12-28T05:21:03.271Z",
-   "excerpt": "The highest-earning associates in the market can now earn in the region of $700,000 a year including bonuses. High fees and competition to attract top performers are driving up pay in the sector."
   }
  ]
 }

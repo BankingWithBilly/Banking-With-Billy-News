@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T02:09:30.067Z",
+ "updatedAt": "2026-12-29T04:11:19.205Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587318794496254073",
+   "path": "crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
+   "title": "Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining",
+   "summary": "A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.",
+   "desk": "crypto",
+   "date": "2026-12-29T03:58:11.565Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md"
+  },
+  {
+   "id": "1587316785798053898",
+   "path": "economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
+   "title": "Democrats pledge to curb Trump's war powers if they gain Congress",
+   "summary": "Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba.",
+   "desk": "economy",
+   "date": "2026-12-29T03:50:12.654Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/BN6jiXuK5N"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md"
+  },
+  {
+   "id": "1587316783109505034",
+   "path": "economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
+   "title": "South Korea growth fund approves 34.7 trillion won in strategic sector financing",
+   "summary": "South Korea said its public-private growth fund approved 34.7 trillion won ($25.9 billion) in financing this year for chips, AI, biotech and other strategic sectors, exceeding its 30 trillion won target.",
+   "desk": "economy",
+   "date": "2026-12-29T03:50:12.013Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md"
+  },
+  {
+   "id": "1587315522909905040",
+   "path": "economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
+   "title": "Cuba's Leader Vows No Surrender After Trump Threat",
+   "summary": "Cuba's communist leader vowed no surrender amid prospects of more US attacks on Tuesday. The vow followed President Donald Trump's threat to \"go all the way\" after an initial strike to topple the Havana government.",
+   "desk": "economy",
+   "date": "2026-12-29T03:45:11.558Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/zFvW5UD5xX"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md"
+  },
   {
    "id": "1587289365967671487",
    "path": "economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
