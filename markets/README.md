@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Kingdom Holding raises $2 billion by divesting shares in 12 companies](../markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md)
+<sub>2026-12-29 15:16 UTC</sub>
+
+Kingdom Holding, associated with Saudi Prince Alwaleed bin Talal, raised $2 billion by divesting some shares in 12 companies, including Citigroup and Alibaba, according to a stock exchange statement. The statement said the proceeds will fund new investments and may also be used to pay down debt.
+
 ### [African companies increase use of capital markets for financing](../markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md)
 <sub>2026-12-29 08:04 UTC</sub>
 

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T12:14:24.065Z",
+ "updatedAt": "2026-12-29T16:10:25.128Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Analyst: Havana seeking to avoid escalation but not ready to deal with Washington",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
+   "publishedAt": "2026-12-29T16:02:20.362Z",
+   "excerpt": "An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants."
+  },
+  {
+   "title": "China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
+   "publishedAt": "2026-12-29T16:01:26.315Z",
+   "excerpt": "Expert ZongyuanZoe Liu writes that China has strongly condemned the Trump administration’s attack on Cuba, though stern words are likely the full extent of Beijing’s reaction. She argues that U.S. military actions abroad reinforce Chinese views on self-reliance and global volatility."
+  },
+  {
+   "title": "Kingdom Holding raises $2 billion by divesting shares in 12 companies",
+   "category": "markets",
+   "filePath": "markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
+   "publishedAt": "2026-12-29T15:16:22.290Z",
+   "excerpt": "Kingdom Holding, associated with Saudi Prince Alwaleed bin Talal, raised $2 billion by divesting some shares in 12 companies, including Citigroup and Alibaba, according to a stock exchange statement. The statement said the proceeds will fund new investments and may also be used to pay down debt."
+  },
+  {
+   "title": "IonQ to join S&P MidCap 400 on January 4; shares up 15%",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "publishedAt": "2026-12-29T15:16:21.507Z",
+   "excerpt": "IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose."
+  },
   {
    "title": "Kremlin says Trump did not tell Putin about US strikes on Cuba in advance",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
    "publishedAt": "2026-12-28T08:32:03.093Z",
    "excerpt": "Ethan Mollick said boards and independent auditors will eventually need AI agents with broad data access to meet legal duties, while currently boards keep a legal advantage by limiting their knowledge and relying on management."
-  },
-  {
-   "title": "Demonstrators March in Mexico City in Solidarity With Cuba",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md",
-   "publishedAt": "2026-12-28T08:31:03.412Z",
-   "excerpt": "Demonstrators marched through Mexico City in solidarity with Cuba before the US launched strikes on the island."
-  },
-  {
-   "title": "Yen nears July low that triggered US-Japan intervention",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-yen-nears-july-low-that-triggered-us-japan-intervention-992697.md",
-   "publishedAt": "2026-12-28T07:03:01.662Z",
-   "excerpt": "The yen has fallen to 162.57 per US dollar, less than 1% away from July's low of 164, when the US and Japan intervened with $96 billion. Japan has spent $170 billion defending the yen this year, and the currency remains down 3%."
-  },
-  {
-   "title": "Chatham House experts outline 2027 flashpoints across regions",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md",
-   "publishedAt": "2026-12-28T07:01:06.700Z",
-   "excerpt": "Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges."
-  },
-  {
-   "title": "Strategy 2026 Shows to Cover 32 Bitcoin Sale and De-Peg",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-strategy-2026-shows-to-cover-32-bitcoin-sale-and-de-peg-917240.md",
-   "publishedAt": "2026-12-28T07:01:05.194Z",
-   "excerpt": "The poster previewed shows on Strategy's 2026 plans, including a 32 Bitcoin sale and a de-peg, while distinguishing personal Bitcoin advice from potential company sales."
   }
  ]
 }

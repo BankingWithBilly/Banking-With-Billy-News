@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](../economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md)
+<sub>2026-12-29 16:02 UTC</sub>
+
+An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants.
+
+### [China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited](../economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md)
+<sub>2026-12-29 16:01 UTC</sub>
+
+Expert ZongyuanZoe Liu writes that China has strongly condemned the Trump administration’s attack on Cuba, though stern words are likely the full extent of Beijing’s reaction. She argues that U.S. military actions abroad reinforce Chinese views on self-reliance and global volatility.
+
 ### [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](../economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md)
 <sub>2026-12-29 12:00 UTC</sub>
 
@@ -491,16 +501,6 @@ Goldman Sachs said studies it cited show price markups have been increasing for 
 <sub>2026-12-26 13:00 UTC</sub>
 
 Prediction markets are pricing an 88% chance of another Federal Reserve rate hike, signaling tighter conditions into 2027. Mario Nawfal says that would make for a difficult start to the year for President Donald Trump.
-
-### [Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy](../economy/2026-12-19-broadcom-texas-instruments-stand-out-as-top-semiconductor-stocks-550744.md)
-<sub>2026-12-19 16:00 UTC</sub>
-
-Broadcom, Texas Instruments stand out as top semiconductor stocks for 2027: JPM $AVGO #markets #finance #economy
-
-### [The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above…](../economy/2026-12-18-the-university-of-michigan-s-final-december-consumer-sentiment-i-212545.md)
-<sub>2026-12-18 16:00 UTC</sub>
-
-The University of Michigan's final December consumer sentiment index rose to 56.4, up from the preliminary reading of 55.7 and well above November's 51.5, topping consensus expectations. The upward revision reflected…
 
 ---
 [← All desks](../README.md)

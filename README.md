@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-245 articles · last updated 2026-12-29 12:14 UTC
+249 articles · last updated 2026-12-29 16:10 UTC
 
 </div>
 
 ## Top story
-### [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](./economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md)
-The Kremlin said US President Donald Trump did not inform Russian President Vladimir Putin in advance of the US strikes on Cuba.
+### [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](./economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md)
+An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 16:01 | 🏛️ Economy | [China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited](./economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md) |
+| 12-29 15:16 | 📈 Markets | [Kingdom Holding raises $2 billion by divesting shares in 12 companies](./markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md) |
+| 12-29 15:16 | ⚛️ Quantum Computing | [IonQ to join S&P MidCap 400 on January 4; shares up 15%](./quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md) |
+| 12-29 12:00 | 🏛️ Economy | [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](./economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md) |
 | 12-29 11:54 | 🤖 AI | [Indian self-driving startup Minus Zero shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
 | 12-29 11:12 | 🤖 AI | [Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says](./ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md) |
 | 12-29 10:57 | 🪙 Crypto | [Robert Breedlove Reflects on Decades in Bitcoin and Money](./crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md) |
@@ -38,21 +42,17 @@ The Kremlin said US President Donald Trump did not inform Russian President Vlad
 | 12-29 01:43 | 🪙 Crypto | [Jimmy Song splits content by audience, warns on soft fork costs](./crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md) |
 | 12-29 00:03 | 🏛️ Economy | [US F-35s Strike Havana, Officials Cite Drone Threat](./economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md) |
 | 12-29 00:02 | 🏛️ Economy | [Glucksmann Urges France and Europe to Reject US Attack on Cuba](./economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md) |
-| 12-29 00:01 | 📈 Markets | [Wall Street buybacks reach record $1.2 trillion as buyers shift](./markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md) |
-| 12-28 23:02 | 🏛️ Economy | [Declassified document shows Blair media guidance linking Islamic terrorism to Israel](./economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md) |
-| 12-28 23:01 | 🤖 AI | [Elon Musk Claims AI Could Cause Deflation Through Abundance](./ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md) |
-| 12-28 22:58 | 🏢 Stocks | [SpaceX to give two shares per Trump Account, Bessent says](./stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 51 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 52 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 27 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 100 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 102 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 33 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 4 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 14 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |

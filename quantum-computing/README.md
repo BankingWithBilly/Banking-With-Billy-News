@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [IonQ to join S&P MidCap 400 on January 4; shares up 15%](../quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
+<sub>2026-12-29 15:16 UTC</sub>
+
+IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose.
+
 ### [Quantum Stocks Fall Again Amid Sector Weakness](../quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md)
 <sub>2026-12-28 15:53 UTC</sub>
 

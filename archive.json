@@ -1,8 +1,71 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T12:14:24.065Z",
+ "updatedAt": "2026-12-29T16:10:25.128Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587501031959568649",
+   "path": "economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
+   "title": "Analyst: Havana seeking to avoid escalation but not ready to deal with Washington",
+   "summary": "An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants.",
+   "desk": "economy",
+   "date": "2026-12-29T16:02:20.362Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/JjXx3Ql4b8"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md"
+  },
+  {
+   "id": "1587500805269880874",
+   "path": "economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
+   "title": "China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited",
+   "summary": "Expert ZongyuanZoe Liu writes that China has strongly condemned the Trump administration’s attack on Cuba, though stern words are likely the full extent of Beijing’s reaction. She argues that U.S. military actions abroad reinforce Chinese views on self-reliance and global volatility.",
+   "desk": "economy",
+   "date": "2026-12-29T16:01:26.315Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md"
+  },
+  {
+   "id": "1587489463767015665",
+   "path": "markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
+   "title": "Kingdom Holding raises $2 billion by divesting shares in 12 companies",
+   "summary": "Kingdom Holding, associated with Saudi Prince Alwaleed bin Talal, raised $2 billion by divesting some shares in 12 companies, including Citigroup and Alibaba, according to a stock exchange statement. The statement said the proceeds will fund new investments and may also be used to pay down debt.",
+   "desk": "markets",
+   "date": "2026-12-29T15:16:22.290Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/jWnuzPZOAq"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md"
+  },
+  {
+   "id": "1587489460482740374",
+   "path": "quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "title": "IonQ to join S&P MidCap 400 on January 4; shares up 15%",
+   "summary": "IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose.",
+   "desk": "quantum-computing",
+   "date": "2026-12-29T15:16:21.507Z",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "INFQ",
+    "QNT"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md"
+  },
   {
    "id": "1587440136273268746",
    "path": "economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
