@@ -2,6 +2,16 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](../ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
+<sub>2026-12-29 22:01 UTC</sub>
+
+Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety.
+
+### [Goldman expects AI investment to rise $500B in 2027](../ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md)
+<sub>2026-12-29 22:01 UTC</sub>
+
+Goldman expects AI investment to rise another $500 billion in 2027, to a $1.4 trillion annual pace. The post says that increase is only slightly less than the $550 billion increase in 2026.
+
 ### [Alex Jones alleges Google AI code theft and Anthropic scanner](../ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md)
 <sub>2026-12-29 17:56 UTC</sub>
 

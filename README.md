@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-257 articles · last updated 2026-12-29 20:08 UTC
+261 articles · last updated 2026-12-29 22:07 UTC
 
 </div>
 
 ## Top story
-### [Nigeria electoral commission determined to press on with elections](./economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md)
-A post says that before 2023, administrative problems and fear of violence usually forced elections to be postponed in Nigeria, and that this time the electoral commission is determined to press on.
+### [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](./ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
+Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 22:01 | 🤖 AI | [Goldman expects AI investment to rise $500B in 2027](./ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md) |
+| 12-29 21:36 | 📈 Markets | [AI concerns weigh on US stocks as S&P 500 flashes death cross](./markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md) |
+| 12-29 21:20 | 🏛️ Economy | [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](./economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md) |
+| 12-29 20:01 | 🏛️ Economy | [Nigeria electoral commission determined to press on with elections](./economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md) |
 | 12-29 20:01 | 🏛️ Economy | [Colombia Surrogacy Industry Draws Lawmaker Questions](./economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md) |
 | 12-29 20:00 | 🏛️ Economy | [US faces criticism at UN over Cuba strikes; Russia, China denounce](./economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md) |
 | 12-29 19:57 | 📈 Markets | [Hedgeye's McCullough says U.S. dollar peak calls are premature](./markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md) |
@@ -38,20 +42,16 @@ A post says that before 2023, administrative problems and fear of violence usual
 | 12-29 07:31 | 🏦 Banking | [India Tightens Crackdown on Fraudulent Digital Loan Apps](./banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md) |
 | 12-29 06:02 | 📈 Markets | [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](./markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md) |
 | 12-29 06:01 | 🏛️ Economy | [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](./economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md) |
-| 12-29 05:48 | 🏛️ Economy | [Cubans March With Díaz-Canel to Condemn US Strikes](./economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md) |
-| 12-29 03:58 | 🪙 Crypto | [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md) |
-| 12-29 03:50 | 🏛️ Economy | [Democrats pledge to curb Trump's war powers if they gain Congress](./economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md) |
-| 12-29 03:50 | 🏛️ Economy | [South Korea growth fund approves 34.7 trillion won in strategic sector financing](./economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 53 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 28 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 107 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 34 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 108 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 36 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 4 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |

@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](../economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md)
+<sub>2026-12-29 21:20 UTC</sub>
+
+A Bitcoin billionaire has announced a plan to build a private city that would cover almost 12% of the Caribbean island of Nevis, and Al Jazeera’s Ahmed Ghoneim reports that some residents fear a new form of colonialism.
+
 ### [Nigeria electoral commission determined to press on with elections](../economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md)
 <sub>2026-12-29 20:01 UTC</sub>
 
@@ -496,11 +501,6 @@ Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, is entering his 
 <sub>2026-12-27 21:09 UTC</sub>
 
 Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall.
-
-### [Most EU countries spend larger GDP share on health than before COVID-19](../economy/2026-12-27-most-eu-countries-spend-larger-gdp-share-on-health-than-before-c-968050.md)
-<sub>2026-12-27 21:00 UTC</sub>
-
-Most EU countries now spend a larger share of GDP on health than before COVID-19, according to a post highlighting Health at a Glance: Europe 2026. The report explores differences in health spending, access to care and quality of care across countries.
 
 ---
 [← All desks](../README.md)

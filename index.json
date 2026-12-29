@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T20:08:15.667Z",
+ "updatedAt": "2026-12-29T22:07:36.784Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Patrick Moorhead criticizes hidden test in ANT's Claude desktop app",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "publishedAt": "2026-12-29T22:01:25.469Z",
+   "excerpt": "Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety."
+  },
+  {
+   "title": "Goldman expects AI investment to rise $500B in 2027",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "publishedAt": "2026-12-29T22:01:24.517Z",
+   "excerpt": "Goldman expects AI investment to rise another $500 billion in 2027, to a $1.4 trillion annual pace. The post says that increase is only slightly less than the $550 billion increase in 2026."
+  },
+  {
+   "title": "AI concerns weigh on US stocks as S&P 500 flashes death cross",
+   "category": "markets",
+   "filePath": "markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md",
+   "publishedAt": "2026-12-29T21:36:22.502Z",
+   "excerpt": "US stocks declined amid concerns over AI regulation and cybersecurity risks, with the S&P 500 triggering a bearish death cross. European stocks rose for an eighth straight session, while several corporate and cross-asset moves were also reported."
+  },
+  {
+   "title": "Bitcoin billionaire proposes private city covering nearly 12% of Nevis",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md",
+   "publishedAt": "2026-12-29T21:20:22.452Z",
+   "excerpt": "A Bitcoin billionaire has announced a plan to build a private city that would cover almost 12% of the Caribbean island of Nevis, and Al Jazeera’s Ahmed Ghoneim reports that some residents fear a new form of colonialism."
+  },
   {
    "title": "Nigeria electoral commission determined to press on with elections",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
    "publishedAt": "2026-12-28T10:10:02.944Z",
    "excerpt": "Donald Trump told The New York Times in a brief telephone interview that strikes were carried out in response to what he described as a large accumulation of weapons allegedly amassed by Cuba."
-  },
-  {
-   "title": "Sabatini and Riley Discuss US Strikes Against Cuba on LBC",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sabatini-and-riley-discuss-us-strikes-against-cuba-on-lbc-913678.md",
-   "publishedAt": "2026-12-28T10:06:03.123Z",
-   "excerpt": "Chris Sabatini joined Henry Riley on LBC earlier this morning to discuss US military strikes against Cuba. The post compares the situation to an escalatory logic involving threats, blockades and military build-up."
-  },
-  {
-   "title": "FAA Restricts U.S. Flights in Cuban Airspace After Military Strikes",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-faa-restricts-u-s-flights-in-cuban-airspace-after-military-strik-435905.md",
-   "publishedAt": "2026-12-28T10:02:04.151Z",
-   "excerpt": "The FAA has issued an emergency order restricting U.S. aircraft from operating at any altitude in the Havana Flight Information Region. The restrictions remain in effect until 2 p.m. ET Monday."
-  },
-  {
-   "title": "US says it detected weapons in Cuba that could strike American cities within minutes",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-says-it-detected-weapons-in-cuba-that-could-strike-american-c-323884.md",
-   "publishedAt": "2026-12-28T10:02:02.919Z",
-   "excerpt": "The US says it detected weapons in Cuba that could be used to strike American cities within minutes. The US also says its intelligence has been monitoring a Cuban military buildup for months."
-  },
-  {
-   "title": "South Asia lacks regional integration as countries look beyond SAARC",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-south-asia-lacks-regional-integration-as-countries-look-beyond-s-396300.md",
-   "publishedAt": "2026-12-28T10:01:06.457Z",
-   "excerpt": "South Asia is the world's fastest growing yet least integrated region, and SAARC has not held a summit since 2014 while members seek ties beyond the region."
   }
  ]
 }

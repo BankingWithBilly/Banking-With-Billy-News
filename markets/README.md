@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [AI concerns weigh on US stocks as S&P 500 flashes death cross](../markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md)
+<sub>2026-12-29 21:36 UTC</sub>
+
+US stocks declined amid concerns over AI regulation and cybersecurity risks, with the S&P 500 triggering a bearish death cross. European stocks rose for an eighth straight session, while several corporate and cross-asset moves were also reported.
+
 ### [Hedgeye's McCullough says U.S. dollar peak calls are premature](../markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md)
 <sub>2026-12-29 19:57 UTC</sub>
 
