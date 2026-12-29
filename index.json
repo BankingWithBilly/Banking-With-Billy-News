@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T04:11:19.205Z",
+ "updatedAt": "2026-12-29T06:07:21.540Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz",
+   "category": "markets",
+   "filePath": "markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
+   "publishedAt": "2026-12-29T06:02:13.304Z",
+   "excerpt": "Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz."
+  },
+  {
+   "title": "Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
+   "publishedAt": "2026-12-29T06:01:13.307Z",
+   "excerpt": "The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify."
+  },
+  {
+   "title": "Cubans March With Díaz-Canel to Condemn US Strikes",
+   "category": "economy",
+   "filePath": "economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
+   "publishedAt": "2026-12-29T05:48:13.298Z",
+   "excerpt": "Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression."
+  },
   {
    "title": "Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining",
    "category": "crypto",
@@ -36,6 +60,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
    "publishedAt": "2026-12-29T03:45:11.558Z",
    "excerpt": "Cuba's communist leader vowed no surrender amid prospects of more US attacks on Tuesday. The vow followed President Donald Trump's threat to \"go all the way\" after an initial strike to topple the Havana government."
+  },
+  {
+   "title": "Wendy O says investors miss key Bitcoin point, cites AI and quantum fears",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
+   "publishedAt": "2026-12-29T02:12:11.185Z",
+   "excerpt": "Wendy O said investors are missing a key point about Bitcoin and the outlook for altcoins heading into 2027. She also flagged market fears that AI and quantum computing could threaten Bitcoin, after earlier warning against buying Evernode’s token."
   },
   {
    "title": "Taiwan industrial production rises 29.4% in November",
@@ -92,6 +124,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
    "publishedAt": "2026-12-29T00:01:16.925Z",
    "excerpt": "Wall Street buybacks hit a record $1.2 trillion, with the mix of buyers changing. Buybacks by AI beneficiaries surged while hyperscalers cut theirs sharply, according to FT charts using Deutsche Bank data."
+  },
+  {
+   "title": "Daily Recap: December 28, 2026",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2026-12-28.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-28.md",
+   "publishedAt": "2026-12-28T23:59:00.000Z",
+   "excerpt": "99 stories. Leading: Cubans March With Díaz-Canel to Condemn US Strikes"
   },
   {
    "title": "Declassified document shows Blair media guidance linking Islamic terrorism to Israel",
@@ -764,46 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-willem-middelkoop-argentina-mining-fact-finding-mission-starts-j-544586.md",
    "publishedAt": "2026-12-28T06:14:01.360Z",
    "excerpt": "Willem Middelkoop said a fact-finding mission to Argentina will begin Jan. 5, signaling continued investor focus on the country’s mining sector. He said his group has invested in Argentine mining for more than 15 years."
-  },
-  {
-   "title": "Late Pontiff's Private Diary Becomes Literary Hit",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md",
-   "publishedAt": "2026-12-28T06:13:01.513Z",
-   "excerpt": "The late pontiff's private diary has become a literary hit. Italian journalist and author Mattia Ferraresi explores why it has resonated with readers."
-  },
-  {
-   "title": "Bitcoin miners saw revenue fall in 2026 as hashprice dropped",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-bitcoin-miners-saw-revenue-fall-in-2026-as-hashprice-dropped-804034.md",
-   "publishedAt": "2026-12-28T06:03:01.483Z",
-   "excerpt": "Bitcoin miner revenue fell to about $11.4B in 2026 from $17.2B in 2025, while hashprice dropped about 40% since January."
-  },
-  {
-   "title": "Sheikh Hasina seen at India border ahead of planned return",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md",
-   "publishedAt": "2026-12-28T05:57:01.740Z",
-   "excerpt": "Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home."
-  },
-  {
-   "title": "Maybank Singapore cyberattack reportedly affects 138 customers",
-   "category": "banking",
-   "filePath": "banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-28-maybank-singapore-cyberattack-reportedly-affects-138-customers-445876.md",
-   "publishedAt": "2026-12-28T05:54:01.765Z",
-   "excerpt": "A post says a cyberattack on Maybank Singapore affected 138 customers, with unauthorized transfers reportedly causing losses of S$227,000 (about US$175,000). It also asks how banks can strengthen protection against digital fund theft."
-  },
-  {
-   "title": "Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md",
-   "publishedAt": "2026-12-28T05:51:01.412Z",
-   "excerpt": "Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI."
   }
  ]
 }

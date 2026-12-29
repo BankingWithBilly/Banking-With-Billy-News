@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](../economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md)
+<sub>2026-12-29 06:01 UTC</sub>
+
+The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify.
+
+### [Cubans March With Díaz-Canel to Condemn US Strikes](../economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md)
+<sub>2026-12-29 05:48 UTC</sub>
+
+Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression.
+
 ### [Democrats pledge to curb Trump's war powers if they gain Congress](../economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md)
 <sub>2026-12-29 03:50 UTC</sub>
 

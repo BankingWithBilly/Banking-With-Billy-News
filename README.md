@@ -5,21 +5,25 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-232 articles · last updated 2026-12-29 04:11 UTC
+237 articles · last updated 2026-12-29 06:07 UTC
 
 </div>
 
 ## Top story
-### [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md)
-A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.
+### [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](./markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md)
+Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-29 06:01 | 🏛️ Economy | [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](./economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md) |
+| 12-29 05:48 | 🏛️ Economy | [Cubans March With Díaz-Canel to Condemn US Strikes](./economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md) |
+| 12-29 03:58 | 🪙 Crypto | [Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining](./crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md) |
 | 12-29 03:50 | 🏛️ Economy | [Democrats pledge to curb Trump's war powers if they gain Congress](./economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md) |
 | 12-29 03:50 | 🏛️ Economy | [South Korea growth fund approves 34.7 trillion won in strategic sector financing](./economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md) |
 | 12-29 03:45 | 🏛️ Economy | [Cuba's Leader Vows No Surrender After Trump Threat](./economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md) |
+| 12-29 02:12 | 🪙 Crypto | [Wendy O says investors miss key Bitcoin point, cites AI and quantum fears](./crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md) |
 | 12-29 02:01 | 🏛️ Economy | [Taiwan industrial production rises 29.4% in November](./economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md) |
 | 12-29 02:01 | 🤖 AI | [Red light may treat more ailments, newer research suggests](./ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md) |
 | 12-29 02:00 | 🏢 Stocks | [CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions](./stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md) |
@@ -38,24 +42,20 @@ A new law signed by Vladimir Putin allows prison terms of up to five years for u
 | 12-28 21:01 | 🏛️ Economy | [Social media post claims Trump attacked Cuba and bombed Havana](./economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md) |
 | 12-28 21:01 | 🏛️ Economy | [Cuban exile in Miami reacts to U.S. airstrikes in Havana](./economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md) |
 | 12-28 20:58 | 🏛️ Economy | [Podcast host questions Cuba's political transition options](./economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md) |
-| 12-28 20:57 | 🏛️ Economy | [Saudi Foreign Minister Calls Syrian and Turkish Counterparts](./economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md) |
-| 12-28 20:40 | 🏢 Stocks | [Stocks mixed late as traders watch Cuba and China chip response](./stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md) |
-| 12-28 20:16 | 🤖 AI | [Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid](./ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md) |
-| 12-28 20:16 | 🏛️ Economy | [Cuban UN ambassador denies attack plans and US talks](./economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 49 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 50 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 26 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 19 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 96 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 20 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 98 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 31 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 3 | 2026-12-28 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 5 | 2026-12-28 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 13 | 2026-12-28 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 3 | 2026-12-27 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🚨 [**Breaking News**](./breaking-news/) | 14 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

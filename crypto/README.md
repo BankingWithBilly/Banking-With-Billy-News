@@ -7,6 +7,11 @@ Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets
 
 A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.
 
+### [Wendy O says investors miss key Bitcoin point, cites AI and quantum fears](../crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md)
+<sub>2026-12-29 02:12 UTC</sub>
+
+Wendy O said investors are missing a key point about Bitcoin and the outlook for altcoins heading into 2027. She also flagged market fears that AI and quantum computing could threaten Bitcoin, after earlier warning against buying Evernode’s token.
+
 ### [Jimmy Song splits content by audience, warns on soft fork costs](../crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md)
 <sub>2026-12-29 01:43 UTC</sub>
 

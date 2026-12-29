@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: December 28, 2026](../daily-recaps/2026-12-28.md)
+<sub>2026-12-28 23:59 UTC</sub>
+
+99 stories. Leading: Cubans March With Díaz-Canel to Condemn US Strikes
+
 ### [Daily Recap: December 27, 2026](../daily-recaps/2026-12-27.md)
 <sub>2026-12-27 23:59 UTC</sub>
 

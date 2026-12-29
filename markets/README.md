@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](../markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md)
+<sub>2026-12-29 06:02 UTC</sub>
+
+Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz.
+
 ### [Wall Street buybacks reach record $1.2 trillion as buyers shift](../markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md)
 <sub>2026-12-29 00:01 UTC</sub>
 

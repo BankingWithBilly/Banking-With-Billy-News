@@ -1,8 +1,51 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T04:11:19.205Z",
+ "updatedAt": "2026-12-29T06:07:21.540Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587350007412166666",
+   "path": "markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
+   "title": "Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz",
+   "summary": "Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz.",
+   "desk": "markets",
+   "date": "2026-12-29T06:02:13.304Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [
+    "https://t.co/H9lmd0PLbG"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md"
+  },
+  {
+   "id": "1587349755766247454",
+   "path": "economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
+   "title": "Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war",
+   "summary": "The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify.",
+   "desk": "economy",
+   "date": "2026-12-29T06:01:13.307Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/lmTtgBEP29"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md"
+  },
+  {
+   "id": "1587346484171640965",
+   "path": "economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
+   "title": "Cubans March With Díaz-Canel to Condemn US Strikes",
+   "summary": "Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression.",
+   "desk": "economy",
+   "date": "2026-12-29T05:48:13.298Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md"
+  },
   {
    "id": "1587318794496254073",
    "path": "crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
@@ -58,6 +101,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md"
+  },
+  {
+   "id": "1587292117129236532",
+   "path": "crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
+   "title": "Wendy O says investors miss key Bitcoin point, cites AI and quantum fears",
+   "summary": "Wendy O said investors are missing a key point about Bitcoin and the outlook for altcoins heading into 2027. She also flagged market fears that AI and quantum computing could threaten Bitcoin, after earlier warning against buying Evernode’s token.",
+   "desk": "crypto",
+   "date": "2026-12-29T02:12:11.185Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md"
   },
   {
    "id": "1587289365967671487",
@@ -156,6 +212,19 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md"
+  },
+  {
+   "id": "recap-2026-12-28",
+   "path": "daily-recaps/2026-12-28.md",
+   "title": "Daily Recap: December 28, 2026",
+   "summary": "99 stories. Leading: Cubans March With Díaz-Canel to Condemn US Strikes",
+   "desk": "daily-recaps",
+   "date": "2026-12-28T23:59:00.000Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-28.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-28.md"
   },
   {
    "id": "1587244295373594706",
