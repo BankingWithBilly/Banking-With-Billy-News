@@ -2,6 +2,16 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](../stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md)
+<sub>2026-12-30 00:04 UTC</sub>
+
+Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times.
+
+### [S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level](../stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md)
+<sub>2026-12-29 23:59 UTC</sub>
+
+The S&P 500 declined Tuesday, but the 10-day advance/decline line continued rising to its most overbought level in a year, according to Bespoke.
+
 ### [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](../stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md)
 <sub>2026-12-29 17:53 UTC</sub>
 

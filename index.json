@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T22:07:36.784Z",
+ "updatedAt": "2026-12-30T00:08:28.109Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Sherritt Seeks US Treasury Approval to Restart Cuba Operations",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
+   "publishedAt": "2026-12-30T00:04:31.355Z",
+   "excerpt": "Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times."
+  },
+  {
+   "title": "Gold hit records in 2026 as Bitcoin lagged, post says",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
+   "publishedAt": "2026-12-30T00:00:25.680Z",
+   "excerpt": "A post says gold hit record after record in 2026 while Bitcoin did not follow, and points to a year of digital-gold debate on its shows."
+  },
+  {
+   "title": "S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
+   "publishedAt": "2026-12-29T23:59:24.867Z",
+   "excerpt": "The S&P 500 declined Tuesday, but the 10-day advance/decline line continued rising to its most overbought level in a year, according to Bespoke."
+  },
+  {
+   "title": "Five quantum computing stocks to know",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "publishedAt": "2026-12-29T23:23:25.353Z",
+   "excerpt": "The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain."
+  },
   {
    "title": "Patrick Moorhead criticizes hidden test in ANT's Claude desktop app",
    "category": "ai",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
    "publishedAt": "2026-12-28T10:41:08.424Z",
    "excerpt": "The post says prediction markets put the chance of a recession in America in the coming year at nearly 25%, a scenario it says could take down the global economy. It asks what the world can do to avoid a crash."
-  },
-  {
-   "title": "Ethereum Targets $1,600 Recovery After Monday Dip",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-ethereum-targets-1-600-recovery-after-monday-dip-493138.md",
-   "publishedAt": "2026-12-28T10:40:03.214Z",
-   "excerpt": "Ethereum is eyeing a recovery toward $1,600 following a price dip on Monday. The post questions whether buying momentum can return and break a key resistance level."
-  },
-  {
-   "title": "U.S. Equity Funds See Biggest Inflows in Five Weeks",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-equity-funds-see-biggest-inflows-in-five-weeks-476888.md",
-   "publishedAt": "2026-12-28T10:16:04.956Z",
-   "excerpt": "U.S. equity funds attracted $34.45 billion in the week ending December 23, their largest weekly inflow since November 18, according to LSEG Lipper. Bond funds lost $9.29 billion for a third consecutive week."
-  },
-  {
-   "title": "People in Little Havana take to streets after US strikes in Cuba",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-people-in-little-havana-take-to-streets-after-us-strikes-in-cuba-159818.md",
-   "publishedAt": "2026-12-28T10:16:03.936Z",
-   "excerpt": "People in Little Havana, a neighbourhood in Miami, Florida, took to the streets after the US launched strikes against facilities in Cuba, according to the post. Former UK defence minister Tobias Ellwood reacted to the scenes."
-  },
-  {
-   "title": "Trump Tells NYT Strikes Were Response to Cuban Weapons",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-tells-nyt-strikes-were-response-to-cuban-weapons-097319.md",
-   "publishedAt": "2026-12-28T10:10:02.944Z",
-   "excerpt": "Donald Trump told The New York Times in a brief telephone interview that strikes were carried out in response to what he described as a large accumulation of weapons allegedly amassed by Cuba."
   }
  ]
 }

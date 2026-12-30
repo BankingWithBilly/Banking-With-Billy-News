@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Gold hit records in 2026 as Bitcoin lagged, post says](../crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md)
+<sub>2026-12-30 00:00 UTC</sub>
+
+A post says gold hit record after record in 2026 while Bitcoin did not follow, and points to a year of digital-gold debate on its shows.
+
 ### [Robert Breedlove Reflects on Decades in Bitcoin and Money](../crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md)
 <sub>2026-12-29 10:57 UTC</sub>
 

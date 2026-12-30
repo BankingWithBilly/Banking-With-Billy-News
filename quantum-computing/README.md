@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Five quantum computing stocks to know](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
+<sub>2026-12-29 23:23 UTC</sub>
+
+The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain.
+
 ### [IonQ to join S&P MidCap 400 on January 4; shares up 15%](../quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
 <sub>2026-12-29 15:16 UTC</sub>
 

@@ -1,8 +1,76 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-29T22:07:36.784Z",
+ "updatedAt": "2026-12-30T00:08:28.109Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587622377339097219",
+   "path": "stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
+   "title": "Sherritt Seeks US Treasury Approval to Restart Cuba Operations",
+   "summary": "Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times.",
+   "desk": "stocks",
+   "date": "2026-12-30T00:04:31.355Z",
+   "tickers": [
+    "S"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md"
+  },
+  {
+   "id": "1587621346903334914",
+   "path": "crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
+   "title": "Gold hit records in 2026 as Bitcoin lagged, post says",
+   "summary": "A post says gold hit record after record in 2026 while Bitcoin did not follow, and points to a year of digital-gold debate on its shows.",
+   "desk": "crypto",
+   "date": "2026-12-30T00:00:25.680Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md"
+  },
+  {
+   "id": "1587621091835252910",
+   "path": "stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
+   "title": "S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level",
+   "summary": "The S&P 500 declined Tuesday, but the 10-day advance/decline line continued rising to its most overbought level in a year, according to Bespoke.",
+   "desk": "stocks",
+   "date": "2026-12-29T23:59:24.867Z",
+   "tickers": [
+    "RSP",
+    "SPY"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/PaJgX1MACB"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md"
+  },
+  {
+   "id": "1587612034176909536",
+   "path": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "title": "Five quantum computing stocks to know",
+   "summary": "The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain.",
+   "desk": "quantum-computing",
+   "date": "2026-12-29T23:23:25.353Z",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "QNT",
+    "IBM",
+    "GOOGL",
+    "MSFT"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md"
+  },
   {
    "id": "1587591398687772717",
    "path": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",

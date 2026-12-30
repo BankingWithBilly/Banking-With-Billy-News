@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-261 articles · last updated 2026-12-29 22:07 UTC
+265 articles · last updated 2026-12-30 00:08 UTC
 
 </div>
 
 ## Top story
-### [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](./ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
-Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety.
+### [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](./stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md)
+Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 00:00 | 🪙 Crypto | [Gold hit records in 2026 as Bitcoin lagged, post says](./crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md) |
+| 12-29 23:59 | 🏢 Stocks | [S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level](./stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md) |
+| 12-29 23:23 | ⚛️ Quantum Computing | [Five quantum computing stocks to know](./quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md) |
+| 12-29 22:01 | 🤖 AI | [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](./ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md) |
 | 12-29 22:01 | 🤖 AI | [Goldman expects AI investment to rise $500B in 2027](./ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md) |
 | 12-29 21:36 | 📈 Markets | [AI concerns weigh on US stocks as S&P 500 flashes death cross](./markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md) |
 | 12-29 21:20 | 🏛️ Economy | [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](./economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md) |
@@ -38,21 +42,17 @@ Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it
 | 12-29 10:57 | 🪙 Crypto | [Robert Breedlove Reflects on Decades in Bitcoin and Money](./crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md) |
 | 12-29 08:04 | 📈 Markets | [African companies increase use of capital markets for financing](./markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md) |
 | 12-29 08:01 | 🏛️ Economy | [Theresa May advises Andy Burnham against rejoining EU](./economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md) |
-| 12-29 07:34 | 🏢 Stocks | [NEXTDC rejects board and asset-swap proposal involving rival CEOs](./stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md) |
-| 12-29 07:31 | 🏦 Banking | [India Tightens Crackdown on Fraudulent Digital Loan Apps](./banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md) |
-| 12-29 06:02 | 📈 Markets | [Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz](./markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md) |
-| 12-29 06:01 | 🏛️ Economy | [Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war](./economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 28 | 2026-12-29 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 21 | 2026-12-29 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏢 [**Stocks**](./stocks/) | 30 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 22 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 108 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 36 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 4 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
