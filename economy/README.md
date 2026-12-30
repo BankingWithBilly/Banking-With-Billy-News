@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports](../economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md)
+<sub>2026-12-30 18:00 UTC</sub>
+
+Israeli police conducted raids in Tayibe on Monday night, arresting at least 30 people allegedly involved in a protest against a planned right-wing demonstration, according to Haaretz.
+
 ### [US new-home supply rises to 9.8 months in November](../economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md)
 <sub>2026-12-30 16:01 UTC</sub>
 
@@ -496,11 +501,6 @@ A new study offers one of the clearest estimates of the price that obese America
 <sub>2026-12-28 00:00 UTC</sub>
 
 A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived.
-
-### [Israeli air strikes hit Beirut suburbs and Bekaa Valley](../economy/2026-12-27-israeli-air-strikes-hit-beirut-suburbs-and-bekaa-valley-485943.md)
-<sub>2026-12-27 23:52 UTC</sub>
-
-The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley.
 
 ---
 [← All desks](../README.md)

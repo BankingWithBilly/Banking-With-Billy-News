@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Unchained Summit India examines tokenization, trust and adoption](../crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md)
+<sub>2026-12-30 18:02 UTC</sub>
+
+Unchained Summit India took place in Mumbai on November 5–6, 2026. The event brought institutions, investors and Web3 leaders together to examine tokenization, trust, custody, consumer protection and adoption.
+
 ### [Sei Labs Developing Open Standard for Autonomous Companies](../crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md)
 <sub>2026-12-30 15:56 UTC</sub>
 

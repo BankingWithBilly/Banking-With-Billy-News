@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year](../markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md)
+<sub>2026-12-30 18:00 UTC</sub>
+
+The Volatility Index is up 0.88 points since the start of 2026 and is on track for its smallest annual move since 2006, despite a wide intra-year trading range.
+
 ### [AI Cryptography Threats Drive Demand for Cybersecurity Spending](../markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md)
 <sub>2026-12-30 12:02 UTC</sub>
 

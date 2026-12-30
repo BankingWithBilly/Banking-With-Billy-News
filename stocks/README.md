@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Cypherpunk Technologies Stock Rises 23.61% to $19.84](../stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md)
+<sub>2026-12-30 17:15 UTC</sub>
+
+Cypherpunk Technologies shares rose 23.61% to $19.84 in Tuesday's regular session, following a 16.90% gain the prior session. Zcash climbed more than 14% to a one-month high above $930 after developers unveiled Hinoki, a post-quantum zero-knowledge proof scheme for the NU9 network upgrade.
+
 ### [Micron Falls as Pentagon Removes CXMT from Military List](../stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md)
 <sub>2026-12-30 14:04 UTC</sub>
 

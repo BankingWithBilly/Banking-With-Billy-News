@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-294 articles · last updated 2026-12-30 16:08 UTC
+298 articles · last updated 2026-12-30 18:08 UTC
 
 </div>
 
 ## Top story
-### [Musk says researchers do not outrank engineers in exchange with LeCun on X](./ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md)
-Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering.
+### [Unchained Summit India examines tokenization, trust and adoption](./crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md)
+Unchained Summit India took place in Mumbai on November 5–6, 2026. The event brought institutions, investors and Web3 leaders together to examine tokenization, trust, custody, consumer protection and adoption.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 18:00 | 📈 Markets | [VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year](./markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md) |
+| 12-30 18:00 | 🏛️ Economy | [Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports](./economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md) |
+| 12-30 17:15 | 🏢 Stocks | [Cypherpunk Technologies Stock Rises 23.61% to $19.84](./stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md) |
+| 12-30 16:04 | 🤖 AI | [Musk says researchers do not outrank engineers in exchange with LeCun on X](./ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md) |
 | 12-30 16:01 | 🏛️ Economy | [US new-home supply rises to 9.8 months in November](./economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md) |
 | 12-30 15:56 | 🪙 Crypto | [Sei Labs Developing Open Standard for Autonomous Companies](./crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md) |
 | 12-30 15:13 | 🏦 Banking | [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](./banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md) |
@@ -38,19 +42,15 @@ Elon Musk stated on X that researchers do not outrank engineers, replying to for
 | 12-30 07:57 | 🤖 AI | [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](./ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md) |
 | 12-30 06:01 | 🏛️ Economy | [Humanitarians Call for Sustained Funding and Safe Access in 2027](./economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md) |
 | 12-30 05:50 | 🪙 Crypto | [Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin](./crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md) |
-| 12-30 04:56 | 🤖 AI | [Huawei expects record revenue above 1 trillion yuan in 2026](./ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md) |
-| 12-30 02:01 | 🏛️ Economy | [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md) |
-| 12-30 01:55 | 🏛️ Economy | [Astronauts finish ISS cooling pump replacement, NASA says](./economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md) |
-| 12-30 01:54 | 🏛️ Economy | [Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees](./economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 55 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 35 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 26 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 119 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 📈 [**Markets**](./markets/) | 56 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 36 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 27 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 120 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 40 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

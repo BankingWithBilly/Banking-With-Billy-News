@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T16:08:51.712Z",
+ "updatedAt": "2026-12-30T18:08:57.591Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Unchained Summit India examines tokenization, trust and adoption",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md",
+   "publishedAt": "2026-12-30T18:02:46.460Z",
+   "excerpt": "Unchained Summit India took place in Mumbai on November 5–6, 2026. The event brought institutions, investors and Web3 leaders together to examine tokenization, trust, custody, consumer protection and adoption."
+  },
+  {
+   "title": "VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year",
+   "category": "markets",
+   "filePath": "markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md",
+   "publishedAt": "2026-12-30T18:00:51.623Z",
+   "excerpt": "The Volatility Index is up 0.88 points since the start of 2026 and is on track for its smallest annual move since 2006, despite a wide intra-year trading range."
+  },
+  {
+   "title": "Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md",
+   "publishedAt": "2026-12-30T18:00:49.533Z",
+   "excerpt": "Israeli police conducted raids in Tayibe on Monday night, arresting at least 30 people allegedly involved in a protest against a planned right-wing demonstration, according to Haaretz."
+  },
+  {
+   "title": "Cypherpunk Technologies Stock Rises 23.61% to $19.84",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md",
+   "publishedAt": "2026-12-30T17:15:46.827Z",
+   "excerpt": "Cypherpunk Technologies shares rose 23.61% to $19.84 in Tuesday's regular session, following a 16.90% gain the prior session. Zcash climbed more than 14% to a one-month high above $930 after developers unveiled Hinoki, a post-quantum zero-knowledge proof scheme for the NU9 network upgrade."
+  },
   {
    "title": "Musk says researchers do not outrank engineers in exchange with LeCun on X",
    "category": "ai",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
    "publishedAt": "2026-12-28T19:46:11.209Z",
    "excerpt": "President Donald Trump said US strikes on Cuba were justified because the Communist-run island posed a threat to America. He left questions unanswered about the operation, described as his third major military operation of the year."
-  },
-  {
-   "title": "US says it attacked Cuba after months of pressure",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-says-it-attacked-cuba-after-months-of-pressure-024627.md",
-   "publishedAt": "2026-12-28T19:46:08.219Z",
-   "excerpt": "The United States said it attacked Cuba after months of escalating diplomatic, economic and military pressure from the Trump administration, according to the post."
-  },
-  {
-   "title": "Attackers Drain About 220 Million VELO Tokens From 733 Wallets",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-attackers-drain-about-220-million-velo-tokens-from-733-wallets-183666.md",
-   "publishedAt": "2026-12-28T19:45:09.590Z",
-   "excerpt": "Attackers used lingering Velo Finance contract permissions to drain roughly 220 million tokens from 733 wallets on Dec 27. The funds were moved without new authorization."
-  },
-  {
-   "title": "Crypto commentator Ivan Liljeqvist calls market \"so boring\"",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-28-crypto-commentator-ivan-liljeqvist-calls-market-so-boring-995602.md",
-   "publishedAt": "2026-12-28T18:57:07.764Z",
-   "excerpt": "Ivan Liljeqvist said the crypto market is now \"so boring,\" a marked shift from his earlier bullish conviction, according to the post. He previously put Bitcoin's realized price near $53,000 and called $40,000 in December 2026 a bottom."
-  },
-  {
-   "title": "Bloomberg TV Guests Discuss US Airstrikes on Cuban Shipyard",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
-   "publishedAt": "2026-12-28T18:54:08.622Z",
-   "excerpt": "Bloomberg Television guests discussed US airstrikes on a Cuban naval shipyard, describing them as a major escalation in the Trump administration’s pressure campaign against Cuba’s Communist government."
   }
  ]
 }
