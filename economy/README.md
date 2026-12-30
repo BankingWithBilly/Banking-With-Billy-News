@@ -2,6 +2,26 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Nearly a quarter of EU teenagers vape, report finds](../economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md)
+<sub>2026-12-30 20:01 UTC</sub>
+
+Nearly one in four teenagers in the EU vapes, according to Health at a Glance: Europe 2026. Smoking rates have fallen in most EU countries over the past decade, but concerns remain about vaping leading to tobacco use among young people.
+
+### [Oil demand projected to grow across multiple sectors through 2050](../economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md)
+<sub>2026-12-30 20:00 UTC</sub>
+
+Transportation remains the largest oil demand sector, with no peak demand seen on the horizon. Petrochemicals, residential/commercial/agriculture, and other industry are all projected to increase oil demand by 2050.
+
+### [DRC Ebola Outbreak Records Over 14,000 Cases and 7,184 Deaths](../economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md)
+<sub>2026-12-30 20:00 UTC</sub>
+
+Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces of the Democratic Republic of the Congo since the latest outbreak of the virus.
+
+### [Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP](../economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md)
+<sub>2026-12-30 19:57 UTC</sub>
+
+Tavi Costa said U.S. twin deficits are near 10% of GDP despite growth and could reach 20% to 30% in a recession. He also said high Fed rates are worsening fiscal strain and an overvalued dollar is widening the trade gap.
+
 ### [Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports](../economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md)
 <sub>2026-12-30 18:00 UTC</sub>
 
@@ -481,26 +501,6 @@ A police officer was shot dead and another injured during riots in Bangladesh ah
 <sub>2026-12-28 00:41 UTC</sub>
 
 A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.
-
-### [Fed Speeches Peaked in 2013 and Have Become Shorter, Research Shows](../economy/2026-12-28-fed-speeches-peaked-in-2013-and-have-become-shorter-research-sho-431367.md)
-<sub>2026-12-28 00:41 UTC</sub>
-
-Research on Fed speeches and addresses finds that frequency peaked in 2013 and speeches have become shorter, while composition has stayed consistent.
-
-### [Israel denies involvement in latest Beirut air strikes, media report](../economy/2026-12-28-israel-denies-involvement-in-latest-beirut-air-strikes-media-rep-882890.md)
-<sub>2026-12-28 00:39 UTC</sub>
-
-Israeli media, citing sources in the Israeli military, report that Israel is denying involvement or prior knowledge of the latest air strikes in Beirut.
-
-### [Study estimates the economic cost faced by obese American women](../economy/2026-12-28-study-estimates-the-economic-cost-faced-by-obese-american-women-837537.md)
-<sub>2026-12-28 00:01 UTC</sub>
-
-A new study offers one of the clearest estimates of the price that obese American women pay for their weight.
-
-### [Boat capsizes off Ecuador coast, killing at least six](../economy/2026-12-28-boat-capsizes-off-ecuador-coast-killing-at-least-six-761106.md)
-<sub>2026-12-28 00:00 UTC</sub>
-
-A boat capsized off Ecuador’s coast, killing at least six people. Three others, including a teenager, remain missing, while two people survived.
 
 ---
 [← All desks](../README.md)

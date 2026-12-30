@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T18:08:57.591Z",
+ "updatedAt": "2026-12-30T20:08:32.023Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587923683953873050",
+   "path": "economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
+   "title": "Nearly a quarter of EU teenagers vape, report finds",
+   "summary": "Nearly one in four teenagers in the EU vapes, according to Health at a Glance: Europe 2026. Smoking rates have fallen in most EU countries over the past decade, but concerns remain about vaping leading to tobacco use among young people.",
+   "desk": "economy",
+   "date": "2026-12-30T20:01:48.450Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/JMWkBTFFRb"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md"
+  },
+  {
+   "id": "1587923446401335389",
+   "path": "economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
+   "title": "Oil demand projected to grow across multiple sectors through 2050",
+   "summary": "Transportation remains the largest oil demand sector, with no peak demand seen on the horizon. Petrochemicals, residential/commercial/agriculture, and other industry are all projected to increase oil demand by 2050.",
+   "desk": "economy",
+   "date": "2026-12-30T20:00:51.813Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md"
+  },
+  {
+   "id": "1587923435819106499",
+   "path": "economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
+   "title": "DRC Ebola Outbreak Records Over 14,000 Cases and 7,184 Deaths",
+   "summary": "Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces of the Democratic Republic of the Congo since the latest outbreak of the virus.",
+   "desk": "economy",
+   "date": "2026-12-30T20:00:49.290Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/lIu2IjLAf4"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md"
+  },
+  {
+   "id": "1587922679460012043",
+   "path": "economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
+   "title": "Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP",
+   "summary": "Tavi Costa said U.S. twin deficits are near 10% of GDP despite growth and could reach 20% to 30% in a recession. He also said high Fed rates are worsening fiscal strain and an overvalued dollar is widening the trade gap.",
+   "desk": "economy",
+   "date": "2026-12-30T19:57:48.960Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md"
+  },
   {
    "id": "1587893728276779009",
    "path": "crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md",

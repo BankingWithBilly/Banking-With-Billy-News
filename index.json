@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T18:08:57.591Z",
+ "updatedAt": "2026-12-30T20:08:32.023Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Nearly a quarter of EU teenagers vape, report finds",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
+   "publishedAt": "2026-12-30T20:01:48.450Z",
+   "excerpt": "Nearly one in four teenagers in the EU vapes, according to Health at a Glance: Europe 2026. Smoking rates have fallen in most EU countries over the past decade, but concerns remain about vaping leading to tobacco use among young people."
+  },
+  {
+   "title": "Oil demand projected to grow across multiple sectors through 2050",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
+   "publishedAt": "2026-12-30T20:00:51.813Z",
+   "excerpt": "Transportation remains the largest oil demand sector, with no peak demand seen on the horizon. Petrochemicals, residential/commercial/agriculture, and other industry are all projected to increase oil demand by 2050."
+  },
+  {
+   "title": "DRC Ebola Outbreak Records Over 14,000 Cases and 7,184 Deaths",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
+   "publishedAt": "2026-12-30T20:00:49.290Z",
+   "excerpt": "Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces of the Democratic Republic of the Congo since the latest outbreak of the virus."
+  },
+  {
+   "title": "Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
+   "publishedAt": "2026-12-30T19:57:48.960Z",
+   "excerpt": "Tavi Costa said U.S. twin deficits are near 10% of GDP despite growth and could reach 20% to 30% in a recession. He also said high Fed rates are worsening fiscal strain and an overvalued dollar is widening the trade gap."
+  },
   {
    "title": "Unchained Summit India examines tokenization, trust and adoption",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-president-addresses-crowd-outside-us-embassy-in-havana-576902.md",
    "publishedAt": "2026-12-28T19:59:08.108Z",
    "excerpt": "Thousands of Cubans gathered outside the US Embassy in Havana as President Miguel Díaz-Canel spoke, according to the post. The president delivered a message of defiance."
-  },
-  {
-   "title": "Jeffries Says House Democrats Will Advance Cuba War Powers Resolution",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-jeffries-says-house-democrats-will-advance-cuba-war-powers-resol-004033.md",
-   "publishedAt": "2026-12-28T19:56:08.844Z",
-   "excerpt": "Incoming House Speaker Hakeem Jeffries said House Democrats will advance a war powers resolution next week to prohibit further military hostilities against Cuba. The announcement comes just days before Democrats take control of Congress."
-  },
-  {
-   "title": "Interview with Bryan Roney postponed over legal developments",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-interview-with-bryan-roney-postponed-over-legal-developments-182629.md",
-   "publishedAt": "2026-12-28T19:53:08.123Z",
-   "excerpt": "The author of Gemma's Story has temporarily postponed the release of an exclusive interview with Bryan Roney due to recent legal developments. Fay's interview is also being kept private for now."
-  },
-  {
-   "title": "OpenSSH says recent changes outpace all of 2025, credits community and Anthropic scanner",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
-   "publishedAt": "2026-12-28T19:46:12.473Z",
-   "excerpt": "OpenSSH said it made more changes in the past 2.5 months than in all of 2025. It credited bug reports from its community and Anthropic’s scanner for open-source software."
-  },
-  {
-   "title": "Trump justifies US strikes on Cuba, cites threat to America",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-justifies-us-strikes-on-cuba-cites-threat-to-america-993656.md",
-   "publishedAt": "2026-12-28T19:46:11.209Z",
-   "excerpt": "President Donald Trump said US strikes on Cuba were justified because the Communist-run island posed a threat to America. He left questions unanswered about the operation, described as his third major military operation of the year."
   }
  ]
 }
