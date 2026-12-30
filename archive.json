@@ -1,8 +1,51 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T12:09:30.644Z",
+ "updatedAt": "2026-12-30T14:07:42.802Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587833813982126150",
+   "path": "stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
+   "title": "Micron Falls as Pentagon Removes CXMT from Military List",
+   "summary": "Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed Chinese DRAM producer CXMT from its military-company list. Reuters reported U.S.-listed SK Hynix also fell.",
+   "desk": "stocks",
+   "date": "2026-12-30T14:04:41.779Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md"
+  },
+  {
+   "id": "1587832845362004048",
+   "path": "economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
+   "title": "Commentator says Montreux-style deal could give Iran security over waterway access",
+   "summary": "Asli Aydintasbas argued that an agreement similar to the Montreux Convention could give Iran a sense of security and lead Tehran to guarantee access to a major waterway.",
+   "desk": "economy",
+   "date": "2026-12-30T14:00:50.842Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ZzNPV3QIOK"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md"
+  },
+  {
+   "id": "1587822987300700191",
+   "path": "crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
+   "title": "BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027",
+   "summary": "BNB Chain is preparing for a post-quantum future with new security measures and testing planned ahead of 2027.",
+   "desk": "crypto",
+   "date": "2026-12-30T13:21:40.497Z",
+   "tickers": [
+    "BNB"
+   ],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md"
+  },
   {
    "id": "1587803605367394324",
    "path": "economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
@@ -127,6 +170,21 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md"
+  },
+  {
+   "id": "1587757528446410804",
+   "path": "stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
+   "title": "U.S. Stock Futures Mixed Ahead of Fed Minutes",
+   "summary": "U.S. stock futures were mixed this morning as investors awaited the afternoon release of Federal Reserve meeting minutes. Several individual stocks were flagged for potential volatility or recent moves.",
+   "desk": "stocks",
+   "date": "2026-12-30T09:01:33.890Z",
+   "tickers": [
+    "GLOBAL"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md"
   },
   {
    "id": "1587742423147221003",

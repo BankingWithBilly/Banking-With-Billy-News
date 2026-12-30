@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](../crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md)
+<sub>2026-12-30 13:21 UTC</sub>
+
+BNB Chain is preparing for a post-quantum future with new security measures and testing planned ahead of 2027.
+
 ### [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](../crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md)
 <sub>2026-12-30 10:00 UTC</sub>
 

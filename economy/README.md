@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Commentator says Montreux-style deal could give Iran security over waterway access](../economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md)
+<sub>2026-12-30 14:00 UTC</sub>
+
+Asli Aydintasbas argued that an agreement similar to the Montreux Convention could give Iran a sense of security and lead Tehran to guarantee access to a major waterway.
+
 ### [Analyst says Israel-Saudi normalisation push 'requires medication'](../economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md)
 <sub>2026-12-30 12:04 UTC</sub>
 
@@ -496,11 +501,6 @@ The source reported that at least three Israeli air attacks struck Beirut’s so
 <sub>2026-12-27 23:41 UTC</sub>
 
 A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.
-
-### [Goldman Raises U.S. Debt Outlook to $59 Trillion by 2036](../economy/2026-12-27-goldman-raises-u-s-debt-outlook-to-59-trillion-by-2036-411056.md)
-<sub>2026-12-27 23:36 UTC</sub>
-
-According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%.
 
 ---
 [← All desks](../README.md)

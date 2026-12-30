@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Micron Falls as Pentagon Removes CXMT from Military List](../stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md)
+<sub>2026-12-30 14:04 UTC</sub>
+
+Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed Chinese DRAM producer CXMT from its military-company list. Reuters reported U.S.-listed SK Hynix also fell.
+
 ### [13F post lists Ariel Investments buys, cuts and exits](../stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md)
 <sub>2026-12-30 12:00 UTC</sub>
 
@@ -11,6 +16,11 @@ A social media post tagged #13F and #ArielInvestments lists position changes, in
 <sub>2026-12-30 09:56 UTC</sub>
 
 Cybersecurity shares advanced following Wyoming's state of emergency declaration over recent cyberattacks, underscoring growing investor interest in the sector amid rising digital threats.
+
+### [U.S. Stock Futures Mixed Ahead of Fed Minutes](../stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md)
+<sub>2026-12-30 09:01 UTC</sub>
+
+U.S. stock futures were mixed this morning as investors awaited the afternoon release of Federal Reserve meeting minutes. Several individual stocks were flagged for potential volatility or recent moves.
 
 ### [BYD shares rise 5.23% after Beijing announces 2027 EV subsidies](../stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md)
 <sub>2026-12-30 01:48 UTC</sub>

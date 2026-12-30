@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T12:09:30.644Z",
+ "updatedAt": "2026-12-30T14:07:42.802Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Micron Falls as Pentagon Removes CXMT from Military List",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
+   "publishedAt": "2026-12-30T14:04:41.779Z",
+   "excerpt": "Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed Chinese DRAM producer CXMT from its military-company list. Reuters reported U.S.-listed SK Hynix also fell."
+  },
+  {
+   "title": "Commentator says Montreux-style deal could give Iran security over waterway access",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
+   "publishedAt": "2026-12-30T14:00:50.842Z",
+   "excerpt": "Asli Aydintasbas argued that an agreement similar to the Montreux Convention could give Iran a sense of security and lead Tehran to guarantee access to a major waterway."
+  },
+  {
+   "title": "BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
+   "publishedAt": "2026-12-30T13:21:40.497Z",
+   "excerpt": "BNB Chain is preparing for a post-quantum future with new security measures and testing planned ahead of 2027."
+  },
   {
    "title": "Analyst says Israel-Saudi normalisation push 'requires medication'",
    "category": "economy",
@@ -68,6 +92,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
    "publishedAt": "2026-12-30T09:55:35.228Z",
    "excerpt": "Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be \"free\" and that Marco Rubio is delivering the US's terms to Havana."
+  },
+  {
+   "title": "U.S. Stock Futures Mixed Ahead of Fed Minutes",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
+   "publishedAt": "2026-12-30T09:01:33.890Z",
+   "excerpt": "U.S. stock futures were mixed this morning as investors awaited the afternoon release of Federal Reserve meeting minutes. Several individual stocks were flagged for potential volatility or recent moves."
   },
   {
    "title": "Retail Cross-Border Payments Hit USD 40 Trillion in 2024",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
    "publishedAt": "2026-12-28T18:01:13.290Z",
    "excerpt": "The Palestinian health ministry has warned of a comprehensive collapse of remaining health services in the Gaza Strip amid an electricity crisis that has reached unprecedented levels in hospitals."
-  },
-  {
-   "title": "Cuba severs diplomatic relations with United States",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-severs-diplomatic-relations-with-united-states-921257.md",
-   "publishedAt": "2026-12-28T18:01:11.970Z",
-   "excerpt": "Cuba's government announced it is severing diplomatic relations with the United States, citing unjustified military aggression. Cuba's U.N. ambassador denied that Havana poses a threat to U.S. national security."
-  },
-  {
-   "title": "Gorilla Technology Group stock falls as registration of 9.05 million shares takes effect",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-gorilla-technology-group-stock-falls-as-registration-of-9-05-mil-077774.md",
-   "publishedAt": "2026-12-28T18:00:08.354Z",
-   "excerpt": "The stock dropped 5.08% after a registration for up to 9.05 million ordinary shares became effective. The registration permits discounted note conversion starting Dec. 28."
-  },
-  {
-   "title": "United States Natural Gas Fund Shares Fall 10.46% to $9.07",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-united-states-natural-gas-fund-shares-fall-10-46-to-9-07-944349.md",
-   "publishedAt": "2026-12-28T17:04:06.030Z",
-   "excerpt": "UNG shares dropped 10.46% to $9.07 in Monday's regular session, tracking a more than 9% slide in the January Nymex natural gas contract after holiday-weekend weather model runs turned sharply warmer."
-  },
-  {
-   "title": "Trump says U.S. will begin land operations in Mexico to combat drug trafficking",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md",
-   "publishedAt": "2026-12-28T17:01:15.387Z",
-   "excerpt": "President Trump said the U.S. will begin land operations in Mexico to combat drug trafficking. He also claimed Mexico is totally controlled by the cartels."
   }
  ]
 }
