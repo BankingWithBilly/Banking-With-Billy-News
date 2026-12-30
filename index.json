@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T10:07:31.465Z",
+ "updatedAt": "2026-12-30T12:09:30.644Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Analyst says Israel-Saudi normalisation push 'requires medication'",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "publishedAt": "2026-12-30T12:04:39.484Z",
+   "excerpt": "An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next."
+  },
+  {
+   "title": "Elon Musk says SpaceX software cut AI model training time to 20 days",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "publishedAt": "2026-12-30T12:04:36.635Z",
+   "excerpt": "Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8."
+  },
+  {
+   "title": "AI Cryptography Threats Drive Demand for Cybersecurity Spending",
+   "category": "markets",
+   "filePath": "markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "publishedAt": "2026-12-30T12:02:36.745Z",
+   "excerpt": "New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption."
+  },
+  {
+   "title": "13F post lists Ariel Investments buys, cuts and exits",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "publishedAt": "2026-12-30T12:00:39.360Z",
+   "excerpt": "A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others."
+  },
   {
    "title": "UN warns heavy rain worsens conditions for displaced Palestinians in Gaza",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-says-u-s-will-begin-land-operations-in-mexico-to-combat-dr-199806.md",
    "publishedAt": "2026-12-28T17:01:15.387Z",
    "excerpt": "President Trump said the U.S. will begin land operations in Mexico to combat drug trafficking. He also claimed Mexico is totally controlled by the cartels."
-  },
-  {
-   "title": "US stocks fall at midday as tech weighs on market",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-us-stocks-fall-at-midday-as-tech-weighs-on-market-673929.md",
-   "publishedAt": "2026-12-28T16:50:06.015Z",
-   "excerpt": "US stocks were lower at midday, with the S&P 500 down 0.5% and the Nasdaq off 0.9%, as a military strike on a Havana drone shipyard and new China chip export rules weighed on tech."
-  },
-  {
-   "title": "Brett Caughran says Opus 5.5/5.6 covers most investment-banking tasks",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md",
-   "publishedAt": "2026-12-28T16:08:06.167Z",
-   "excerpt": "Brett Caughran said Opus 5.5/5.6 now covers most investment-banking tasks, with comparable open-weight models trailing by 3-6 months or less. He also argued that focus on Rogo's -167% gross margins misses rapid model-layer convergence."
-  },
-  {
-   "title": "Global primary energy demand projected to rise 23% by 2050",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-global-primary-energy-demand-projected-to-rise-23-by-2050-535008.md",
-   "publishedAt": "2026-12-28T16:01:17.587Z",
-   "excerpt": "Global primary energy demand is expected to grow from 312 million barrels of oil equivalent per day in 2025 to nearly 383 mboe/d in 2050, an average annual increase of 0.8%. The post says most growth will come from developing countries, while demand in developed countries may rise only slightly or decline."
-  },
-  {
-   "title": "U.S. Strategic Petroleum Reserve Hits Lowest Level Since 1982",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
-   "publishedAt": "2026-12-28T16:01:15.591Z",
-   "excerpt": "The U.S. Strategic Petroleum Reserve fell to 255.7 million barrels as of Dec. 25, the lowest in weekly records since 1982, the Energy Department said. The reserve has lost 38% of its crude since the Iran war began at the end of February."
   }
  ]
 }

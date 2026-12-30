@@ -1,8 +1,77 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T10:07:31.465Z",
+ "updatedAt": "2026-12-30T12:09:30.644Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587803605367394324",
+   "path": "economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "title": "Analyst says Israel-Saudi normalisation push 'requires medication'",
+   "summary": "An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.",
+   "desk": "economy",
+   "date": "2026-12-30T12:04:39.484Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/qIExkX9ICW"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md"
+  },
+  {
+   "id": "1587803593417695253",
+   "path": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "title": "Elon Musk says SpaceX software cut AI model training time to 20 days",
+   "summary": "Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.",
+   "desk": "ai",
+   "date": "2026-12-30T12:04:36.635Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md"
+  },
+  {
+   "id": "1587803090562584627",
+   "path": "markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "title": "AI Cryptography Threats Drive Demand for Cybersecurity Spending",
+   "summary": "New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption.",
+   "desk": "markets",
+   "date": "2026-12-30T12:02:36.745Z",
+   "tickers": [
+    "PANW",
+    "CRWD",
+    "FTNT",
+    "HBAN",
+    "PNC"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md"
+  },
+  {
+   "id": "1587802598214344725",
+   "path": "stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "title": "13F post lists Ariel Investments buys, cuts and exits",
+   "summary": "A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others.",
+   "desk": "stocks",
+   "date": "2026-12-30T12:00:39.360Z",
+   "tickers": [
+    "COF",
+    "PGR",
+    "RCL",
+    "UPS",
+    "FISV",
+    "AQN",
+    "FDX",
+    "LESLQ"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md"
+  },
   {
    "id": "1587772885588639796",
    "path": "economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",

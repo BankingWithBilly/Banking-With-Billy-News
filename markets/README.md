@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [AI Cryptography Threats Drive Demand for Cybersecurity Spending](../markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md)
+<sub>2026-12-30 12:02 UTC</sub>
+
+New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption.
+
 ### [AI concerns weigh on US stocks as S&P 500 flashes death cross](../markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md)
 <sub>2026-12-29 21:36 UTC</sub>
 

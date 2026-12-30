@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [13F post lists Ariel Investments buys, cuts and exits](../stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md)
+<sub>2026-12-30 12:00 UTC</sub>
+
+A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others.
+
 ### [Cybersecurity stocks rise after Wyoming emergency declaration](../stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md)
 <sub>2026-12-30 09:56 UTC</sub>
 

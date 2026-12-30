@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Analyst says Israel-Saudi normalisation push 'requires medication'](../economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md)
+<sub>2026-12-30 12:04 UTC</sub>
+
+An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.
+
 ### [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](../economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md)
 <sub>2026-12-30 10:02 UTC</sub>
 
@@ -496,11 +501,6 @@ A suspected drunk driver was rescued by firefighters after her car went into a l
 <sub>2026-12-27 23:36 UTC</sub>
 
 According to Zerohedge, Goldman now projects U.S. debt held by the public at $59 trillion in 2036, up from $52 trillion last December. Gold and bitcoin dropped in 2026, while $GLD closed Thursday at $332.44, up 0.3%.
-
-### [Afghan FM says Kabul committed to Pakistan talks, calls demands unacceptable](../economy/2026-12-27-afghan-fm-says-kabul-committed-to-pakistan-talks-calls-demands-u-954150.md)
-<sub>2026-12-27 23:30 UTC</sub>
-
-Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country.
 
 ---
 [← All desks](../README.md)

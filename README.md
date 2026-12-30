@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-282 articles · last updated 2026-12-30 10:07 UTC
+286 articles · last updated 2026-12-30 12:09 UTC
 
 </div>
 
 ## Top story
-### [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](./economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md)
-Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions.
+### [Analyst says Israel-Saudi normalisation push 'requires medication'](./economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md)
+An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 12:04 | 🤖 AI | [Elon Musk says SpaceX software cut AI model training time to 20 days](./ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md) |
+| 12-30 12:02 | 📈 Markets | [AI Cryptography Threats Drive Demand for Cybersecurity Spending](./markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md) |
+| 12-30 12:00 | 🏢 Stocks | [13F post lists Ariel Investments buys, cuts and exits](./stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md) |
+| 12-30 10:02 | 🏛️ Economy | [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](./economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md) |
 | 12-30 10:00 | 🪙 Crypto | [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](./crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md) |
 | 12-30 09:56 | 🏢 Stocks | [Cybersecurity stocks rise after Wyoming emergency declaration](./stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md) |
 | 12-30 09:55 | 🏛️ Economy | [Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported](./economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md) |
@@ -38,20 +42,16 @@ Displaced Palestinians in Gaza are facing flooded tents and shortages of basic s
 | 12-29 23:23 | ⚛️ Quantum Computing | [Five quantum computing stocks to know](./quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md) |
 | 12-29 22:01 | 🤖 AI | [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](./ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md) |
 | 12-29 22:01 | 🤖 AI | [Goldman expects AI investment to rise $500B in 2027](./ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md) |
-| 12-29 21:36 | 📈 Markets | [AI concerns weigh on US stocks as S&P 500 flashes death cross](./markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md) |
-| 12-29 21:20 | 🏛️ Economy | [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](./economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md) |
-| 12-29 20:01 | 🏛️ Economy | [Nigeria electoral commission determined to press on with elections](./economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md) |
-| 12-29 20:01 | 🏛️ Economy | [Colombia Surrogacy Industry Draws Lawmaker Questions](./economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 32 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 55 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 33 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 24 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 116 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 38 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 117 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 39 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 8 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 16 | 2026-12-30 | High-priority developing stories and rapid market alerts. |

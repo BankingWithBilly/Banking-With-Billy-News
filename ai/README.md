@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Elon Musk says SpaceX software cut AI model training time to 20 days](../ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md)
+<sub>2026-12-30 12:04 UTC</sub>
+
+Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.
+
 ### [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](../ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md)
 <sub>2026-12-30 07:57 UTC</sub>
 

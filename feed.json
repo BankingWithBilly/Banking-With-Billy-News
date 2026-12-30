@@ -6,6 +6,63 @@
  "description": "AI-written from news feed posts; not independently verified.",
  "items": [
   {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
+   "title": "Analyst says Israel-Saudi normalisation push 'requires medication'",
+   "summary": "An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.",
+   "content_text": "---\ntitle: \"Analyst says Israel-Saudi normalisation push 'requires medication'\"\ndate: \"2026-12-30T12:04:39.484Z\"\ndesk: \"economy\"\nsummary: \"An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news\"\nsources: [\"https://t.co/qIExkX9ICW\"]\nwriter: \"AI (kilo-auto/free)\"\nverified: false\n---\n\n# Analyst says Israel-Saudi normalisation push 'requires medication'\n\n🏛️ **Economy** · 2026-12-30 12:04 UTC\n\n> An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next.\n\n## Key points\n- Analyst @hahellyer is quoted as saying policymakers pushing Israel-Saudi normalisation are 'imagining scenarios that require medication.'\n- The post says Dr. Hellyer's analysis covers how 2026 changed the Middle East and what comes next.\n- The post includes a link and video to hear the analysis.\n\n## The story\nA social media post quotes analyst @hahellyer as saying policymakers pushing for normalisation between Israel and Saudi Arabia \"are imagining scenarios that require medication.\" The post attributes the remark to the analyst and presents it as commentary on the normalisation push.\n\nThe same post says Dr. Hellyer's analysis addresses how 2026 changed the Middle East and what comes next. It includes a link and a video for viewers to hear that analysis.\n\nNo additional details, evidence, or policy specifics are provided in the post beyond the quoted remark and the reference to the analysis.\n\n## Why it matters\nThe post highlights an analyst's skeptical view of efforts to normalise relations between Israel and Saudi Arabia, while pointing readers to a broader discussion of regional change.\n\n## Sources\n- <https://t.co/qIExkX9ICW>\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-30T12:04:39.484Z",
+   "tags": [
+    "economy"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "title": "Elon Musk says SpaceX software cut AI model training time to 20 days",
+   "summary": "Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.",
+   "content_text": "---\ntitle: \"Elon Musk says SpaceX software cut AI model training time to 20 days\"\ndate: \"2026-12-30T12:04:36.635Z\"\ndesk: \"ai\"\nsummary: \"Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: []\nwriter: \"AI (nvidia/nemotron-3.5-super-vl:free)\"\nverified: false\n---\n\n# Elon Musk says SpaceX software cut AI model training time to 20 days\n\n🤖 **AI** · 2026-12-30 12:04 UTC\n\n> Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.\n\n## Key points\n- Musk said SpaceX software reduced training time for a 3.6T AI model from six months to about 20 days.\n- Musk estimated a 47% probability of a Grok 4.8+ release before January 8.\n- The claims appeared in a social media post with two images.\n\n## The story\nElon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days, according to a social media post.\n\nMusk also claimed there is a 47% chance SpaceX releases Grok 4.8 or a later version before January 8. The post included two images and no further details.\n\n## Why it matters\nThe claims suggest a major reduction in AI training time and a possible upcoming model release, though they remain unverified statements by Musk.\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-30T12:04:36.635Z",
+   "tags": [
+    "ai"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
+   "title": "AI Cryptography Threats Drive Demand for Cybersecurity Spending",
+   "summary": "New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption.",
+   "content_text": "---\ntitle: \"AI Cryptography Threats Drive Demand for Cybersecurity Spending\"\ndate: \"2026-12-30T12:02:36.745Z\"\ndesk: \"markets\"\nsummary: \"New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption.\"\ntickers: [\"PANW\",\"CRWD\",\"FTNT\",\"HBAN\",\"PNC\"]\nbreaking: false\nsource_channel: \"bwb-news\"\nsources: []\nwriter: \"AI (openrouter/free)\"\nverified: false\n---\n\n# AI Cryptography Threats Drive Demand for Cybersecurity Spending\n\n📈 **Markets** · 2026-12-30 12:02 UTC\n\n> New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption.\n\n## Key points\n- OpenAI and Anthropic models identified new cryptographic weaknesses.\n- Boston Consulting Group estimates migration costs could reach $25 billion for global banks.\n- Only 38% of organizations worldwide are actively preparing for the shift.\n- PNC has upgraded approximately half of its encryption keys.\n\n## The story\nNewly discovered cryptographic weaknesses identified by OpenAI and Anthropic models are accelerating a shift toward post-quantum encryption. This development is triggering increased demand for cybersecurity services and consultants.\n\nAccording to Boston Consulting Group, migration costs are estimated at 2.5%–5% of annual IT budgets, which could reach $25 billion for global banks. Currently, only 38% of organizations worldwide are actively preparing, and only 8% of European banks have operational migration plans.\n\nRegarding specific institutional readiness, PNC has already upgraded roughly half of its encryption keys, while HBAN is targeting readiness by 2027.\n\n## Why it matters\nThe identification of new cryptographic weaknesses by AI models is driving a global transition toward post-quantum encryption and increasing cybersecurity demand.\n\n**Tickers:** `$PANW` `$CRWD` `$FTNT` `$HBAN` `$PNC`\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-30T12:02:36.745Z",
+   "tags": [
+    "markets",
+    "PANW",
+    "CRWD",
+    "FTNT",
+    "HBAN",
+    "PNC"
+   ]
+  },
+  {
+   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
+   "title": "13F post lists Ariel Investments buys, cuts and exits",
+   "summary": "A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others.",
+   "content_text": "---\ntitle: \"13F post lists Ariel Investments buys, cuts and exits\"\ndate: \"2026-12-30T12:00:39.360Z\"\ndesk: \"stocks\"\nsummary: \"A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others.\"\ntickers: [\"COF\",\"PGR\",\"RCL\",\"UPS\",\"FISV\",\"AQN\",\"FDX\",\"LESLQ\"]\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: []\nwriter: \"AI (kilo-auto/free)\"\nverified: false\n---\n\n# 13F post lists Ariel Investments buys, cuts and exits\n\n🏢 **Stocks** · 2026-12-30 12:00 UTC\n\n> A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others.\n\n## Key points\n- Capital One $COF: $40.9M, added 95.61%; Progressive $PGR: $35.5M, added 190.52%; Royal Caribbean $RCL: $35.1M, added 96.67%.\n- UPS $UPS: $25.2M, new; Fiserv $FISV: $2.5M, cut 89.85%.\n- Sold out: Algonquin Power & Utilities $AQN ($38.7M in Q2), FedEx $FDX ($29.9M), Leslie's $LESLQ ($24.5M), FedEx Freight $FDXF ($7.2M).\n\n## The story\nA post tagged #13F, #ArielInvestments and #JohnRogers lists several position changes. It shows $40.9M of Capital One $COF, added 95.61%; $35.5M of Progressive $PGR, added 190.52%; $35.1M of Royal Caribbean $RCL, added 96.67%; $25.2M of UPS $UPS, new; and $2.5M of Fiserv $FISV, cut 89.85%.\n\nThe post also says sold-out positions were Algonquin Power & Utilities $AQN ($38.7M in Q2), FedEx $FDX ($29.9M), Leslie's $LESLQ ($24.5M) and FedEx Freight $FDXF ($7.2M).\n\n## Why it matters\nThe post provides a snapshot of reported position changes and exits, which readers may use to track disclosed holdings; it does not establish reasons for the changes.\n\n**Tickers:** `$COF` `$PGR` `$RCL` `$UPS` `$FISV` `$AQN` `$FDX` `$LESLQ`\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
+   "date_published": "2026-12-30T12:00:39.360Z",
+   "tags": [
+    "stocks",
+    "COF",
+    "PGR",
+    "RCL",
+    "UPS",
+    "FISV",
+    "AQN",
+    "FDX",
+    "LESLQ"
+   ]
+  },
+  {
    "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
    "title": "UN warns heavy rain worsens conditions for displaced Palestinians in Gaza",
@@ -528,50 +585,6 @@
    "date_published": "2026-12-29T06:02:13.304Z",
    "tags": [
     "markets"
-   ]
-  },
-  {
-   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
-   "title": "Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war",
-   "summary": "The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify.",
-   "content_text": "---\ntitle: \"Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war\"\ndate: \"2026-12-29T06:01:13.307Z\"\ndesk: \"economy\"\nsummary: \"The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news\"\nsources: [\"https://t.co/lmTtgBEP29\"]\nwriter: \"AI (openrouter/free)\"\nverified: false\n---\n\n# Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war\n\n🏛️ **Economy** · 2026-12-29 06:01 UTC\n\n> The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify.\n\n## Key points\n- Chatham House experts aim to identify key moments and major flashpoints for 2027.\n- The analysis appears in the winter issue of The World Today, Chatham House's international affairs magazine.\n- Russia's hybrid war against Europe is reported to be continuing to escalate.\n\n## The story\nChatham House experts have turned their attention to the year 2027, aiming to pinpoint the key moments and major flashpoints that are likely to shape international affairs. Their analysis appears in the winter edition of The World Today, the official magazine of Chatham House.\n\nThe publication notes that Russia's hybrid war against Europe is continuing to escalate, adding urgency to the experts' forward-looking assessment. By examining potential developments, the experts seek to provide insight into the geopolitical landscape ahead.\n\n## Why it matters\nUnderstanding possible 2027 flashpoints can help policymakers anticipate and respond to evolving security challenges.\n\n## Sources\n- <https://t.co/lmTtgBEP29>\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
-   "date_published": "2026-12-29T06:01:13.307Z",
-   "tags": [
-    "economy"
-   ]
-  },
-  {
-   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
-   "title": "Cubans March With Díaz-Canel to Condemn US Strikes",
-   "summary": "Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression.",
-   "content_text": "---\ntitle: \"Cubans March With Díaz-Canel to Condemn US Strikes\"\ndate: \"2026-12-29T05:48:13.298Z\"\ndesk: \"economy\"\nsummary: \"Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news\"\nsources: []\nwriter: \"AI (nvidia/nemotron-3.5-super-vl:free)\"\nverified: false\n---\n\n# Cubans March With Díaz-Canel to Condemn US Strikes\n\n🏛️ **Economy** · 2026-12-29 05:48 UTC\n\n> Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression.\n\n## Key points\n- Thousands of Cubans marched in Havana with President Miguel Díaz-Canel\n- The march condemned US strikes on Cuba\n- Díaz-Canel said Cuba will defend itself against further aggression\n\n## The story\nThousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. The demonstration brought the president together with large numbers of participants in the capital.\n\nDíaz-Canel said Cuba will defend itself against further aggression. He made the statement during the march as participants voiced opposition to the strikes.\n\n## Why it matters\nThe march shows public alignment between the Cuban leadership and citizens in opposing the strikes. Díaz-Canel's statement signals a stance of readiness against further action.\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
-   "date_published": "2026-12-29T05:48:13.298Z",
-   "tags": [
-    "economy"
-   ]
-  },
-  {
-   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
-   "title": "Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining",
-   "summary": "A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.",
-   "content_text": "---\ntitle: \"Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining\"\ndate: \"2026-12-29T03:58:11.565Z\"\ndesk: \"crypto\"\nsummary: \"A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news-tv\"\nsources: []\nwriter: \"AI (nvidia/nemotron-3.5-super-vl:free)\"\nverified: false\n---\n\n# Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining\n\n🪙 **Crypto** · 2026-12-29 03:58 UTC\n\n> A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027.\n\n## Key points\n- Vladimir Putin signed a new law on unregistered crypto mining\n- Prison terms of up to five years are allowed for unregistered miners\n- The law starts on January 8, 2027\n\n## The story\nRussia has signed a new law targeting unregistered cryptocurrency mining. The legislation was signed by Vladimir Putin and allows prison terms of up to five years for unregistered miners.\n\nThe law is set to start on January 8, 2027. The post asks whether stricter penalties will push more Russian miners out of the market. It includes hashtags related to Russia, crypto mining, Bitcoin, and crypto regulation.\n\n## Why it matters\nThe law introduces criminal penalties for unregistered mining in Russia.\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
-   "date_published": "2026-12-29T03:58:11.565Z",
-   "tags": [
-    "crypto"
-   ]
-  },
-  {
-   "id": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
-   "title": "Democrats pledge to curb Trump's war powers if they gain Congress",
-   "summary": "Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba.",
-   "content_text": "---\ntitle: \"Democrats pledge to curb Trump's war powers if they gain Congress\"\ndate: \"2026-12-29T03:50:12.654Z\"\ndesk: \"economy\"\nsummary: \"Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba.\"\ntickers: []\nbreaking: false\nsource_channel: \"bwb-news\"\nsources: [\"https://t.co/BN6jiXuK5N\"]\nwriter: \"AI (openrouter/free)\"\nverified: false\n---\n\n# Democrats pledge to curb Trump's war powers if they gain Congress\n\n🏛️ **Economy** · 2026-12-29 03:50 UTC\n\n> Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba.\n\n## Key points\n- Democrats say curbing President Trump’s war powers will be a priority when they take control of Congress.\n- They questioned the administration’s justification for the strikes on Cuba.\n\n## The story\nDemocrats have indicated that limiting President Trump’s war powers will be a top priority if they regain control of Congress.\n\nThe party also highlighted its skepticism toward the administration’s explanation for recent military strikes conducted against Cuba, saying they questioned the justification for those actions. Democrats said they would focus on limiting the president’s war powers once they hold congressional majorities.\n\n## Why it matters\nThis stance signals Democratic intent to rebalance war‑making authority between the executive and legislative branches.\n\n## Sources\n- <https://t.co/BN6jiXuK5N>\n\n---\n<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>\n",
-   "date_published": "2026-12-29T03:50:12.654Z",
-   "tags": [
-    "economy"
    ]
   }
  ]
