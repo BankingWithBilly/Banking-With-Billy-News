@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](../banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md)
+<sub>2026-12-30 15:13 UTC</sub>
+
+Peter Schiff said Puerto Rico’s banking regulator shut down his solvent bank 4.5 years ago as a publicity stunt. He alleged officials tried to frame the innocent institution for facilitating money laundering and tax evasion.
+
 ### [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](../banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md)
 <sub>2026-12-30 08:01 UTC</sub>
 

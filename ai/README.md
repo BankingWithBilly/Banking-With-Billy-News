@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Musk says researchers do not outrank engineers in exchange with LeCun on X](../ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md)
+<sub>2026-12-30 16:04 UTC</sub>
+
+Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering.
+
 ### [Elon Musk says SpaceX software cut AI model training time to 20 days](../ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md)
 <sub>2026-12-30 12:04 UTC</sub>
 

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T14:07:42.802Z",
+ "updatedAt": "2026-12-30T16:08:51.712Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Musk says researchers do not outrank engineers in exchange with LeCun on X",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
+   "publishedAt": "2026-12-30T16:04:44.412Z",
+   "excerpt": "Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering."
+  },
+  {
+   "title": "US new-home supply rises to 9.8 months in November",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
+   "publishedAt": "2026-12-30T16:01:46.767Z",
+   "excerpt": "The monthly supply of new US homes increased by 1.2 months to 9.8 months in November, the third-highest level since February 2009, according to the post. The post says the figure has surged by 3.4 months since November 2025."
+  },
+  {
+   "title": "Sei Labs Developing Open Standard for Autonomous Companies",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
+   "publishedAt": "2026-12-30T15:56:47.316Z",
+   "excerpt": "Sei Labs says it is building an open standard for autonomous companies and has flagged the Giga testnet and a vote on SIP-5 post-quantum security."
+  },
+  {
+   "title": "Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank",
+   "category": "banking",
+   "filePath": "banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
+   "publishedAt": "2026-12-30T15:13:45.160Z",
+   "excerpt": "Peter Schiff said Puerto Rico’s banking regulator shut down his solvent bank 4.5 years ago as a publicity stunt. He alleged officials tried to frame the innocent institution for facilitating money laundering and tax evasion."
+  },
   {
    "title": "Micron Falls as Pentagon Removes CXMT from Military List",
    "category": "stocks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-bloomberg-tv-guests-discuss-us-airstrikes-on-cuban-shipyard-988424.md",
    "publishedAt": "2026-12-28T18:54:08.622Z",
    "excerpt": "Bloomberg Television guests discussed US airstrikes on a Cuban naval shipyard, describing them as a major escalation in the Trump administration’s pressure campaign against Cuba’s Communist government."
-  },
-  {
-   "title": "Citius Pharmaceuticals Reports $9.2 Million in LYMPHIR Revenue",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-citius-pharmaceuticals-reports-9-2-million-in-lymphir-revenue-178770.md",
-   "publishedAt": "2026-12-28T18:54:07.604Z",
-   "excerpt": "Citius Pharmaceuticals completed its first full year as a commercial-stage company with $9.2 million in fiscal 2026 LYMPHIR revenue. November wholesaler purchases rose 50% to 576 units, with higher institutional orders also reported."
-  },
-  {
-   "title": "Steve Hou Challenges Claims of GPU Spot Rental Rate Collapse",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
-   "publishedAt": "2026-12-28T18:52:07.661Z",
-   "excerpt": "Steve Hou has expressed skepticism regarding reports that GPU spot rental rates are dropping by approximately 30%."
-  },
-  {
-   "title": "US 5-Year Note Auction Sells $70 Billion at 4.888% High Yield",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-us-5-year-note-auction-sells-70-billion-at-4-888-high-yield-758495.md",
-   "publishedAt": "2026-12-28T18:03:07.192Z",
-   "excerpt": "The US Treasury sold $70 billion of 5-year notes at a high yield of 4.888%, with a bid-to-cover ratio of 2.26."
-  },
-  {
-   "title": "Palestinian health ministry warns of comprehensive collapse in Gaza hospitals",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-palestinian-health-ministry-warns-of-comprehensive-collapse-in-g-140206.md",
-   "publishedAt": "2026-12-28T18:01:13.290Z",
-   "excerpt": "The Palestinian health ministry has warned of a comprehensive collapse of remaining health services in the Gaza Strip amid an electricity crisis that has reached unprecedented levels in hospitals."
   }
  ]
 }

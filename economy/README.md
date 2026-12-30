@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [US new-home supply rises to 9.8 months in November](../economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md)
+<sub>2026-12-30 16:01 UTC</sub>
+
+The monthly supply of new US homes increased by 1.2 months to 9.8 months in November, the third-highest level since February 2009, according to the post. The post says the figure has surged by 3.4 months since November 2025.
+
 ### [Commentator says Montreux-style deal could give Iran security over waterway access](../economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md)
 <sub>2026-12-30 14:00 UTC</sub>
 
@@ -496,11 +501,6 @@ A boat capsized off Ecuador’s coast, killing at least six people. Three others
 <sub>2026-12-27 23:52 UTC</sub>
 
 The source reported that at least three Israeli air attacks struck Beirut’s southern suburbs a day after Israel killed Hezbollah chief of staff Bilal Abu Issa, and also attacked the Bekaa Valley.
-
-### [Suspected drunk driver rescued after car enters Wisconsin lake](../economy/2026-12-27-suspected-drunk-driver-rescued-after-car-enters-wisconsin-lake-588373.md)
-<sub>2026-12-27 23:41 UTC</sub>
-
-A suspected drunk driver was rescued by firefighters after her car went into a lake in Pleasant Prairie, Wisconsin, one day after Christmas. Police say she now faces five charges.
 
 ---
 [← All desks](../README.md)

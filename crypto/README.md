@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Sei Labs Developing Open Standard for Autonomous Companies](../crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md)
+<sub>2026-12-30 15:56 UTC</sub>
+
+Sei Labs says it is building an open standard for autonomous companies and has flagged the Giga testnet and a vote on SIP-5 post-quantum security.
+
 ### [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](../crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md)
 <sub>2026-12-30 13:21 UTC</sub>
 

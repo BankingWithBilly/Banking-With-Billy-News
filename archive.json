@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T14:07:42.802Z",
+ "updatedAt": "2026-12-30T16:08:51.712Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587864024014655589",
+   "path": "ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
+   "title": "Musk says researchers do not outrank engineers in exchange with LeCun on X",
+   "summary": "Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering.",
+   "desk": "ai",
+   "date": "2026-12-30T16:04:44.412Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/EvrVlaiR91"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md"
+  },
+  {
+   "id": "1587863278917255168",
+   "path": "economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
+   "title": "US new-home supply rises to 9.8 months in November",
+   "summary": "The monthly supply of new US homes increased by 1.2 months to 9.8 months in November, the third-highest level since February 2009, according to the post. The post says the figure has surged by 3.4 months since November 2025.",
+   "desk": "economy",
+   "date": "2026-12-30T16:01:46.767Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md"
+  },
+  {
+   "id": "1587862022928867571",
+   "path": "crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
+   "title": "Sei Labs Developing Open Standard for Autonomous Companies",
+   "summary": "Sei Labs says it is building an open standard for autonomous companies and has flagged the Giga testnet and a vote on SIP-5 post-quantum security.",
+   "desk": "crypto",
+   "date": "2026-12-30T15:56:47.316Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md"
+  },
+  {
+   "id": "1587851192581619814",
+   "path": "banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
+   "title": "Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank",
+   "summary": "Peter Schiff said Puerto Rico’s banking regulator shut down his solvent bank 4.5 years ago as a publicity stunt. He alleged officials tried to frame the innocent institution for facilitating money laundering and tax evasion.",
+   "desk": "banking",
+   "date": "2026-12-30T15:13:45.160Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md"
+  },
   {
    "id": "1587833813982126150",
    "path": "stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",

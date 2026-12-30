@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-290 articles · last updated 2026-12-30 14:07 UTC
+294 articles · last updated 2026-12-30 16:08 UTC
 
 </div>
 
 ## Top story
-### [Micron Falls as Pentagon Removes CXMT from Military List](./stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md)
-Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed Chinese DRAM producer CXMT from its military-company list. Reuters reported U.S.-listed SK Hynix also fell.
+### [Musk says researchers do not outrank engineers in exchange with LeCun on X](./ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md)
+Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 16:01 | 🏛️ Economy | [US new-home supply rises to 9.8 months in November](./economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md) |
+| 12-30 15:56 | 🪙 Crypto | [Sei Labs Developing Open Standard for Autonomous Companies](./crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md) |
+| 12-30 15:13 | 🏦 Banking | [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](./banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md) |
+| 12-30 14:04 | 🏢 Stocks | [Micron Falls as Pentagon Removes CXMT from Military List](./stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md) |
 | 12-30 14:00 | 🏛️ Economy | [Commentator says Montreux-style deal could give Iran security over waterway access](./economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md) |
 | 12-30 13:21 | 🪙 Crypto | [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](./crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md) |
 | 12-30 12:04 | 🏛️ Economy | [Analyst says Israel-Saudi normalisation push 'requires medication'](./economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md) |
@@ -38,10 +42,6 @@ Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed 
 | 12-30 02:01 | 🏛️ Economy | [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md) |
 | 12-30 01:55 | 🏛️ Economy | [Astronauts finish ISS cooling pump replacement, NASA says](./economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md) |
 | 12-30 01:54 | 🏛️ Economy | [Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees](./economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md) |
-| 12-30 01:48 | 🏢 Stocks | [BYD shares rise 5.23% after Beijing announces 2027 EV subsidies](./stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md) |
-| 12-30 00:37 | 🏦 Banking | [Daniel Batten warns 148 banks in 34 countries hacked since November](./banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md) |
-| 12-30 00:04 | 🏢 Stocks | [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](./stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md) |
-| 12-30 00:00 | 🪙 Crypto | [Gold hit records in 2026 as Bitcoin lagged, post says](./crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md) |
 
 ## Desks
 
@@ -49,11 +49,11 @@ Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed 
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 55 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 35 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 25 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 118 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 39 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🪙 [**Crypto**](./crypto/) | 26 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 119 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 40 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 8 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
