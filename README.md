@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-278 articles · last updated 2026-12-30 08:10 UTC
+282 articles · last updated 2026-12-30 10:07 UTC
 
 </div>
 
 ## Top story
-### [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](./banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md)
-Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices.
+### [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](./economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md)
+Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 10:00 | 🪙 Crypto | [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](./crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md) |
+| 12-30 09:56 | 🏢 Stocks | [Cybersecurity stocks rise after Wyoming emergency declaration](./stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md) |
+| 12-30 09:55 | 🏛️ Economy | [Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported](./economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md) |
+| 12-30 08:01 | 🏦 Banking | [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](./banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md) |
 | 12-30 08:00 | 🏛️ Economy | [Iran's Army Vows Immediate Response to Threats](./economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md) |
 | 12-30 07:58 | 🏛️ Economy | [Prominent figures lost in 2026 include O'Hara, Jackson, Hockney](./economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md) |
 | 12-30 07:57 | 🤖 AI | [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](./ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md) |
@@ -38,23 +42,19 @@ Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD
 | 12-29 21:20 | 🏛️ Economy | [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](./economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md) |
 | 12-29 20:01 | 🏛️ Economy | [Nigeria electoral commission determined to press on with elections](./economy/2026-12-29-nigeria-electoral-commission-determined-to-press-on-with-electio-762389.md) |
 | 12-29 20:01 | 🏛️ Economy | [Colombia Surrogacy Industry Draws Lawmaker Questions](./economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md) |
-| 12-29 20:00 | 🏛️ Economy | [US faces criticism at UN over Cuba strikes; Russia, China denounce](./economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md) |
-| 12-29 19:57 | 📈 Markets | [Hedgeye's McCullough says U.S. dollar peak calls are premature](./markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md) |
-| 12-29 18:01 | 🏛️ Economy | [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](./economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md) |
-| 12-29 18:01 | 🏛️ Economy | [Mike Waltz Defends U.S. Military Action Against Cuba at U.N.](./economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 31 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 23 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 114 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏢 [**Stocks**](./stocks/) | 32 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 24 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 116 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 38 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 8 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 16 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

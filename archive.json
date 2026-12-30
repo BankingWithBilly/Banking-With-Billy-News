@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T08:10:37.998Z",
+ "updatedAt": "2026-12-30T10:07:31.465Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587772885588639796",
+   "path": "economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
+   "title": "UN warns heavy rain worsens conditions for displaced Palestinians in Gaza",
+   "summary": "Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions.",
+   "desk": "economy",
+   "date": "2026-12-30T10:02:35.318Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ODKvBxdaq5"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md"
+  },
+  {
+   "id": "1587772408004223027",
+   "path": "crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
+   "title": "Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit",
+   "summary": "Coinbase said hackers stole an estimated $87.5 million from the company in a Christmas Day hack involving a bug in Solana deposit processing. The exchange said no customer funds were affected.",
+   "desk": "crypto",
+   "date": "2026-12-30T10:00:41.453Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md"
+  },
+  {
+   "id": "1587771376054308997",
+   "path": "stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
+   "title": "Cybersecurity stocks rise after Wyoming emergency declaration",
+   "summary": "Cybersecurity shares advanced following Wyoming's state of emergency declaration over recent cyberattacks, underscoring growing investor interest in the sector amid rising digital threats.",
+   "desk": "stocks",
+   "date": "2026-12-30T09:56:35.417Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md"
+  },
+  {
+   "id": "1587771123603607702",
+   "path": "economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
+   "title": "Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported",
+   "summary": "Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be \"free\" and that Marco Rubio is delivering the US's terms to Havana.",
+   "desk": "economy",
+   "date": "2026-12-30T09:55:35.228Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/V0ySYZweMU"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md"
+  },
   {
    "id": "1587742423147221003",
    "path": "banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",

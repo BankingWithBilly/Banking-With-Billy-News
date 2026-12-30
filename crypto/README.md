@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](../crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md)
+<sub>2026-12-30 10:00 UTC</sub>
+
+Coinbase said hackers stole an estimated $87.5 million from the company in a Christmas Day hack involving a bug in Solana deposit processing. The exchange said no customer funds were affected.
+
 ### [Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin](../crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md)
 <sub>2026-12-30 05:50 UTC</sub>
 

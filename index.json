@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T08:10:37.998Z",
+ "updatedAt": "2026-12-30T10:07:31.465Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "UN warns heavy rain worsens conditions for displaced Palestinians in Gaza",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
+   "publishedAt": "2026-12-30T10:02:35.318Z",
+   "excerpt": "Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions."
+  },
+  {
+   "title": "Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
+   "publishedAt": "2026-12-30T10:00:41.453Z",
+   "excerpt": "Coinbase said hackers stole an estimated $87.5 million from the company in a Christmas Day hack involving a bug in Solana deposit processing. The exchange said no customer funds were affected."
+  },
+  {
+   "title": "Cybersecurity stocks rise after Wyoming emergency declaration",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
+   "publishedAt": "2026-12-30T09:56:35.417Z",
+   "excerpt": "Cybersecurity shares advanced following Wyoming's state of emergency declaration over recent cyberattacks, underscoring growing investor interest in the sector amid rising digital threats."
+  },
+  {
+   "title": "Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
+   "publishedAt": "2026-12-30T09:55:35.228Z",
+   "excerpt": "Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be \"free\" and that Marco Rubio is delivering the US's terms to Havana."
+  },
   {
    "title": "Retail Cross-Border Payments Hit USD 40 Trillion in 2024",
    "category": "banking",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-u-s-strategic-petroleum-reserve-hits-lowest-level-since-1982-442137.md",
    "publishedAt": "2026-12-28T16:01:15.591Z",
    "excerpt": "The U.S. Strategic Petroleum Reserve fell to 255.7 million barrels as of Dec. 25, the lowest in weekly records since 1982, the Energy Department said. The reserve has lost 38% of its crude since the Iran war began at the end of February."
-  },
-  {
-   "title": "Trump warns Cuba against retaliation after claimed US strike",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-trump-warns-cuba-against-retaliation-after-claimed-us-strike-008755.md",
-   "publishedAt": "2026-12-28T15:59:06.101Z",
-   "excerpt": "Donald Trump said retaliating would be \"the most foolish thing\" Cuba could do and warned they would be met with a force like they've never seen. He claimed the US launched a precision strike against Cuba to eliminate its offensive drone and missile programme."
-  },
-  {
-   "title": "Quantum Stocks Fall Again Amid Sector Weakness",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
-   "publishedAt": "2026-12-28T15:53:09.216Z",
-   "excerpt": "Quantum stocks declined again, with $RGTI down about 6% and $IONQ and $QBTS both off around 5%, as the group remains shaky after tighter US chip export controls on China dented sentiment."
-  },
-  {
-   "title": "Governor UEDA Speaks on AI and Japan's Economy at Keidanren Event",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-governor-ueda-speaks-on-ai-and-japan-s-economy-at-keidanren-even-850357.md",
-   "publishedAt": "2026-12-28T12:02:04.441Z",
-   "excerpt": "Governor UEDA made a speech titled “AI and Japan’s Economy” at the Meeting of Councillors of Keidanren (Japan Business Federation) on December 24, 2026."
-  },
-  {
-   "title": "Craig Shapiro Says Fed Tightening Into Slowdown, Final Panic Ahead",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
-   "publishedAt": "2026-12-28T12:02:03.984Z",
-   "excerpt": "Craig Shapiro said the Federal Reserve is tightening into a slowdown and that any policy backstop sits far below current market levels. He said the first panic is over but the final one remains ahead."
   }
  ]
 }

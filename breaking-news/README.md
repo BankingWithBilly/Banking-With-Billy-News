@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](../crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md)
+<sub>2026-12-30 10:00 UTC</sub>
+
+Coinbase said hackers stole an estimated $87.5 million from the company in a Christmas Day hack involving a bug in Solana deposit processing. The exchange said no customer funds were affected.
+
 ### [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](../stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md)
 <sub>2026-12-29 17:53 UTC</sub>
 

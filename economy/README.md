@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](../economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md)
+<sub>2026-12-30 10:02 UTC</sub>
+
+Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions.
+
+### [Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported](../economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md)
+<sub>2026-12-30 09:55 UTC</sub>
+
+Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be "free" and that Marco Rubio is delivering the US's terms to Havana.
+
 ### [Iran's Army Vows Immediate Response to Threats](../economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md)
 <sub>2026-12-30 08:00 UTC</sub>
 
@@ -491,16 +501,6 @@ According to Zerohedge, Goldman now projects U.S. debt held by the public at $59
 <sub>2026-12-27 23:30 UTC</sub>
 
 Afghan Foreign Minister Amir Khan Muttaqi told Al Jazeera that Kabul remains committed to talks with Pakistan but called Islamabad’s demands “unacceptable.” He also said Afghan territory will not be used against any other country.
-
-### [Astronauts complete second ISS spacewalk to fix cooling system; more work needed](../economy/2026-12-27-astronauts-complete-second-iss-spacewalk-to-fix-cooling-system-m-499744.md)
-<sub>2026-12-27 23:30 UTC</sub>
-
-Two astronauts carried out a second spacewalk Sunday to repair a broken cooling system on the International Space Station, but NASA said another excursion will be required.
-
-### [Serbia election key moment for student-backed protest movement](../economy/2026-12-27-serbia-election-key-moment-for-student-backed-protest-movement-001377.md)
-<sub>2026-12-27 23:15 UTC</sub>
-
-Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial.
 
 ---
 [← All desks](../README.md)
