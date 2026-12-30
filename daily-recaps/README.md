@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: December 29, 2026](../daily-recaps/2026-12-29.md)
+<sub>2026-12-29 23:59 UTC</sub>
+
+37 stories. Leading: Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin
+
 ### [Daily Recap: December 28, 2026](../daily-recaps/2026-12-28.md)
 <sub>2026-12-28 23:59 UTC</sub>
 

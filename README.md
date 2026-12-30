@@ -5,20 +5,24 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-269 articles · last updated 2026-12-30 02:06 UTC
+274 articles · last updated 2026-12-30 06:06 UTC
 
 </div>
 
 ## Top story
-### [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md)
-A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late.
+### [Humanitarians Call for Sustained Funding and Safe Access in 2027](./economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md)
+Humanitarian organizations say collective efforts from 2026 must continue, but warn that 2027 requires increased funding and safe access to reach more people in need.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 05:50 | 🪙 Crypto | [Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin](./crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md) |
+| 12-30 04:56 | 🤖 AI | [Huawei expects record revenue above 1 trillion yuan in 2026](./ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md) |
+| 12-30 02:01 | 🏛️ Economy | [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md) |
 | 12-30 01:55 | 🏛️ Economy | [Astronauts finish ISS cooling pump replacement, NASA says](./economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md) |
 | 12-30 01:54 | 🏛️ Economy | [Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees](./economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md) |
+| 12-30 01:48 | 🏢 Stocks | [BYD shares rise 5.23% after Beijing announces 2027 EV subsidies](./stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md) |
 | 12-30 00:37 | 🏦 Banking | [Daniel Batten warns 148 banks in 34 countries hacked since November](./banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md) |
 | 12-30 00:04 | 🏢 Stocks | [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](./stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md) |
 | 12-30 00:00 | 🪙 Crypto | [Gold hit records in 2026 as Bitcoin lagged, post says](./crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md) |
@@ -38,24 +42,20 @@ A post says Latin America’s ageing population could hold back economic growth.
 | 12-29 17:53 | 🏢 Stocks | [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](./stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md) |
 | 12-29 16:02 | 🏛️ Economy | [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](./economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md) |
 | 12-29 16:01 | 🏛️ Economy | [China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited](./economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md) |
-| 12-29 15:16 | 📈 Markets | [Kingdom Holding raises $2 billion by divesting shares in 12 companies](./markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md) |
-| 12-29 15:16 | ⚛️ Quantum Computing | [IonQ to join S&P MidCap 400 on January 4; shares up 15%](./quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md) |
-| 12-29 12:00 | 🏛️ Economy | [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](./economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md) |
-| 12-29 11:54 | 🤖 AI | [Indian self-driving startup Minus Zero shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 30 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 22 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 111 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 36 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏢 [**Stocks**](./stocks/) | 31 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 23 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 112 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 37 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 7 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

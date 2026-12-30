@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T02:06:53.352Z",
+ "updatedAt": "2026-12-30T06:06:43.035Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Humanitarians Call for Sustained Funding and Safe Access in 2027",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",
+   "publishedAt": "2026-12-30T06:01:31.981Z",
+   "excerpt": "Humanitarian organizations say collective efforts from 2026 must continue, but warn that 2027 requires increased funding and safe access to reach more people in need."
+  },
+  {
+   "title": "Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md",
+   "publishedAt": "2026-12-30T05:50:32.132Z",
+   "excerpt": "Conor Grogan, a director at Coinbase, has estimated that Satoshi may hold 1,116,702 BTC worth $53.3 billion. The estimate puts the fortune $1 billion higher than previously thought."
+  },
+  {
+   "title": "Huawei expects record revenue above 1 trillion yuan in 2026",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
+   "publishedAt": "2026-12-30T04:56:32.493Z",
+   "excerpt": "Huawei expects record revenue of more than 1 trillion yuan for 2026. Rotating chairman Eric Xu said the company will prioritize AI factories and tackling supply bottlenecks in 2027."
+  },
   {
    "title": "Latin America ageing population may slow growth, post says",
    "category": "economy",
@@ -28,6 +52,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
    "publishedAt": "2026-12-30T01:54:30.410Z",
    "excerpt": "Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters."
+  },
+  {
+   "title": "BYD shares rise 5.23% after Beijing announces 2027 EV subsidies",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md",
+   "publishedAt": "2026-12-30T01:48:30.347Z",
+   "excerpt": "BYD traded at CNY 77.88, up 5.23%, after Beijing announced 2027 subsidies for new-energy vehicle purchases. China auto stocks rose on December 30, 2026, with reports linking the policy to gains in BYD and other automakers."
   },
   {
    "title": "Daniel Batten warns 148 banks in 34 countries hacked since November",
@@ -60,6 +92,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
    "publishedAt": "2026-12-29T23:59:24.867Z",
    "excerpt": "The S&P 500 declined Tuesday, but the 10-day advance/decline line continued rising to its most overbought level in a year, according to Bespoke."
+  },
+  {
+   "title": "Daily Recap: December 29, 2026",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2026-12-29.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-29.md",
+   "publishedAt": "2026-12-29T23:59:00.000Z",
+   "excerpt": "37 stories. Leading: Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin"
   },
   {
    "title": "Five quantum computing stocks to know",
@@ -764,46 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
    "publishedAt": "2026-12-28T11:21:06.596Z",
    "excerpt": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday that she was refused entry into Bangladesh while attempting to return from two years of exile in India."
-  },
-  {
-   "title": "Sanaa residents say fighting is straining families and small businesses",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-sanaa-residents-say-fighting-is-straining-families-and-small-bus-240621.md",
-   "publishedAt": "2026-12-28T11:21:05.514Z",
-   "excerpt": "Residents and small business owners in Sanaa, Yemen, say escalating fighting is leaving families struggling to afford basic necessities and forcing some businesses to close as incomes shrink and customers disappear."
-  },
-  {
-   "title": "Cuba Rejects U.S. Strike Justification, Puts Military on High Alert",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuba-rejects-u-s-strike-justification-puts-military-on-high-aler-523242.md",
-   "publishedAt": "2026-12-28T11:20:04.589Z",
-   "excerpt": "Cuban President Miguel Díaz-Canel denied that Cuba possesses offensive weapons intended to strike U.S. territory and said its armed forces are fully combat-ready after a limited U.S. strike injured one person."
-  },
-  {
-   "title": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-nvidia-expects-sales-to-grow-about-75-next-fiscal-year-to-roughl-341628.md",
-   "publishedAt": "2026-12-28T11:02:03.406Z",
-   "excerpt": "Nvidia expects sales to grow about 75% next fiscal year to roughly $740 billion, according to the post. That would make it the third-largest US company by sales, behind Amazon and Walmart."
-  },
-  {
-   "title": "Korea birth rate reported as lowest in OECD at 0.8",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-korea-birth-rate-reported-as-lowest-in-oecd-at-0-8-426408.md",
-   "publishedAt": "2026-12-28T11:01:10.701Z",
-   "excerpt": "A source post states that Korea's birth rate is the lowest in the OECD at 0.8 children per woman in 2025. It asks what factors are contributing to the decline and what Korea has been doing to tackle it, with a link to more reading."
-  },
-  {
-   "title": "UN Secretary-General Guterres steps down Thursday after a decade",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
-   "publishedAt": "2026-12-28T11:01:09.720Z",
-   "excerpt": "Antonio Guterres is stepping down on Thursday after a decade running the UN, according to a post that described his legacy as tainted by unresolved conflicts and institutional rot."
   }
  ]
 }

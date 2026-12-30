@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Humanitarians Call for Sustained Funding and Safe Access in 2027](../economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md)
+<sub>2026-12-30 06:01 UTC</sub>
+
+Humanitarian organizations say collective efforts from 2026 must continue, but warn that 2027 requires increased funding and safe access to reach more people in need.
+
 ### [Latin America ageing population may slow growth, post says](../economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md)
 <sub>2026-12-30 02:01 UTC</sub>
 
@@ -496,11 +501,6 @@ Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s b
 <sub>2026-12-27 23:03 UTC</sub>
 
 President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China.
-
-### [Radomir Saicic projected to win Serbia presidential election](../economy/2026-12-27-radomir-saicic-projected-to-win-serbia-presidential-election-551334.md)
-<sub>2026-12-27 23:00 UTC</sub>
-
-A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote.
 
 ---
 [← All desks](../README.md)

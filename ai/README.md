@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Huawei expects record revenue above 1 trillion yuan in 2026](../ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md)
+<sub>2026-12-30 04:56 UTC</sub>
+
+Huawei expects record revenue of more than 1 trillion yuan for 2026. Rotating chairman Eric Xu said the company will prioritize AI factories and tackling supply bottlenecks in 2027.
+
 ### [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](../ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
 <sub>2026-12-29 22:01 UTC</sub>
 

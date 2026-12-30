@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin](../crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md)
+<sub>2026-12-30 05:50 UTC</sub>
+
+Conor Grogan, a director at Coinbase, has estimated that Satoshi may hold 1,116,702 BTC worth $53.3 billion. The estimate puts the fortune $1 billion higher than previously thought.
+
 ### [Gold hit records in 2026 as Bitcoin lagged, post says](../crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md)
 <sub>2026-12-30 00:00 UTC</sub>
 

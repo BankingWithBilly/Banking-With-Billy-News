@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [BYD shares rise 5.23% after Beijing announces 2027 EV subsidies](../stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md)
+<sub>2026-12-30 01:48 UTC</sub>
+
+BYD traded at CNY 77.88, up 5.23%, after Beijing announced 2027 subsidies for new-energy vehicle purchases. China auto stocks rose on December 30, 2026, with reports linking the policy to gains in BYD and other automakers.
+
 ### [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](../stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md)
 <sub>2026-12-30 00:04 UTC</sub>
 
