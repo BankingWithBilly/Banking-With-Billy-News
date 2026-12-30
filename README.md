@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-274 articles · last updated 2026-12-30 06:06 UTC
+278 articles · last updated 2026-12-30 08:10 UTC
 
 </div>
 
 ## Top story
-### [Humanitarians Call for Sustained Funding and Safe Access in 2027](./economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md)
-Humanitarian organizations say collective efforts from 2026 must continue, but warn that 2027 requires increased funding and safe access to reach more people in need.
+### [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](./banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md)
+Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 08:00 | 🏛️ Economy | [Iran's Army Vows Immediate Response to Threats](./economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md) |
+| 12-30 07:58 | 🏛️ Economy | [Prominent figures lost in 2026 include O'Hara, Jackson, Hockney](./economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md) |
+| 12-30 07:57 | 🤖 AI | [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](./ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md) |
+| 12-30 06:01 | 🏛️ Economy | [Humanitarians Call for Sustained Funding and Safe Access in 2027](./economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md) |
 | 12-30 05:50 | 🪙 Crypto | [Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin](./crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md) |
 | 12-30 04:56 | 🤖 AI | [Huawei expects record revenue above 1 trillion yuan in 2026](./ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md) |
 | 12-30 02:01 | 🏛️ Economy | [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md) |
@@ -38,10 +42,6 @@ Humanitarian organizations say collective efforts from 2026 must continue, but w
 | 12-29 19:57 | 📈 Markets | [Hedgeye's McCullough says U.S. dollar peak calls are premature](./markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md) |
 | 12-29 18:01 | 🏛️ Economy | [Venezuela Fell In Line After Maduro Capture; Cuba May Resist](./economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md) |
 | 12-29 18:01 | 🏛️ Economy | [Mike Waltz Defends U.S. Military Action Against Cuba at U.N.](./economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md) |
-| 12-29 17:56 | 🤖 AI | [Alex Jones alleges Google AI code theft and Anthropic scanner](./ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md) |
-| 12-29 17:53 | 🏢 Stocks | [Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures](./stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md) |
-| 12-29 16:02 | 🏛️ Economy | [Analyst: Havana seeking to avoid escalation but not ready to deal with Washington](./economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md) |
-| 12-29 16:01 | 🏛️ Economy | [China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited](./economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md) |
 
 ## Desks
 
@@ -50,10 +50,10 @@ Humanitarian organizations say collective efforts from 2026 must continue, but w
 | 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 31 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 23 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 112 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 37 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 114 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 38 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 7 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 8 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |
 

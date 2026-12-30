@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T06:06:43.035Z",
+ "updatedAt": "2026-12-30T08:10:37.998Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587742423147221003",
+   "path": "banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
+   "title": "Retail Cross-Border Payments Hit USD 40 Trillion in 2024",
+   "summary": "Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices.",
+   "desk": "banking",
+   "date": "2026-12-30T08:01:32.506Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/HU904Inics"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md"
+  },
+  {
+   "id": "1587742181781672037",
+   "path": "economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
+   "title": "Iran's Army Vows Immediate Response to Threats",
+   "summary": "Iran's army said it will respond immediately and decisively to any threat or act of aggression to defend the country's independence, security and territorial integrity.",
+   "desk": "economy",
+   "date": "2026-12-30T08:00:34.960Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ipTov7KPwg"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md"
+  },
+  {
+   "id": "1587741669057363978",
+   "path": "economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
+   "title": "Prominent figures lost in 2026 include O'Hara, Jackson, Hockney",
+   "summary": "A post lists Catherine O'Hara, Jesse Jackson and David Hockney among prominent figures the world lost in 2026.",
+   "desk": "economy",
+   "date": "2026-12-30T07:58:32.717Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md"
+  },
+  {
+   "id": "1587741417340403744",
+   "path": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "title": "Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards",
+   "summary": "Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin.",
+   "desk": "ai",
+   "date": "2026-12-30T07:57:32.703Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md"
+  },
   {
    "id": "1587712221956538469",
    "path": "economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",

@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](../ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md)
+<sub>2026-12-30 07:57 UTC</sub>
+
+Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin.
+
 ### [Huawei expects record revenue above 1 trillion yuan in 2026](../ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md)
 <sub>2026-12-30 04:56 UTC</sub>
 

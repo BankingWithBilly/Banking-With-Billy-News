@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](../banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md)
+<sub>2026-12-30 08:01 UTC</sub>
+
+Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices.
+
 ### [Daniel Batten warns 148 banks in 34 countries hacked since November](../banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md)
 <sub>2026-12-30 00:37 UTC</sub>
 

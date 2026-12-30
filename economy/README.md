@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Iran's Army Vows Immediate Response to Threats](../economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md)
+<sub>2026-12-30 08:00 UTC</sub>
+
+Iran's army said it will respond immediately and decisively to any threat or act of aggression to defend the country's independence, security and territorial integrity.
+
+### [Prominent figures lost in 2026 include O'Hara, Jackson, Hockney](../economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md)
+<sub>2026-12-30 07:58 UTC</sub>
+
+A post lists Catherine O'Hara, Jesse Jackson and David Hockney among prominent figures the world lost in 2026.
+
 ### [Humanitarians Call for Sustained Funding and Safe Access in 2027](../economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md)
 <sub>2026-12-30 06:01 UTC</sub>
 
@@ -491,16 +501,6 @@ Two astronauts carried out a second spacewalk Sunday to repair a broken cooling 
 <sub>2026-12-27 23:15 UTC</sub>
 
 Reuters World News, with @cwalljasper, explains why today's election is a key moment for Serbia's student-backed protest movement despite the presidency being ceremonial.
-
-### [Gita Gopinath Says She Would Avoid ECB-ESM Plan to Lower France’s Borrowing Costs](../economy/2026-12-27-gita-gopinath-says-she-would-avoid-ecb-esm-plan-to-lower-france-339161.md)
-<sub>2026-12-27 23:12 UTC</sub>
-
-Gita Gopinath said she would avoid an ECB-ESM plan that would lower France’s borrowing costs. The proposal would require France to commit to reducing its primary deficit to zero over five years.
-
-### [Trump Vows Not to Sign AI Chip Export Restriction Bill](../economy/2026-12-27-trump-vows-not-to-sign-ai-chip-export-restriction-bill-795403.md)
-<sub>2026-12-27 23:03 UTC</sub>
-
-President Trump says he will not sign the Export Controls Modernization Act of 2026, arguing the AI chip export restrictions would harm American farmers and damage relations with China.
 
 ---
 [← All desks](../README.md)

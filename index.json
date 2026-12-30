@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T06:06:43.035Z",
+ "updatedAt": "2026-12-30T08:10:37.998Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Retail Cross-Border Payments Hit USD 40 Trillion in 2024",
+   "category": "banking",
+   "filePath": "banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
+   "publishedAt": "2026-12-30T08:01:32.506Z",
+   "excerpt": "Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices."
+  },
+  {
+   "title": "Iran's Army Vows Immediate Response to Threats",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
+   "publishedAt": "2026-12-30T08:00:34.960Z",
+   "excerpt": "Iran's army said it will respond immediately and decisively to any threat or act of aggression to defend the country's independence, security and territorial integrity."
+  },
+  {
+   "title": "Prominent figures lost in 2026 include O'Hara, Jackson, Hockney",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
+   "publishedAt": "2026-12-30T07:58:32.717Z",
+   "excerpt": "A post lists Catherine O'Hara, Jesse Jackson and David Hockney among prominent figures the world lost in 2026."
+  },
+  {
+   "title": "Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "publishedAt": "2026-12-30T07:57:32.703Z",
+   "excerpt": "Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin."
+  },
   {
    "title": "Humanitarians Call for Sustained Funding and Safe Access in 2027",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-craig-shapiro-says-fed-tightening-into-slowdown-final-panic-ahea-922427.md",
    "publishedAt": "2026-12-28T12:02:03.984Z",
    "excerpt": "Craig Shapiro said the Federal Reserve is tightening into a slowdown and that any policy backstop sits far below current market levels. He said the first panic is over but the final one remains ahead."
-  },
-  {
-   "title": "Hollywood Appears to Make Peace With AI as Voices Urge Moviemakers to Adopt It",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
-   "publishedAt": "2026-12-28T12:01:12.740Z",
-   "excerpt": "The post says Hollywood appears to have begun making peace with artificial intelligence. It also says a growing number of voices are urging moviemakers to get on board with the technology or risk being left behind."
-  },
-  {
-   "title": "Rocket Lab Stock Rebounds 22.8% on FCC Clearance and Iridium Deal",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-rocket-lab-stock-rebounds-22-8-on-fcc-clearance-and-iridium-deal-259157.md",
-   "publishedAt": "2026-12-28T12:01:03.859Z",
-   "excerpt": "Rocket Lab shares rebounded 22.8% after FCC clearance and the closing of an approximately $8 billion Iridium acquisition. The deal adds a 66-satellite constellation, L-band spectrum rights, and 2.62 million subscribers."
-  },
-  {
-   "title": "Cuban President Says Forces Combat-Ready After U.S. Strike",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-president-says-forces-combat-ready-after-u-s-strike-684705.md",
-   "publishedAt": "2026-12-28T11:28:03.577Z",
-   "excerpt": "Cuban President Miguel Díaz-Canel said his country's armed forces are fully combat-ready after a U.S. military strike on Havana. He said American military aircraft struck a Cuban military facility, damaging infrastructure, injuring one person, and sparking a fire."
-  },
-  {
-   "title": "Ousted Bangladesh PM Sheikh Hasina Says She Was Refused Entry",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladesh-pm-sheikh-hasina-says-she-was-refused-entry-604447.md",
-   "publishedAt": "2026-12-28T11:21:06.596Z",
-   "excerpt": "Ousted Bangladesh prime minister Sheikh Hasina said on Monday that she was refused entry into Bangladesh while attempting to return from two years of exile in India."
   }
  ]
 }
