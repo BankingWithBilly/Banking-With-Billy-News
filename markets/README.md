@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](../markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md)
+<sub>2026-12-30 22:01 UTC</sub>
+
+A US federal judge has ruled that President Donald Trump is likely violating the Constitution by charging subscribers $100,000 a month for early access to his Truth Social posts, which are described as often market-moving.
+
 ### [VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year](../markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md)
 <sub>2026-12-30 18:00 UTC</sub>
 

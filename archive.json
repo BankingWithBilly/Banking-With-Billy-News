@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T20:08:32.023Z",
+ "updatedAt": "2026-12-30T22:07:55.094Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587953884268208198",
+   "path": "markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
+   "title": "Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription",
+   "summary": "A US federal judge has ruled that President Donald Trump is likely violating the Constitution by charging subscribers $100,000 a month for early access to his Truth Social posts, which are described as often market-moving.",
+   "desk": "markets",
+   "date": "2026-12-30T22:01:48.766Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/RDE6m3uodj"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md"
+  },
+  {
+   "id": "1587953127171039264",
+   "path": "economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md",
+   "title": "Alan Reynolds disputes claim that capital earns over half of U.S. income",
+   "summary": "Alan Reynolds argues that U.S. labor’s share of income has not fallen sharply, contesting assertions that capital owners earn more than half of total income and citing Erica York’s graph as a more accurate measure.",
+   "desk": "economy",
+   "date": "2026-12-30T21:58:48.260Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md"
+  },
+  {
+   "id": "1587951874424705085",
+   "path": "economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md",
+   "title": "Report: Israel told Trump about Iran drones in Cuba",
+   "summary": "A report said Israel told Trump about Iran drones in Cuba. Rep. Mike Lawler said attack drones in Cuba would pose a serious threat to the U.S.",
+   "desk": "economy",
+   "date": "2026-12-30T21:53:49.582Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md"
+  },
+  {
+   "id": "1587925445163360307",
+   "path": "stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md",
+   "title": "Goldman Sachs expects S&P 500 earnings growth to decelerate",
+   "summary": "Goldman Sachs expects S&P 500 earnings growth to decelerate even as the macro backdrop remains broadly supportive, according to an outlook summary shared by Axel Merk.",
+   "desk": "stocks",
+   "date": "2026-12-30T20:08:48.355Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md"
+  },
   {
    "id": "1587923683953873050",
    "path": "economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",

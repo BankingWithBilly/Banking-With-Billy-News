@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Alan Reynolds disputes claim that capital earns over half of U.S. income](../economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md)
+<sub>2026-12-30 21:58 UTC</sub>
+
+Alan Reynolds argues that U.S. labor’s share of income has not fallen sharply, contesting assertions that capital owners earn more than half of total income and citing Erica York’s graph as a more accurate measure.
+
+### [Report: Israel told Trump about Iran drones in Cuba](../economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md)
+<sub>2026-12-30 21:53 UTC</sub>
+
+A report said Israel told Trump about Iran drones in Cuba. Rep. Mike Lawler said attack drones in Cuba would pose a serious threat to the U.S.
+
 ### [Nearly a quarter of EU teenagers vape, report finds](../economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md)
 <sub>2026-12-30 20:01 UTC</sub>
 
@@ -491,16 +501,6 @@ Crews are installing new Waterford crystals on the 12,350-pound Times Square bal
 <sub>2026-12-28 01:01 UTC</sub>
 
 Economist Brian Albrecht said a Wall Street Journal story missed a key point about competitive markets responding to industry-wide cost shocks. He also said the analysis lacked price data and a counterfactual baseline.
-
-### [Police officer killed, another injured in Bangladesh riots ahead of Hasina return](../economy/2026-12-28-police-officer-killed-another-injured-in-bangladesh-riots-ahead-179369.md)
-<sub>2026-12-28 01:01 UTC</sub>
-
-A police officer was shot dead and another injured during riots in Bangladesh ahead of former Prime Minister Sheikh Hasina’s expected return from exile in India. Prosecutors say she faces arrest if she crosses the border.
-
-### [Young Israeli man calls for death of Arabs, exclusion from country](../economy/2026-12-28-young-israeli-man-calls-for-death-of-arabs-exclusion-from-countr-931391.md)
-<sub>2026-12-28 00:41 UTC</sub>
-
-A young Israeli man called for the death of Arabs and said no Arab should be allowed to enter Israel. He also called for the names of those he labelled 'terrorists' to be erased.
 
 ---
 [← All desks](../README.md)

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-302 articles · last updated 2026-12-30 20:08 UTC
+306 articles · last updated 2026-12-30 22:07 UTC
 
 </div>
 
 ## Top story
-### [Nearly a quarter of EU teenagers vape, report finds](./economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md)
-Nearly one in four teenagers in the EU vapes, according to Health at a Glance: Europe 2026. Smoking rates have fallen in most EU countries over the past decade, but concerns remain about vaping leading to tobacco use among young people.
+### [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](./markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md)
+A US federal judge has ruled that President Donald Trump is likely violating the Constitution by charging subscribers $100,000 a month for early access to his Truth Social posts, which are described as often market-moving.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 21:58 | 🏛️ Economy | [Alan Reynolds disputes claim that capital earns over half of U.S. income](./economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md) |
+| 12-30 21:53 | 🏛️ Economy | [Report: Israel told Trump about Iran drones in Cuba](./economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md) |
+| 12-30 20:08 | 🏢 Stocks | [Goldman Sachs expects S&P 500 earnings growth to decelerate](./stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md) |
+| 12-30 20:01 | 🏛️ Economy | [Nearly a quarter of EU teenagers vape, report finds](./economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md) |
 | 12-30 20:00 | 🏛️ Economy | [Oil demand projected to grow across multiple sectors through 2050](./economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md) |
 | 12-30 20:00 | 🏛️ Economy | [DRC Ebola Outbreak Records Over 14,000 Cases and 7,184 Deaths](./economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md) |
 | 12-30 19:57 | 🏛️ Economy | [Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP](./economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md) |
@@ -38,19 +42,15 @@ Nearly one in four teenagers in the EU vapes, according to Health at a Glance: E
 | 12-30 10:02 | 🏛️ Economy | [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](./economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md) |
 | 12-30 10:00 | 🪙 Crypto | [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](./crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md) |
 | 12-30 09:56 | 🏢 Stocks | [Cybersecurity stocks rise after Wyoming emergency declaration](./stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md) |
-| 12-30 09:55 | 🏛️ Economy | [Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported](./economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md) |
-| 12-30 09:01 | 🏢 Stocks | [U.S. Stock Futures Mixed Ahead of Fed Minutes](./stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md) |
-| 12-30 08:01 | 🏦 Banking | [Retail Cross-Border Payments Hit USD 40 Trillion in 2024](./banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md) |
-| 12-30 08:00 | 🏛️ Economy | [Iran's Army Vows Immediate Response to Threats](./economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 56 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 36 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 57 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 37 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 27 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 124 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 126 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 40 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Goldman Sachs expects S&P 500 earnings growth to decelerate](../stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md)
+<sub>2026-12-30 20:08 UTC</sub>
+
+Goldman Sachs expects S&P 500 earnings growth to decelerate even as the macro backdrop remains broadly supportive, according to an outlook summary shared by Axel Merk.
+
 ### [Cypherpunk Technologies Stock Rises 23.61% to $19.84](../stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md)
 <sub>2026-12-30 17:15 UTC</sub>
 
