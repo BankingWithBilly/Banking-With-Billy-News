@@ -1,8 +1,62 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T00:08:28.109Z",
+ "updatedAt": "2026-12-30T02:06:53.352Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587651818387935332",
+   "path": "economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
+   "title": "Latin America ageing population may slow growth, post says",
+   "summary": "A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late.",
+   "desk": "economy",
+   "date": "2026-12-30T02:01:30.648Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/NPNKnnrBn0"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md"
+  },
+  {
+   "id": "1587650307377070312",
+   "path": "economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
+   "title": "Astronauts finish ISS cooling pump replacement, NASA says",
+   "summary": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally.",
+   "desk": "economy",
+   "date": "2026-12-30T01:55:30.395Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md"
+  },
+  {
+   "id": "1587650055782006986",
+   "path": "economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
+   "title": "Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees",
+   "summary": "Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters.",
+   "desk": "economy",
+   "date": "2026-12-30T01:54:30.410Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md"
+  },
+  {
+   "id": "1587630685055754492",
+   "path": "banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
+   "title": "Daniel Batten warns 148 banks in 34 countries hacked since November",
+   "summary": "Daniel Batten says 148 banks across 34 countries have reportedly been breached since Nov. 1 and warns banking networks could become a major source of scams.",
+   "desk": "banking",
+   "date": "2026-12-30T00:37:32.069Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md"
+  },
   {
    "id": "1587622377339097219",
    "path": "stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",

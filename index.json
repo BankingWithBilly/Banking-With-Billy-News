@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T00:08:28.109Z",
+ "updatedAt": "2026-12-30T02:06:53.352Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Latin America ageing population may slow growth, post says",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
+   "publishedAt": "2026-12-30T02:01:30.648Z",
+   "excerpt": "A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late."
+  },
+  {
+   "title": "Astronauts finish ISS cooling pump replacement, NASA says",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
+   "publishedAt": "2026-12-30T01:55:30.395Z",
+   "excerpt": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally."
+  },
+  {
+   "title": "Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees",
+   "category": "economy",
+   "filePath": "economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
+   "publishedAt": "2026-12-30T01:54:30.410Z",
+   "excerpt": "Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters."
+  },
+  {
+   "title": "Daniel Batten warns 148 banks in 34 countries hacked since November",
+   "category": "banking",
+   "filePath": "banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
+   "publishedAt": "2026-12-30T00:37:32.069Z",
+   "excerpt": "Daniel Batten says 148 banks across 34 countries have reportedly been breached since Nov. 1 and warns banking networks could become a major source of scams."
+  },
   {
    "title": "Sherritt Seeks US Treasury Approval to Restart Cuba Operations",
    "category": "stocks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-un-secretary-general-guterres-steps-down-thursday-after-a-decade-675040.md",
    "publishedAt": "2026-12-28T11:01:09.720Z",
    "excerpt": "Antonio Guterres is stepping down on Thursday after a decade running the UN, according to a post that described his legacy as tainted by unresolved conflicts and institutional rot."
-  },
-  {
-   "title": "China's 2025 export controls on rare earth elements target US",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-china-s-2025-export-controls-on-rare-earth-elements-target-us-217533.md",
-   "publishedAt": "2026-12-28T11:01:07.695Z",
-   "excerpt": "In 2025 China imposed export controls on rare earth elements vital to US vehicles, aerospace, electronics and defence, prompting Donald Trump to climb down on Liberation Day tariffs."
-  },
-  {
-   "title": "Ousted Bangladeshi PM unlikely to return until government changes, son says",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-ousted-bangladeshi-pm-unlikely-to-return-until-government-change-298355.md",
-   "publishedAt": "2026-12-28T10:45:04.303Z",
-   "excerpt": "Sheikh Hasina is unlikely to attempt another return home until the government changes, her son Sajeeb Wazed told Reuters."
-  },
-  {
-   "title": "India sheltering Sheikh Hasina and refusing extradition strains ties with Dhaka",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-india-sheltering-sheikh-hasina-and-refusing-extradition-strains-996106.md",
-   "publishedAt": "2026-12-28T10:43:03.263Z",
-   "excerpt": "India’s decision to shelter Sheikh Hasina and its refusal to extradite her, despite repeated demands from Dhaka, have strained relations between the two neighbouring countries."
-  },
-  {
-   "title": "Prediction markets put U.S. recession odds near 25%",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-prediction-markets-put-u-s-recession-odds-near-25-187969.md",
-   "publishedAt": "2026-12-28T10:41:08.424Z",
-   "excerpt": "The post says prediction markets put the chance of a recession in America in the coming year at nearly 25%, a scenario it says could take down the global economy. It asks what the world can do to avoid a crash."
   }
  ]
 }

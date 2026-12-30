@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-265 articles · last updated 2026-12-30 00:08 UTC
+269 articles · last updated 2026-12-30 02:06 UTC
 
 </div>
 
 ## Top story
-### [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](./stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md)
-Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times.
+### [Latin America ageing population may slow growth, post says](./economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md)
+A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-30 01:55 | 🏛️ Economy | [Astronauts finish ISS cooling pump replacement, NASA says](./economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md) |
+| 12-30 01:54 | 🏛️ Economy | [Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees](./economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md) |
+| 12-30 00:37 | 🏦 Banking | [Daniel Batten warns 148 banks in 34 countries hacked since November](./banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md) |
+| 12-30 00:04 | 🏢 Stocks | [Sherritt Seeks US Treasury Approval to Restart Cuba Operations](./stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md) |
 | 12-30 00:00 | 🪙 Crypto | [Gold hit records in 2026 as Bitcoin lagged, post says](./crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md) |
 | 12-29 23:59 | 🏢 Stocks | [S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level](./stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md) |
 | 12-29 23:23 | ⚛️ Quantum Computing | [Five quantum computing stocks to know](./quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md) |
@@ -38,10 +42,6 @@ Sherritt International is seeking US Treasury approval to restart its Cuba opera
 | 12-29 15:16 | ⚛️ Quantum Computing | [IonQ to join S&P MidCap 400 on January 4; shares up 15%](./quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md) |
 | 12-29 12:00 | 🏛️ Economy | [Kremlin says Trump did not tell Putin about US strikes on Cuba in advance](./economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md) |
 | 12-29 11:54 | 🤖 AI | [Indian self-driving startup Minus Zero shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
-| 12-29 11:12 | 🤖 AI | [Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says](./ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md) |
-| 12-29 10:57 | 🪙 Crypto | [Robert Breedlove Reflects on Decades in Bitcoin and Money](./crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md) |
-| 12-29 08:04 | 📈 Markets | [African companies increase use of capital markets for financing](./markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md) |
-| 12-29 08:01 | 🏛️ Economy | [Theresa May advises Andy Burnham against rejoining EU](./economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md) |
 
 ## Desks
 
@@ -50,10 +50,10 @@ Sherritt International is seeking US Treasury approval to restart its Cuba opera
 | 📈 [**Markets**](./markets/) | 54 | 2026-12-29 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 30 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 22 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 108 | 2026-12-29 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 111 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 36 | 2026-12-29 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 6 | 2026-12-29 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 7 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 15 | 2026-12-29 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 4 | 2026-12-28 | End-of-day summaries, market wraps, and daily broadcast digests. |
 

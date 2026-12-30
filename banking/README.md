@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Daniel Batten warns 148 banks in 34 countries hacked since November](../banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md)
+<sub>2026-12-30 00:37 UTC</sub>
+
+Daniel Batten says 148 banks across 34 countries have reportedly been breached since Nov. 1 and warns banking networks could become a major source of scams.
+
 ### [India Tightens Crackdown on Fraudulent Digital Loan Apps](../banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md)
 <sub>2026-12-29 07:31 UTC</sub>
 

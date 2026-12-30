@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Latin America ageing population may slow growth, post says](../economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md)
+<sub>2026-12-30 02:01 UTC</sub>
+
+A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late.
+
+### [Astronauts finish ISS cooling pump replacement, NASA says](../economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md)
+<sub>2026-12-30 01:55 UTC</sub>
+
+NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally.
+
+### [Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees](../economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md)
+<sub>2026-12-30 01:54 UTC</sub>
+
+Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters.
+
 ### [Bitcoin billionaire proposes private city covering nearly 12% of Nevis](../economy/2026-12-29-bitcoin-billionaire-proposes-private-city-covering-nearly-12-of-848648.md)
 <sub>2026-12-29 21:20 UTC</sub>
 
@@ -486,21 +501,6 @@ President Trump says he will not sign the Export Controls Modernization Act of 2
 <sub>2026-12-27 23:00 UTC</sub>
 
 A source post says student-backed chemistry professor Radomir Saicic is projected to win Serbia's presidential election with 83.7 percent of the vote.
-
-### [America Celebrates 250th Birthday With UFC, IndyCars, and Fireworks](../economy/2026-12-27-america-celebrates-250th-birthday-with-ufc-indycars-and-firework-364966.md)
-<sub>2026-12-27 23:00 UTC</sub>
-
-The United States celebrated its 250th year in 2026 with events including UFC on the South Lawn, IndyCar races past the Capitol, and fireworks at Mount Rushmore. President Trump said “The best is yet to come.”
-
-### [Dr Hussam Abu Safia enters third year in Israeli detention without charge](../economy/2026-12-27-dr-hussam-abu-safia-enters-third-year-in-israeli-detention-witho-277644.md)
-<sub>2026-12-27 22:03 UTC</sub>
-
-Dr Hussam Abu Safia, director of Gaza’s Kamal Adwan Hospital, is entering his third year in Israeli detention without charge or trial. His family and rights groups warn of deteriorating health, reported torture and prolonged solitary confinement, and demand his release.
-
-### [Surveillance Footage Shows Panic at New Jersey Mall After Gunfire](../economy/2026-12-27-surveillance-footage-shows-panic-at-new-jersey-mall-after-gunfir-098031.md)
-<sub>2026-12-27 21:09 UTC</sub>
-
-Surveillance footage from American Dream Mall in East Rutherford, New Jersey, shows shoppers scrambling for cover after gunfire. The video was shared as an update capturing the panic inside the mall.
 
 ---
 [← All desks](../README.md)
