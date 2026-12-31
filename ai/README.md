@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
+<sub>2026-12-31 22:03 UTC</sub>
+
+A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones.
+
 ### [David Sacks calls AI vision exciting, says no 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
 <sub>2026-12-31 20:02 UTC</sub>
 

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-343 articles · last updated 2026-12-31 20:07 UTC
+347 articles · last updated 2026-12-31 22:08 UTC
 
 </div>
 
 ## Top story
-### [BNO ETF up 5.80% as Brent crude surges about 6%](./markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md)
-The United States Brent Oil Fund ETF BNO climbed 5.80% on Thursday, rising $3.31 to $60.38 from a prior close of $57.07. The move tracked a sharp rally in Brent crude, which surged roughly 6% toward $89 per barrel.
+### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](./ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
+A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 22:02 | 🏢 Stocks | [Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports](./stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md) |
+| 12-31 22:01 | 📈 Markets | [Real Bedford chairman says women's team crowds, commercial opportunity little changed](./markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md) |
+| 12-31 21:58 | 📈 Markets | [2026 returns list crypto, stock and commodity moves](./markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md) |
+| 12-31 20:04 | 📈 Markets | [BNO ETF up 5.80% as Brent crude surges about 6%](./markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md) |
 | 12-31 20:03 | 🏢 Stocks | [Broadcom and Marvell Face Long Waits for AI Optical Chips](./stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md) |
 | 12-31 20:02 | 🤖 AI | [David Sacks calls AI vision exciting, says no 'WokeBots' risk](./ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md) |
 | 12-31 19:11 | 🏛️ Economy | [Sam Ro says lowest performance rating for fifth straight year](./economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md) |
@@ -38,20 +42,16 @@ The United States Brent Oil Fund ETF BNO climbed 5.80% on Thursday, rising $3.31
 | 12-31 06:00 | ⚛️ Quantum Computing | [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](./quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md) |
 | 12-31 06:00 | 🏛️ Economy | [Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike](./economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md) |
 | 12-31 05:55 | 🏛️ Economy | [US has left UNESCO for third time, with $757.1m unpaid](./economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md) |
-| 12-31 04:08 | 📈 Markets | [India's rupee falls for 10th straight day, closes at 93.68 per dollar](./markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md) |
-| 12-31 04:04 | 🪙 Crypto | [Bitcoin Leads $426M Liquidations as Short Positions Dominate](./crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md) |
-| 12-31 04:00 | 🏛️ Economy | [Palestinians fear Al-Aqsa measures have become entrenched](./economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md) |
-| 12-31 03:58 | 🏛️ Economy | [Bill Gates gave $10.2 billion to new nonprofit, tax filing says](./economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 65 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 41 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 67 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 42 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 138 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 44 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🤖 [**AI**](./ai/) | 45 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |

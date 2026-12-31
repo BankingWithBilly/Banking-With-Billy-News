@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T20:07:08.529Z",
+ "updatedAt": "2026-12-31T22:08:05.346Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "SpaceX reports 136 Falcon missions and five Starship flights in 2026",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
+   "publishedAt": "2026-12-31T22:03:18.793Z",
+   "excerpt": "A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones."
+  },
+  {
+   "title": "Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md",
+   "publishedAt": "2026-12-31T22:02:18.743Z",
+   "excerpt": "President Trump signed a law banning the import, manufacture and sale of Chinese vehicles and car software in the U.S. until at least 2042, AP reports. The post argues the ban benefits U.S. automakers while shutting Chinese brands out of the world's second largest car market."
+  },
+  {
+   "title": "Real Bedford chairman says women's team crowds, commercial opportunity little changed",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md",
+   "publishedAt": "2026-12-31T22:01:24.563Z",
+   "excerpt": "Peter McCormack, chairman of Real Bedford FC, said the women's team has seen little change in crowds or commercial opportunity despite rising from tier 5 to tier 3. He said 2 p.m. Sunday kickoffs are a major constraint."
+  },
+  {
+   "title": "2026 returns list crypto, stock and commodity moves",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
+   "publishedAt": "2026-12-31T21:58:20.948Z",
+   "excerpt": "A list of 2026 returns shows declines for several crypto assets and stocks, gains for others, and mixed moves across commodities and indexes."
+  },
   {
    "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
    "publishedAt": "2026-12-29T16:01:26.315Z",
    "excerpt": "Expert ZongyuanZoe Liu writes that China has strongly condemned the Trump administration’s attack on Cuba, though stern words are likely the full extent of Beijing’s reaction. She argues that U.S. military actions abroad reinforce Chinese views on self-reliance and global volatility."
-  },
-  {
-   "title": "Kingdom Holding raises $2 billion by divesting shares in 12 companies",
-   "category": "markets",
-   "filePath": "markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
-   "publishedAt": "2026-12-29T15:16:22.290Z",
-   "excerpt": "Kingdom Holding, associated with Saudi Prince Alwaleed bin Talal, raised $2 billion by divesting some shares in 12 companies, including Citigroup and Alibaba, according to a stock exchange statement. The statement said the proceeds will fund new investments and may also be used to pay down debt."
-  },
-  {
-   "title": "IonQ to join S&P MidCap 400 on January 4; shares up 15%",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
-   "publishedAt": "2026-12-29T15:16:21.507Z",
-   "excerpt": "IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose."
-  },
-  {
-   "title": "Kremlin says Trump did not tell Putin about US strikes on Cuba in advance",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
-   "publishedAt": "2026-12-29T12:00:21.699Z",
-   "excerpt": "The Kremlin said US President Donald Trump did not inform Russian President Vladimir Putin in advance of the US strikes on Cuba."
-  },
-  {
-   "title": "Indian self-driving startup Minus Zero shuts down after five years",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
-   "publishedAt": "2026-12-29T11:54:16.368Z",
-   "excerpt": "Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve."
   }
  ]
 }

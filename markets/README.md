@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Real Bedford chairman says women's team crowds, commercial opportunity little changed](../markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md)
+<sub>2026-12-31 22:01 UTC</sub>
+
+Peter McCormack, chairman of Real Bedford FC, said the women's team has seen little change in crowds or commercial opportunity despite rising from tier 5 to tier 3. He said 2 p.m. Sunday kickoffs are a major constraint.
+
+### [2026 returns list crypto, stock and commodity moves](../markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md)
+<sub>2026-12-31 21:58 UTC</sub>
+
+A list of 2026 returns shows declines for several crypto assets and stocks, gains for others, and mixed moves across commodities and indexes.
+
 ### [BNO ETF up 5.80% as Brent crude surges about 6%](../markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md)
 <sub>2026-12-31 20:04 UTC</sub>
 

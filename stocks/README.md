@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports](../stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md)
+<sub>2026-12-31 22:02 UTC</sub>
+
+President Trump signed a law banning the import, manufacture and sale of Chinese vehicles and car software in the U.S. until at least 2042, AP reports. The post argues the ban benefits U.S. automakers while shutting Chinese brands out of the world's second largest car market.
+
 ### [Broadcom and Marvell Face Long Waits for AI Optical Chips](../stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md)
 <sub>2026-12-31 20:03 UTC</sub>
 
