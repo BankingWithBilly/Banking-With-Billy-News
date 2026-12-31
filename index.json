@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T22:07:55.094Z",
+ "updatedAt": "2026-12-31T00:06:02.022Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Kim Jong Un Says North Korea Open to Better US Ties",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
+   "publishedAt": "2026-12-31T00:04:50.476Z",
+   "excerpt": "Kim Jong Un said he has \"good feelings\" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy."
+  },
+  {
+   "title": "Freedom Broker initiates two aluminum stocks at Buy",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
+   "publishedAt": "2026-12-31T00:03:50.436Z",
+   "excerpt": "Freedom Broker initiated coverage of Century Aluminum and Kaiser Aluminum at Buy, with price targets of $39 and $137, respectively. The post also said both stocks were lower at 1:00 PM PT, with CENX at $26.67 and KALU at $103.01."
+  },
+  {
+   "title": "CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
+   "publishedAt": "2026-12-31T00:02:49.795Z",
+   "excerpt": "CryptoQuant CEO Ki Young Ju advised investors to buy when sentiment is at its lowest, stating that price weakness tests conviction. He also projected Bitcoin mining costs could double to $124,000 by the 2028 halving."
+  },
+  {
+   "title": "Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "publishedAt": "2026-12-30T23:16:49.005Z",
+   "excerpt": "A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her."
+  },
   {
    "title": "Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
    "publishedAt": "2026-12-28T20:58:09.620Z",
    "excerpt": "Rebecca Patterson of The Spillover podcast asked whether Cuba would see regime change or U.S. intervention followed by a withdrawal and private business involvement, while Michael Froman, CFR President, said the Cuban president aims to finish tasks his predecessors left."
-  },
-  {
-   "title": "Saudi Foreign Minister Calls Syrian and Turkish Counterparts",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-saudi-foreign-minister-calls-syrian-and-turkish-counterparts-723783.md",
-   "publishedAt": "2026-12-28T20:57:12.117Z",
-   "excerpt": "Saudi Foreign Minister Prince Faisal bin Farhan held separate phone calls on Monday with his Syrian and Turkish counterparts to discuss regional developments and their repercussions for regional security and stability."
-  },
-  {
-   "title": "Stocks mixed late as traders watch Cuba and China chip response",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-stocks-mixed-late-as-traders-watch-cuba-and-china-chip-response-307085.md",
-   "publishedAt": "2026-12-28T20:40:09.286Z",
-   "excerpt": "U.S. stocks were mixed with 30 minutes left in the session as traders monitored Cuba headlines and ahead of China's response to the chip bill. Rare earths and holiday sales moved individual names."
-  },
-  {
-   "title": "Sam Altman's Napa Ranch to Get Generators, Gates, and Solar Microgrid",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
-   "publishedAt": "2026-12-28T20:16:09.242Z",
-   "excerpt": "The New York Times reports that Sam Altman's Napa ranch is getting backup generators, security gates, and a solar microgrid. OpenAI says any link to doomsday prep is speculation."
-  },
-  {
-   "title": "Cuban UN ambassador denies attack plans and US talks",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-un-ambassador-denies-attack-plans-and-us-talks-000296.md",
-   "publishedAt": "2026-12-28T20:16:08.773Z",
-   "excerpt": "Ernesto Soberón Guzmán, Cuba's ambassador to the United Nations, said Cuba never developed plans to attack the United States. He also denied any conversation between the Cuban and U.S. governments."
   }
  ]
 }

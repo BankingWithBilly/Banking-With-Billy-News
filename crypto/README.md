@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](../crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md)
+<sub>2026-12-31 00:02 UTC</sub>
+
+CryptoQuant CEO Ki Young Ju advised investors to buy when sentiment is at its lowest, stating that price weakness tests conviction. He also projected Bitcoin mining costs could double to $124,000 by the 2028 halving.
+
 ### [Unchained Summit India examines tokenization, trust and adoption](../crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md)
 <sub>2026-12-30 18:02 UTC</sub>
 

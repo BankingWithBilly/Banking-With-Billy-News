@@ -1,8 +1,67 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-30T22:07:55.094Z",
+ "updatedAt": "2026-12-31T00:06:02.022Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587984845403848778",
+   "path": "economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
+   "title": "Kim Jong Un Says North Korea Open to Better US Ties",
+   "summary": "Kim Jong Un said he has \"good feelings\" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy.",
+   "desk": "economy",
+   "date": "2026-12-31T00:04:50.476Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md"
+  },
+  {
+   "id": "1587984593578106972",
+   "path": "stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
+   "title": "Freedom Broker initiates two aluminum stocks at Buy",
+   "summary": "Freedom Broker initiated coverage of Century Aluminum and Kaiser Aluminum at Buy, with price targets of $39 and $137, respectively. The post also said both stocks were lower at 1:00 PM PT, with CENX at $26.67 and KALU at $103.01.",
+   "desk": "stocks",
+   "date": "2026-12-31T00:03:50.436Z",
+   "tickers": [
+    "CENX",
+    "KALU"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/EOI6sCC7W2"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md"
+  },
+  {
+   "id": "1587984339231051838",
+   "path": "crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
+   "title": "CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge",
+   "summary": "CryptoQuant CEO Ki Young Ju advised investors to buy when sentiment is at its lowest, stating that price weakness tests conviction. He also projected Bitcoin mining costs could double to $124,000 by the 2028 halving.",
+   "desk": "crypto",
+   "date": "2026-12-31T00:02:49.795Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md"
+  },
+  {
+   "id": "1587972759638638625",
+   "path": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "title": "Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death",
+   "summary": "A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her.",
+   "desk": "ai",
+   "date": "2026-12-30T23:16:49.005Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/kLyOpYCmzf"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
+  },
   {
    "id": "1587953884268208198",
    "path": "markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",

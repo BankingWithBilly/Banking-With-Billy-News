@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Kim Jong Un Says North Korea Open to Better US Ties](../economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md)
+<sub>2026-12-31 00:04 UTC</sub>
+
+Kim Jong Un said he has "good feelings" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy.
+
 ### [Alan Reynolds disputes claim that capital earns over half of U.S. income](../economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md)
 <sub>2026-12-30 21:58 UTC</sub>
 
@@ -496,11 +501,6 @@ An American warship was spotted off the coast of Cuba, according to a report des
 <sub>2026-12-28 01:45 UTC</sub>
 
 Crews are installing new Waterford crystals on the 12,350-pound Times Square ball ahead of the 2027 celebration. More than a billion people are expected to watch worldwide.
-
-### [Economist Says WSJ Story Missed Competitive Market Response Point](../economy/2026-12-28-economist-says-wsj-story-missed-competitive-market-response-poin-477168.md)
-<sub>2026-12-28 01:01 UTC</sub>
-
-Economist Brian Albrecht said a Wall Street Journal story missed a key point about competitive markets responding to industry-wide cost shocks. He also said the analysis lacked price data and a counterfactual baseline.
 
 ---
 [← All desks](../README.md)

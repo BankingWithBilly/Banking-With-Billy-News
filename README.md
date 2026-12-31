@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-306 articles · last updated 2026-12-30 22:07 UTC
+310 articles · last updated 2026-12-31 00:06 UTC
 
 </div>
 
 ## Top story
-### [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](./markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md)
-A US federal judge has ruled that President Donald Trump is likely violating the Constitution by charging subscribers $100,000 a month for early access to his Truth Social posts, which are described as often market-moving.
+### [Kim Jong Un Says North Korea Open to Better US Ties](./economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md)
+Kim Jong Un said he has "good feelings" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 00:03 | 🏢 Stocks | [Freedom Broker initiates two aluminum stocks at Buy](./stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md) |
+| 12-31 00:02 | 🪙 Crypto | [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](./crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md) |
+| 12-30 23:16 | 🤖 AI | [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](./ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md) |
+| 12-30 22:01 | 📈 Markets | [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](./markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md) |
 | 12-30 21:58 | 🏛️ Economy | [Alan Reynolds disputes claim that capital earns over half of U.S. income](./economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md) |
 | 12-30 21:53 | 🏛️ Economy | [Report: Israel told Trump about Iran drones in Cuba](./economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md) |
 | 12-30 20:08 | 🏢 Stocks | [Goldman Sachs expects S&P 500 earnings growth to decelerate](./stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md) |
@@ -38,20 +42,16 @@ A US federal judge has ruled that President Donald Trump is likely violating the
 | 12-30 12:04 | 🏛️ Economy | [Analyst says Israel-Saudi normalisation push 'requires medication'](./economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md) |
 | 12-30 12:04 | 🤖 AI | [Elon Musk says SpaceX software cut AI model training time to 20 days](./ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md) |
 | 12-30 12:02 | 📈 Markets | [AI Cryptography Threats Drive Demand for Cybersecurity Spending](./markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md) |
-| 12-30 12:00 | 🏢 Stocks | [13F post lists Ariel Investments buys, cuts and exits](./stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md) |
-| 12-30 10:02 | 🏛️ Economy | [UN warns heavy rain worsens conditions for displaced Palestinians in Gaza](./economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md) |
-| 12-30 10:00 | 🪙 Crypto | [Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit](./crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md) |
-| 12-30 09:56 | 🏢 Stocks | [Cybersecurity stocks rise after Wyoming emergency declaration](./stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 57 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 37 | 2026-12-30 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 27 | 2026-12-30 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 126 | 2026-12-30 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 40 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏢 [**Stocks**](./stocks/) | 38 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 28 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 127 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 41 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |

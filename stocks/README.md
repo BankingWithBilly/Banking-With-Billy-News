@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Freedom Broker initiates two aluminum stocks at Buy](../stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md)
+<sub>2026-12-31 00:03 UTC</sub>
+
+Freedom Broker initiated coverage of Century Aluminum and Kaiser Aluminum at Buy, with price targets of $39 and $137, respectively. The post also said both stocks were lower at 1:00 PM PT, with CENX at $26.67 and KALU at $103.01.
+
 ### [Goldman Sachs expects S&P 500 earnings growth to decelerate](../stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md)
 <sub>2026-12-30 20:08 UTC</sub>
 

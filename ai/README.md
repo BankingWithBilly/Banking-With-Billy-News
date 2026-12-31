@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](../ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md)
+<sub>2026-12-30 23:16 UTC</sub>
+
+A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her.
+
 ### [Musk says researchers do not outrank engineers in exchange with LeCun on X](../ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md)
 <sub>2026-12-30 16:04 UTC</sub>
 
