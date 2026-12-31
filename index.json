@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T18:08:51.208Z",
+ "updatedAt": "2026-12-31T20:07:08.529Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md",
+   "publishedAt": "2026-12-31T20:04:16.217Z",
+   "excerpt": "The United States Brent Oil Fund ETF BNO climbed 5.80% on Thursday, rising $3.31 to $60.38 from a prior close of $57.07. The move tracked a sharp rally in Brent crude, which surged roughly 6% toward $89 per barrel."
+  },
+  {
+   "title": "Broadcom and Marvell Face Long Waits for AI Optical Chips",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md",
+   "publishedAt": "2026-12-31T20:03:16.503Z",
+   "excerpt": "TrendForce says Broadcom and Marvell are the only two reliable suppliers of advanced 1.6T optical DSP chips, with buyers waiting over a year and some orders potentially arriving in late 2028."
+  },
+  {
+   "title": "David Sacks calls AI vision exciting, says no 'WokeBots' risk",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
+   "publishedAt": "2026-12-31T20:02:18.243Z",
+   "excerpt": "David Sacks described a future AI vision as “exciting” and said there was no risk of “WokeBots,” saying he was comfortable because it came from a company he trusts. The comments contrast with his earlier warning that Anthropic was the riskiest superintelligence company."
+  },
+  {
+   "title": "Sam Ro says lowest performance rating for fifth straight year",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md",
+   "publishedAt": "2026-12-31T19:11:15.537Z",
+   "excerpt": "Sam Ro said he received the lowest performance rating at his company for a fifth straight year after his annual review. Separately, he weighed in on audit risk and tariff pass-through, citing PwC and Goldman Sachs analysis."
+  },
   {
    "title": "Israeli authorities agree to return body of Palestinian detainee after 18‑month hold",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
    "publishedAt": "2026-12-29T11:54:16.368Z",
    "excerpt": "Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve."
-  },
-  {
-   "title": "Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
-   "publishedAt": "2026-12-29T11:12:41.633Z",
-   "excerpt": "Broadcom's next-generation AI chip draws more than 3,000 watts, according to Frore Systems. Frore Systems worked with Broadcom to design a custom liquid cooling plate for it."
-  },
-  {
-   "title": "Robert Breedlove Reflects on Decades in Bitcoin and Money",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-robert-breedlove-reflects-on-decades-in-bitcoin-and-money-970203.md",
-   "publishedAt": "2026-12-29T10:57:16.217Z",
-   "excerpt": "Robert Breedlove said he has spent about 10 years in Bitcoin and roughly 20 years in the money \"rabbit hole.\" The longtime Bitcoin advocate has previously argued the token could reach millions per coin in the 2030s."
-  },
-  {
-   "title": "African companies increase use of capital markets for financing",
-   "category": "markets",
-   "filePath": "markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-african-companies-increase-use-of-capital-markets-for-financing-320600.md",
-   "publishedAt": "2026-12-29T08:04:15.445Z",
-   "excerpt": "African companies are making greater use of capital markets to raise financing, with equity issuance and corporate borrowing increasing in 2025. The post says expanding financing instruments and strengthening market liquidity can help businesses access more long-term capital."
-  },
-  {
-   "title": "Theresa May advises Andy Burnham against rejoining EU",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
-   "publishedAt": "2026-12-29T08:01:15.381Z",
-   "excerpt": "Theresa May has advised Andy Burnham to stop thinking about rejoining the European Union, saying it is not an easy option. The comments were made in an interview with Mike Higgins for the winter issue of The World Today."
   }
  ]
 }

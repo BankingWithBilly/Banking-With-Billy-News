@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [David Sacks calls AI vision exciting, says no 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
+<sub>2026-12-31 20:02 UTC</sub>
+
+David Sacks described a future AI vision as “exciting” and said there was no risk of “WokeBots,” saying he was comfortable because it came from a company he trusts. The comments contrast with his earlier warning that Anthropic was the riskiest superintelligence company.
+
 ### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
 <sub>2026-12-31 17:54 UTC</sub>
 

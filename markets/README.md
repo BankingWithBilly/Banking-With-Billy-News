@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [BNO ETF up 5.80% as Brent crude surges about 6%](../markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md)
+<sub>2026-12-31 20:04 UTC</sub>
+
+The United States Brent Oil Fund ETF BNO climbed 5.80% on Thursday, rising $3.31 to $60.38 from a prior close of $57.07. The move tracked a sharp rally in Brent crude, which surged roughly 6% toward $89 per barrel.
+
 ### [Venezuela story led single-day readership among Trump foreign stories](../markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md)
 <sub>2026-12-31 18:01 UTC</sub>
 

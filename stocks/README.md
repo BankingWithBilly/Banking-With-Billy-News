@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Broadcom and Marvell Face Long Waits for AI Optical Chips](../stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md)
+<sub>2026-12-31 20:03 UTC</sub>
+
+TrendForce says Broadcom and Marvell are the only two reliable suppliers of advanced 1.6T optical DSP chips, with buyers waiting over a year and some orders potentially arriving in late 2028.
+
 ### [BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating](../stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md)
 <sub>2026-12-31 17:15 UTC</sub>
 

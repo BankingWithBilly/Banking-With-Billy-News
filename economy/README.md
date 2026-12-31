@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Sam Ro says lowest performance rating for fifth straight year](../economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md)
+<sub>2026-12-31 19:11 UTC</sub>
+
+Sam Ro said he received the lowest performance rating at his company for a fifth straight year after his annual review. Separately, he weighed in on audit risk and tariff pass-through, citing PwC and Goldman Sachs analysis.
+
 ### [Israeli authorities agree to return body of Palestinian detainee after 18‑month hold](../economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md)
 <sub>2026-12-31 18:02 UTC</sub>
 
@@ -496,11 +501,6 @@ The late pontiff's private diary has become a literary hit. Italian journalist a
 <sub>2026-12-28 05:57 UTC</sub>
 
 Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home.
-
-### [Indian Police Arrest Three Men Near Bangladesh Border Over Alleged Assassination Plot](../economy/2026-12-28-indian-police-arrest-three-men-near-bangladesh-border-over-alleg-001394.md)
-<sub>2026-12-28 05:51 UTC</sub>
-
-Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI.
 
 ---
 [← All desks](../README.md)
