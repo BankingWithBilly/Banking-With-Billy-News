@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Bitcoin Leads $426M Liquidations as Short Positions Dominate](../crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md)
+<sub>2026-12-31 04:04 UTC</sub>
+
+Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations.
+
 ### [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](../crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md)
 <sub>2026-12-31 00:02 UTC</sub>
 

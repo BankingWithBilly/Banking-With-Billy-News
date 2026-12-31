@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T02:07:18.131Z",
+ "updatedAt": "2026-12-31T04:06:51.606Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Bitcoin Leads $426M Liquidations as Short Positions Dominate",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md",
+   "publishedAt": "2026-12-31T04:04:52.428Z",
+   "excerpt": "Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations."
+  },
+  {
+   "title": "Palestinians fear Al-Aqsa measures have become entrenched",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md",
+   "publishedAt": "2026-12-31T04:00:51.180Z",
+   "excerpt": "Palestinians familiar with Al-Aqsa's affairs say extreme measures from the previous Israeli government have become the new reality at the mosque, with tacit backing allegedly coming from Arab states and the international community."
+  },
+  {
+   "title": "Bill Gates gave $10.2 billion to new nonprofit, tax filing says",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md",
+   "publishedAt": "2026-12-31T03:58:51.078Z",
+   "excerpt": "According to its tax filing, Bill Gates quietly gave $10.2 billion to a new nonprofit with zero employees, which made just one $5 million grant last year."
+  },
+  {
+   "title": "Papuan leaders call for peace talks amid recent unrest",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
+   "publishedAt": "2026-12-31T03:55:51.052Z",
+   "excerpt": "Papuan leaders have publicly called for peace talks to address the underlying causes of decades‑long violence in Indonesia’s Papua region, where recent unrest has killed at least 62 people and displaced more than 11,000."
+  },
   {
    "title": "Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
    "publishedAt": "2026-12-28T22:58:09.478Z",
    "excerpt": "Treasury Secretary Scott Bessent said SpaceX will grant two shares per claimed Trump Account."
-  },
-  {
-   "title": "Axios: U.S. Learned of Cuba Drone Program From Venezuela Intelligence",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-axios-u-s-learned-of-cuba-drone-program-from-venezuela-intellige-873791.md",
-   "publishedAt": "2026-12-28T22:55:10.614Z",
-   "excerpt": "Axios reported that the United States learned of Cuba's drone program through intelligence obtained in Venezuela after Nicolás Maduro's capture."
-  },
-  {
-   "title": "S&P Dow Jones Indices Announces S&P 500, MidCap 400, SmallCap 600 Changes",
-   "category": "markets",
-   "filePath": "markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-28-s-p-dow-jones-indices-announces-s-p-500-midcap-400-smallcap-600-754516.md",
-   "publishedAt": "2026-12-28T22:20:09.406Z",
-   "excerpt": "S&P Dow Jones Indices said Flex will join the S&P 500 and IonQ will join the S&P MidCap 400. Axiom Solutions will replace Aptiv in the S&P 500 effective January 4, 2027, while Aveanna Healthcare will replace Centerspace in the S&P SmallCap 600."
-  },
-  {
-   "title": "US strikes military facility and naval shipyard in Havana port",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-us-strikes-military-facility-and-naval-shipyard-in-havana-port-043529.md",
-   "publishedAt": "2026-12-28T22:02:09.734Z",
-   "excerpt": "The United States struck a military facility and naval shipyard in the Port of Havana on December 28, 2026. President Donald Trump described it as a precision strike against Cuba to eliminate its offensive drone and missile program."
-  },
-  {
-   "title": "Putin Takes Responsibility for Russian Cruise Missile Entering Finnish Airspace",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md",
-   "publishedAt": "2026-12-28T22:01:14.044Z",
-   "excerpt": "Russian President Vladimir Putin took responsibility for a Russian cruise missile violating Finnish airspace last week, citing a technical malfunction. The incident alarmed Helsinki's NATO and EU partners."
   }
  ]
 }

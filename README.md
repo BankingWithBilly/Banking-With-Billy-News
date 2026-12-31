@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-314 articles · last updated 2026-12-31 02:07 UTC
+318 articles · last updated 2026-12-31 04:06 UTC
 
 </div>
 
 ## Top story
-### [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](./markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md)
-A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations.
+### [Bitcoin Leads $426M Liquidations as Short Positions Dominate](./crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md)
+Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 04:00 | 🏛️ Economy | [Palestinians fear Al-Aqsa measures have become entrenched](./economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md) |
+| 12-31 03:58 | 🏛️ Economy | [Bill Gates gave $10.2 billion to new nonprofit, tax filing says](./economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md) |
+| 12-31 03:55 | 🏛️ Economy | [Papuan leaders call for peace talks amid recent unrest](./economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md) |
+| 12-31 02:04 | 📈 Markets | [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](./markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md) |
 | 12-31 02:00 | 📈 Markets | [EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing](./markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md) |
 | 12-31 02:00 | 🤖 AI | [NSA urges faster switch to new encryption tools amid AI concerns](./ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md) |
 | 12-31 01:05 | ⚛️ Quantum Computing | [Fujitsu Plans $1.85 Billion Quantum Computing Investment](./quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md) |
@@ -38,10 +42,6 @@ A new report states that the Iranian regime is using measured force in attacks o
 | 12-30 17:15 | 🏢 Stocks | [Cypherpunk Technologies Stock Rises 23.61% to $19.84](./stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md) |
 | 12-30 16:04 | 🤖 AI | [Musk says researchers do not outrank engineers in exchange with LeCun on X](./ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md) |
 | 12-30 16:01 | 🏛️ Economy | [US new-home supply rises to 9.8 months in November](./economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md) |
-| 12-30 15:56 | 🪙 Crypto | [Sei Labs Developing Open Standard for Autonomous Companies](./crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md) |
-| 12-30 15:13 | 🏦 Banking | [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](./banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md) |
-| 12-30 14:04 | 🏢 Stocks | [Micron Falls as Pentagon Removes CXMT from Military List](./stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md) |
-| 12-30 14:00 | 🏛️ Economy | [Commentator says Montreux-style deal could give Iran security over waterway access](./economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md) |
 
 ## Desks
 
@@ -49,8 +49,8 @@ A new report states that the Iranian regime is using measured force in attacks o
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 59 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 38 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 28 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 127 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 29 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 130 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 6 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

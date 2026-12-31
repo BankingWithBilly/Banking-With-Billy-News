@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Palestinians fear Al-Aqsa measures have become entrenched](../economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md)
+<sub>2026-12-31 04:00 UTC</sub>
+
+Palestinians familiar with Al-Aqsa's affairs say extreme measures from the previous Israeli government have become the new reality at the mosque, with tacit backing allegedly coming from Arab states and the international community.
+
+### [Bill Gates gave $10.2 billion to new nonprofit, tax filing says](../economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md)
+<sub>2026-12-31 03:58 UTC</sub>
+
+According to its tax filing, Bill Gates quietly gave $10.2 billion to a new nonprofit with zero employees, which made just one $5 million grant last year.
+
+### [Papuan leaders call for peace talks amid recent unrest](../economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md)
+<sub>2026-12-31 03:55 UTC</sub>
+
+Papuan leaders have publicly called for peace talks to address the underlying causes of decades‑long violence in Indonesia’s Papua region, where recent unrest has killed at least 62 people and displaced more than 11,000.
+
 ### [Kim Jong Un Says North Korea Open to Better US Ties](../economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md)
 <sub>2026-12-31 00:04 UTC</sub>
 
@@ -486,21 +501,6 @@ More than 6,500 miscarriages were reported in Gaza in the first nine months of t
 <sub>2026-12-28 02:58 UTC</sub>
 
 Authorities in Bangladesh have tightened security ahead of former Prime Minister Sheikh Hasina’s possible return. The 79-year-old, who faces a death sentence, is expected to cross into Bangladesh from India.
-
-### [US wealth divide widens as top 10% hold record money market assets](../economy/2026-12-28-us-wealth-divide-widens-as-top-10-hold-record-money-market-asset-322028.md)
-<sub>2026-12-28 02:45 UTC</sub>
-
-The wealthiest 10% of US households hold a record $4.0 trillion in money market fund assets, while the bottom 50% hold $56 billion, according to the post.
-
-### [American Warship Spotted Off Cuba's Coast](../economy/2026-12-28-american-warship-spotted-off-cuba-s-coast-048848.md)
-<sub>2026-12-28 02:10 UTC</sub>
-
-An American warship was spotted off the coast of Cuba, according to a report described as the outlet's most-read article. The report links the sighting to increasingly belligerent White House rhetoric toward Cuba.
-
-### [New York City Prepares Times Square Ball for 2027 Celebration](../economy/2026-12-28-new-york-city-prepares-times-square-ball-for-2027-celebration-242032.md)
-<sub>2026-12-28 01:45 UTC</sub>
-
-Crews are installing new Waterford crystals on the 12,350-pound Times Square ball ahead of the 2027 celebration. More than a billion people are expected to watch worldwide.
 
 ---
 [← All desks](../README.md)
