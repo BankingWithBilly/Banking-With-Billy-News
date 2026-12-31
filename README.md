@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-310 articles · last updated 2026-12-31 00:06 UTC
+314 articles · last updated 2026-12-31 02:07 UTC
 
 </div>
 
 ## Top story
-### [Kim Jong Un Says North Korea Open to Better US Ties](./economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md)
-Kim Jong Un said he has "good feelings" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy.
+### [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](./markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md)
+A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 02:00 | 📈 Markets | [EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing](./markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md) |
+| 12-31 02:00 | 🤖 AI | [NSA urges faster switch to new encryption tools amid AI concerns](./ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md) |
+| 12-31 01:05 | ⚛️ Quantum Computing | [Fujitsu Plans $1.85 Billion Quantum Computing Investment](./quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md) |
+| 12-31 00:04 | 🏛️ Economy | [Kim Jong Un Says North Korea Open to Better US Ties](./economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md) |
 | 12-31 00:03 | 🏢 Stocks | [Freedom Broker initiates two aluminum stocks at Buy](./stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md) |
 | 12-31 00:02 | 🪙 Crypto | [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](./crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md) |
 | 12-30 23:16 | 🤖 AI | [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](./ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md) |
@@ -38,21 +42,17 @@ Kim Jong Un said he has "good feelings" toward Trump and described their persona
 | 12-30 15:13 | 🏦 Banking | [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](./banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md) |
 | 12-30 14:04 | 🏢 Stocks | [Micron Falls as Pentagon Removes CXMT from Military List](./stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md) |
 | 12-30 14:00 | 🏛️ Economy | [Commentator says Montreux-style deal could give Iran security over waterway access](./economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md) |
-| 12-30 13:21 | 🪙 Crypto | [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](./crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md) |
-| 12-30 12:04 | 🏛️ Economy | [Analyst says Israel-Saudi normalisation push 'requires medication'](./economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md) |
-| 12-30 12:04 | 🤖 AI | [Elon Musk says SpaceX software cut AI model training time to 20 days](./ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md) |
-| 12-30 12:02 | 📈 Markets | [AI Cryptography Threats Drive Demand for Cybersecurity Spending](./markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 57 | 2026-12-30 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 59 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 38 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 28 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 127 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 41 | 2026-12-30 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 5 | 2026-12-29 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 6 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |

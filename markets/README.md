@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](../markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md)
+<sub>2026-12-31 02:04 UTC</sub>
+
+A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations.
+
+### [EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing](../markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md)
+<sub>2026-12-31 02:00 UTC</sub>
+
+EgyptAir Flight MS985 from Cairo reportedly received a security threat warning before landing safely at New York’s JFK Airport, where it was directed to a remote area. The NYPD bomb squad reportedly responded, though EgyptAir, the Port Authority and the NYPD have not officially confirmed the incident.
+
 ### [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](../markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md)
 <sub>2026-12-30 22:01 UTC</sub>
 

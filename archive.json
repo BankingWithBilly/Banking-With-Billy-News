@@ -1,8 +1,64 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T00:06:02.022Z",
+ "updatedAt": "2026-12-31T02:07:18.131Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588015044392652891",
+   "path": "markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
+   "title": "Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks",
+   "summary": "A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations.",
+   "desk": "markets",
+   "date": "2026-12-31T02:04:50.476Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md"
+  },
+  {
+   "id": "1588014053953896491",
+   "path": "markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
+   "title": "EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing",
+   "summary": "EgyptAir Flight MS985 from Cairo reportedly received a security threat warning before landing safely at New York’s JFK Airport, where it was directed to a remote area. The NYPD bomb squad reportedly responded, though EgyptAir, the Port Authority and the NYPD have not officially confirmed the incident.",
+   "desk": "markets",
+   "date": "2026-12-31T02:00:54.337Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md"
+  },
+  {
+   "id": "1588014042671222784",
+   "path": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "title": "NSA urges faster switch to new encryption tools amid AI concerns",
+   "summary": "The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security.",
+   "desk": "ai",
+   "date": "2026-12-31T02:00:51.647Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/AsUiNrJzsL"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
+  },
+  {
+   "id": "1588000196510617661",
+   "path": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "title": "Fujitsu Plans $1.85 Billion Quantum Computing Investment",
+   "summary": "Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT.",
+   "desk": "quantum-computing",
+   "date": "2026-12-31T01:05:50.465Z",
+   "tickers": [
+    "FJTSY"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md"
+  },
   {
    "id": "1587984845403848778",
    "path": "economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",

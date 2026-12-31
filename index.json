@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T00:06:02.022Z",
+ "updatedAt": "2026-12-31T02:07:18.131Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
+   "publishedAt": "2026-12-31T02:04:50.476Z",
+   "excerpt": "A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations."
+  },
+  {
+   "title": "EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
+   "publishedAt": "2026-12-31T02:00:54.337Z",
+   "excerpt": "EgyptAir Flight MS985 from Cairo reportedly received a security threat warning before landing safely at New York’s JFK Airport, where it was directed to a remote area. The NYPD bomb squad reportedly responded, though EgyptAir, the Port Authority and the NYPD have not officially confirmed the incident."
+  },
+  {
+   "title": "NSA urges faster switch to new encryption tools amid AI concerns",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "publishedAt": "2026-12-31T02:00:51.647Z",
+   "excerpt": "The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security."
+  },
+  {
+   "title": "Fujitsu Plans $1.85 Billion Quantum Computing Investment",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "publishedAt": "2026-12-31T01:05:50.465Z",
+   "excerpt": "Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT."
+  },
   {
    "title": "Kim Jong Un Says North Korea Open to Better US Ties",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-putin-takes-responsibility-for-russian-cruise-missile-entering-f-511786.md",
    "publishedAt": "2026-12-28T22:01:14.044Z",
    "excerpt": "Russian President Vladimir Putin took responsibility for a Russian cruise missile violating Finnish airspace last week, citing a technical malfunction. The incident alarmed Helsinki's NATO and EU partners."
-  },
-  {
-   "title": "Major 13F adjustments see large cuts and new buys",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-major-13f-adjustments-see-large-cuts-and-new-buys-103996.md",
-   "publishedAt": "2026-12-28T21:45:11.417Z",
-   "excerpt": "The fund reduced holdings in Citigroup and NMR while adding positions in Greenbrier and Lennar, and sold out Taylor Morrison and Hudbay Minerals."
-  },
-  {
-   "title": "Social media post claims Trump attacked Cuba and bombed Havana",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-social-media-post-claims-trump-attacked-cuba-and-bombed-havana-022288.md",
-   "publishedAt": "2026-12-28T21:01:10.385Z",
-   "excerpt": "A social media post claims Donald Trump launched an attack on Cuba and bombed Havana after months of sabre-rattling, citing an explanation by Sarah Birke."
-  },
-  {
-   "title": "Cuban exile in Miami reacts to U.S. airstrikes in Havana",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-cuban-exile-in-miami-reacts-to-u-s-airstrikes-in-havana-445446.md",
-   "publishedAt": "2026-12-28T21:01:09.152Z",
-   "excerpt": "Felipe, who left Cuba for Miami seven years ago, said he cried over U.S. airstrikes in Havana and hopes to return to a free Cuba."
-  },
-  {
-   "title": "Podcast host questions Cuba's political transition options",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-podcast-host-questions-cuba-s-political-transition-options-528817.md",
-   "publishedAt": "2026-12-28T20:58:09.620Z",
-   "excerpt": "Rebecca Patterson of The Spillover podcast asked whether Cuba would see regime change or U.S. intervention followed by a withdrawal and private business involvement, while Michael Froman, CFR President, said the Cuban president aims to finish tasks his predecessors left."
   }
  ]
 }

@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [NSA urges faster switch to new encryption tools amid AI concerns](../ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md)
+<sub>2026-12-31 02:00 UTC</sub>
+
+The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security.
+
 ### [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](../ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md)
 <sub>2026-12-30 23:16 UTC</sub>
 

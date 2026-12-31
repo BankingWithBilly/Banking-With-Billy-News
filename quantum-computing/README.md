@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Fujitsu Plans $1.85 Billion Quantum Computing Investment](../quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md)
+<sub>2026-12-31 01:05 UTC</sub>
+
+Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT.
+
 ### [Five quantum computing stocks to know](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
 <sub>2026-12-29 23:23 UTC</sub>
 
