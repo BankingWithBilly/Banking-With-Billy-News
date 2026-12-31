@@ -2,6 +2,16 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](../crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md)
+<sub>2026-12-31 16:04 UTC</sub>
+
+Kevin Susanto urged traders to stop being "exit liquidity" and start being "the exit." He said buying BTC and BNB on Binance in 2021 was among his best decisions.
+
+### [Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying](../crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md)
+<sub>2026-12-31 16:03 UTC</sub>
+
+Peter Schiff said Bitcoin's rise above $51,000 triggered selling rather than breakout buying, signaling a major shift in investor sentiment. He also expects Bitcoin to decline for a third straight year in 2027.
+
 ### [Bitcoin Leads $426M Liquidations as Short Positions Dominate](../crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md)
 <sub>2026-12-31 04:04 UTC</sub>
 

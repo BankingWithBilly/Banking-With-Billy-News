@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-331 articles · last updated 2026-12-31 14:06 UTC
+335 articles · last updated 2026-12-31 16:08 UTC
 
 </div>
 
 ## Top story
-### [VenHub Opens Second Las Vegas Production Facility](./stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md)
-VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update.
+### [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](./crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md)
+Kevin Susanto urged traders to stop being "exit liquidity" and start being "the exit." He said buying BTC and BNB on Binance in 2021 was among his best decisions.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 16:03 | 🪙 Crypto | [Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying](./crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md) |
+| 12-31 16:01 | 🏛️ Economy | [Iran Accuses Israel of Killing Scientist in Attack Earlier This Month](./economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md) |
+| 12-31 15:56 | 🏛️ Economy | [Trump Announces Tariffs on Refined Copper Imports Starting 2027](./economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md) |
+| 12-31 14:04 | 🏢 Stocks | [VenHub Opens Second Las Vegas Production Facility](./stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md) |
 | 12-31 14:00 | 📈 Markets | [FTSE 100 ends 2026 up 10.3% for sixth straight year](./markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md) |
 | 12-31 13:57 | 📈 Markets | [Markets Mixed on Last Trading Day of 2026](./markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md) |
 | 12-31 13:16 | 🏦 Banking | [Jim Marous: Banks Can Profit From Fintech as Rails or Financiers](./banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md) |
@@ -38,10 +42,6 @@ VenHub opened a second production facility in Las Vegas in May, reporting 25,000
 | 12-31 01:05 | ⚛️ Quantum Computing | [Fujitsu Plans $1.85 Billion Quantum Computing Investment](./quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md) |
 | 12-31 00:04 | 🏛️ Economy | [Kim Jong Un Says North Korea Open to Better US Ties](./economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md) |
 | 12-31 00:03 | 🏢 Stocks | [Freedom Broker initiates two aluminum stocks at Buy](./stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md) |
-| 12-31 00:02 | 🪙 Crypto | [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](./crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md) |
-| 12-30 23:16 | 🤖 AI | [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](./ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md) |
-| 12-30 22:01 | 📈 Markets | [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](./markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md) |
-| 12-30 21:58 | 🏛️ Economy | [Alan Reynolds disputes claim that capital earns over half of U.S. income](./economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md) |
 
 ## Desks
 
@@ -49,8 +49,8 @@ VenHub opened a second production facility in Las Vegas in May, reporting 25,000
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 63 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 39 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 30 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 134 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 136 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

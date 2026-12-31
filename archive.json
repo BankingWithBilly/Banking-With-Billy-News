@@ -1,8 +1,67 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T14:06:36.854Z",
+ "updatedAt": "2026-12-31T16:08:44.227Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588226458202021981",
+   "path": "crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
+   "title": "Kevin Susanto Tells Traders to Stop Being Exit Liquidity",
+   "summary": "Kevin Susanto urged traders to stop being \"exit liquidity\" and start being \"the exit.\" He said buying BTC and BNB on Binance in 2021 was among his best decisions.",
+   "desk": "crypto",
+   "date": "2026-12-31T16:04:55.456Z",
+   "tickers": [
+    "BTC",
+    "BNB"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md"
+  },
+  {
+   "id": "1588226202001473783",
+   "path": "crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
+   "title": "Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying",
+   "summary": "Peter Schiff said Bitcoin's rise above $51,000 triggered selling rather than breakout buying, signaling a major shift in investor sentiment. He also expects Bitcoin to decline for a third straight year in 2027.",
+   "desk": "crypto",
+   "date": "2026-12-31T16:03:54.373Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md"
+  },
+  {
+   "id": "1588225712614015086",
+   "path": "economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
+   "title": "Iran Accuses Israel of Killing Scientist in Attack Earlier This Month",
+   "summary": "Iranian state media has accused Israel of responsibility for the death of scientist Ali-Asghar Abhari in an attack earlier this month. Israel has not confirmed involvement.",
+   "desk": "economy",
+   "date": "2026-12-31T16:01:57.694Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/DVM5DdRaNy"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md"
+  },
+  {
+   "id": "1588224451345129553",
+   "path": "economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
+   "title": "Trump Announces Tariffs on Refined Copper Imports Starting 2027",
+   "summary": "U.S. President Donald Trump announced a 15% tariff on refined copper imports from January 2027, rising to 30% from January 2028. He said the measure addresses a national security threat from refined copper imports.",
+   "desk": "economy",
+   "date": "2026-12-31T15:56:56.984Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/1CwBFNBm1W"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md"
+  },
   {
    "id": "1588196252988743851",
    "path": "stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T14:06:36.854Z",
+ "updatedAt": "2026-12-31T16:08:44.227Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Kevin Susanto Tells Traders to Stop Being Exit Liquidity",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
+   "publishedAt": "2026-12-31T16:04:55.456Z",
+   "excerpt": "Kevin Susanto urged traders to stop being \"exit liquidity\" and start being \"the exit.\" He said buying BTC and BNB on Binance in 2021 was among his best decisions."
+  },
+  {
+   "title": "Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
+   "publishedAt": "2026-12-31T16:03:54.373Z",
+   "excerpt": "Peter Schiff said Bitcoin's rise above $51,000 triggered selling rather than breakout buying, signaling a major shift in investor sentiment. He also expects Bitcoin to decline for a third straight year in 2027."
+  },
+  {
+   "title": "Iran Accuses Israel of Killing Scientist in Attack Earlier This Month",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
+   "publishedAt": "2026-12-31T16:01:57.694Z",
+   "excerpt": "Iranian state media has accused Israel of responsibility for the death of scientist Ali-Asghar Abhari in an attack earlier this month. Israel has not confirmed involvement."
+  },
+  {
+   "title": "Trump Announces Tariffs on Refined Copper Imports Starting 2027",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
+   "publishedAt": "2026-12-31T15:56:56.984Z",
+   "excerpt": "U.S. President Donald Trump announced a 15% tariff on refined copper imports from January 2027, rising to 30% from January 2028. He said the measure addresses a national security threat from refined copper imports."
+  },
   {
    "title": "VenHub Opens Second Las Vegas Production Facility",
    "category": "stocks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
    "publishedAt": "2026-12-29T06:01:13.307Z",
    "excerpt": "The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify."
-  },
-  {
-   "title": "Cubans March With Díaz-Canel to Condemn US Strikes",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cubans-march-with-d-az-canel-to-condemn-us-strikes-640965.md",
-   "publishedAt": "2026-12-29T05:48:13.298Z",
-   "excerpt": "Thousands of Cubans marched with President Miguel Díaz-Canel in Havana to condemn US strikes on the country. Díaz-Canel said Cuba will defend itself against further aggression."
-  },
-  {
-   "title": "Russia Signs Law Imposing Up to Five Years in Prison for Unregistered Crypto Mining",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-russia-signs-law-imposing-up-to-five-years-in-prison-for-unregis-254073.md",
-   "publishedAt": "2026-12-29T03:58:11.565Z",
-   "excerpt": "A new law signed by Vladimir Putin allows prison terms of up to five years for unregistered crypto miners, starting January 8, 2027."
-  },
-  {
-   "title": "Democrats pledge to curb Trump's war powers if they gain Congress",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-democrats-pledge-to-curb-trump-s-war-powers-if-they-gain-congres-053898.md",
-   "publishedAt": "2026-12-29T03:50:12.654Z",
-   "excerpt": "Democrats say they will prioritize limiting President Trump’s war powers once they control Congress, after questioning the administration’s justification for strikes on Cuba."
-  },
-  {
-   "title": "South Korea growth fund approves 34.7 trillion won in strategic sector financing",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
-   "publishedAt": "2026-12-29T03:50:12.013Z",
-   "excerpt": "South Korea said its public-private growth fund approved 34.7 trillion won ($25.9 billion) in financing this year for chips, AI, biotech and other strategic sectors, exceeding its 30 trillion won target."
   }
  ]
 }
