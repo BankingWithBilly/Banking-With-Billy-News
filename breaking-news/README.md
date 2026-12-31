@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
+<sub>2026-12-31 17:54 UTC</sub>
+
+Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are "working to disrupt essential services."
+
 ### [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](../crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md)
 <sub>2026-12-30 13:21 UTC</sub>
 

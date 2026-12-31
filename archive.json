@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T16:08:44.227Z",
+ "updatedAt": "2026-12-31T18:08:51.208Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588255980456509552",
+   "path": "economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
+   "title": "Israeli authorities agree to return body of Palestinian detainee after 18‑month hold",
+   "summary": "Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months.",
+   "desk": "economy",
+   "date": "2026-12-31T18:02:14.110Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/HM7tuKssf2"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md"
+  },
+  {
+   "id": "1588255755977359410",
+   "path": "markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
+   "title": "Venezuela story led single-day readership among Trump foreign stories",
+   "summary": "A social media post claims that news about Donald Trump in Venezuela generated the highest single-day readership among his foreign stories, outpacing all other conflicts and stories.",
+   "desk": "markets",
+   "date": "2026-12-31T18:01:20.590Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/kp6TmJnuKi"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md"
+  },
+  {
+   "id": "1588253967937310745",
+   "path": "ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "title": "Virginia declares state of emergency amid cyberattacks on government agencies",
+   "summary": "Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are \"working to disrupt essential services.\"",
+   "desk": "ai",
+   "date": "2026-12-31T17:54:14.288Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md"
+  },
+  {
+   "id": "1588244149058928842",
+   "path": "stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
+   "title": "BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating",
+   "summary": "BTIG raised its price target on Quantinuum from $60 to $90 while keeping its Buy rating. The firm cited Quantinuum's lead in logical qubits and its debt-free balance sheet.",
+   "desk": "stocks",
+   "date": "2026-12-31T17:15:13.285Z",
+   "tickers": [
+    "QNT"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/zHdXqRAJ15"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md"
+  },
   {
    "id": "1588226458202021981",
    "path": "crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",

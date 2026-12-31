@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Venezuela story led single-day readership among Trump foreign stories](../markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md)
+<sub>2026-12-31 18:01 UTC</sub>
+
+A social media post claims that news about Donald Trump in Venezuela generated the highest single-day readership among his foreign stories, outpacing all other conflicts and stories.
+
 ### [FTSE 100 ends 2026 up 10.3% for sixth straight year](../markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md)
 <sub>2026-12-31 14:00 UTC</sub>
 

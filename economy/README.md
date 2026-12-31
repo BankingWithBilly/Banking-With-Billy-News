@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Israeli authorities agree to return body of Palestinian detainee after 18‑month hold](../economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md)
+<sub>2026-12-31 18:02 UTC</sub>
+
+Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months.
+
 ### [Iran Accuses Israel of Killing Scientist in Attack Earlier This Month](../economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md)
 <sub>2026-12-31 16:01 UTC</sub>
 
@@ -496,11 +501,6 @@ Bangladesh’s former prime minister Sheikh Hasina has arrived at the border wit
 <sub>2026-12-28 05:51 UTC</sub>
 
 Indian police arrested three men near the Bangladesh border over an alleged plot to assassinate ousted Bangladesh Prime Minister Sheikh Hasina, according to ANI.
-
-### [Russian drone strikes Kyiv building, killing at least one, mayor says](../economy/2026-12-28-russian-drone-strikes-kyiv-building-killing-at-least-one-mayor-s-634004.md)
-<sub>2026-12-28 05:31 UTC</sub>
-
-A Russian drone struck a five-story residential building in Kyiv, killing at least one person and injuring several more, Mayor Vitali Klitschko said. The attack came two days after a 48-hour Christmas truce expired.
 
 ---
 [← All desks](../README.md)

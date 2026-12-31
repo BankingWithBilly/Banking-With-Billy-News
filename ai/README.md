@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
+<sub>2026-12-31 17:54 UTC</sub>
+
+Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are "working to disrupt essential services."
+
 ### [NSA urges faster switch to new encryption tools amid AI concerns](../ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md)
 <sub>2026-12-31 02:00 UTC</sub>
 

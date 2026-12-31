@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating](../stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md)
+<sub>2026-12-31 17:15 UTC</sub>
+
+BTIG raised its price target on Quantinuum from $60 to $90 while keeping its Buy rating. The firm cited Quantinuum's lead in logical qubits and its debt-free balance sheet.
+
 ### [VenHub Opens Second Las Vegas Production Facility](../stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md)
 <sub>2026-12-31 14:04 UTC</sub>
 

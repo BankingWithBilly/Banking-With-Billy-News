@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T16:08:44.227Z",
+ "updatedAt": "2026-12-31T18:08:51.208Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Israeli authorities agree to return body of Palestinian detainee after 18‑month hold",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
+   "publishedAt": "2026-12-31T18:02:14.110Z",
+   "excerpt": "Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months."
+  },
+  {
+   "title": "Venezuela story led single-day readership among Trump foreign stories",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
+   "publishedAt": "2026-12-31T18:01:20.590Z",
+   "excerpt": "A social media post claims that news about Donald Trump in Venezuela generated the highest single-day readership among his foreign stories, outpacing all other conflicts and stories."
+  },
+  {
+   "title": "Virginia declares state of emergency amid cyberattacks on government agencies",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "publishedAt": "2026-12-31T17:54:14.288Z",
+   "excerpt": "Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are \"working to disrupt essential services.\""
+  },
+  {
+   "title": "BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
+   "publishedAt": "2026-12-31T17:15:13.285Z",
+   "excerpt": "BTIG raised its price target on Quantinuum from $60 to $90 while keeping its Buy rating. The firm cited Quantinuum's lead in logical qubits and its debt-free balance sheet."
+  },
   {
    "title": "Kevin Susanto Tells Traders to Stop Being Exit Liquidity",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-theresa-may-advises-andy-burnham-against-rejoining-eu-033992.md",
    "publishedAt": "2026-12-29T08:01:15.381Z",
    "excerpt": "Theresa May has advised Andy Burnham to stop thinking about rejoining the European Union, saying it is not an easy option. The comments were made in an interview with Mike Higgins for the winter issue of The World Today."
-  },
-  {
-   "title": "NEXTDC rejects board and asset-swap proposal involving rival CEOs",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-nextdc-rejects-board-and-asset-swap-proposal-involving-rival-ceo-215038.md",
-   "publishedAt": "2026-12-29T07:34:15.194Z",
-   "excerpt": "Australian data center operator NEXTDC unanimously rejected a proposal that would have placed the CEOs of rivals Goodman and Digital Realty on its board and swapped shares for Digital Realty’s Australian and New Zealand data center assets."
-  },
-  {
-   "title": "India Tightens Crackdown on Fraudulent Digital Loan Apps",
-   "category": "banking",
-   "filePath": "banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-29-india-tightens-crackdown-on-fraudulent-digital-loan-apps-594507.md",
-   "publishedAt": "2026-12-29T07:31:15.363Z",
-   "excerpt": "Indian authorities are stepping up efforts to curb illegal digital lending platforms and protect borrowers from predatory digital loan practices, according to the post."
-  },
-  {
-   "title": "Iran FM calls US threat after Cuba attacks; UK authority says ships struck in Hormuz",
-   "category": "markets",
-   "filePath": "markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-iran-fm-calls-us-threat-after-cuba-attacks-uk-authority-says-shi-166666.md",
-   "publishedAt": "2026-12-29T06:02:13.304Z",
-   "excerpt": "Iran’s foreign minister Abbas Araghchi called the US a “significant and urgent threat” to global peace after US attacks on Cuba, while the UK’s maritime authority said two ships were struck in the Strait of Hormuz."
-  },
-  {
-   "title": "Chatham House experts forecast 2027 key moments amid escalating Russia hybrid war",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-chatham-house-experts-forecast-2027-key-moments-amid-escalating-247454.md",
-   "publishedAt": "2026-12-29T06:01:13.307Z",
-   "excerpt": "The latest issue of The World Today features Chatham House experts looking ahead to 2027 and identifying key moments and flashpoints, while noting that Russia's hybrid war against Europe continues to intensify."
   }
  ]
 }

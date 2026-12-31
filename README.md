@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-335 articles · last updated 2026-12-31 16:08 UTC
+339 articles · last updated 2026-12-31 18:08 UTC
 
 </div>
 
 ## Top story
-### [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](./crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md)
-Kevin Susanto urged traders to stop being "exit liquidity" and start being "the exit." He said buying BTC and BNB on Binance in 2021 was among his best decisions.
+### [Israeli authorities agree to return body of Palestinian detainee after 18‑month hold](./economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md)
+Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 18:01 | 📈 Markets | [Venezuela story led single-day readership among Trump foreign stories](./markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md) |
+| 12-31 17:54 | 🤖 AI | [Virginia declares state of emergency amid cyberattacks on government agencies](./ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md) |
+| 12-31 17:15 | 🏢 Stocks | [BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating](./stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md) |
+| 12-31 16:04 | 🪙 Crypto | [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](./crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md) |
 | 12-31 16:03 | 🪙 Crypto | [Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying](./crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md) |
 | 12-31 16:01 | 🏛️ Economy | [Iran Accuses Israel of Killing Scientist in Attack Earlier This Month](./economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md) |
 | 12-31 15:56 | 🏛️ Economy | [Trump Announces Tariffs on Refined Copper Imports Starting 2027](./economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md) |
@@ -38,23 +42,19 @@ Kevin Susanto urged traders to stop being "exit liquidity" and start being "the 
 | 12-31 03:00 | 🪙 Crypto | [Bittensor Halts Network After $39M TAO Theft, $14.3M Recovered](./crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md) |
 | 12-31 02:04 | 📈 Markets | [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](./markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md) |
 | 12-31 02:00 | 📈 Markets | [EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing](./markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md) |
-| 12-31 02:00 | 🤖 AI | [NSA urges faster switch to new encryption tools amid AI concerns](./ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md) |
-| 12-31 01:05 | ⚛️ Quantum Computing | [Fujitsu Plans $1.85 Billion Quantum Computing Investment](./quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md) |
-| 12-31 00:04 | 🏛️ Economy | [Kim Jong Un Says North Korea Open to Better US Ties](./economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md) |
-| 12-31 00:03 | 🏢 Stocks | [Freedom Broker initiates two aluminum stocks at Buy](./stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 63 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 39 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 64 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 40 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 136 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 137 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 43 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 6 | 2026-12-30 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
