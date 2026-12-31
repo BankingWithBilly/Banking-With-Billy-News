@@ -2,6 +2,11 @@
 
 Commercial banking, fintech, credit markets, lending, and financial institutions.
 
+### [Jim Marous: Banks Can Profit From Fintech as Rails or Financiers](../banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md)
+<sub>2026-12-31 13:16 UTC</sub>
+
+Jim Marous said banks can still profit from fintech by acting as payment rails, financiers, or both, with their position in the stack as the key question. He also noted Robinhood Banking has topped $3 billion in deposits.
+
 ### [Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank](../banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md)
 <sub>2026-12-30 15:13 UTC</sub>
 

@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [VenHub Opens Second Las Vegas Production Facility](../stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md)
+<sub>2026-12-31 14:04 UTC</sub>
+
+VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update.
+
 ### [Freedom Broker initiates two aluminum stocks at Buy](../stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md)
 <sub>2026-12-31 00:03 UTC</sub>
 

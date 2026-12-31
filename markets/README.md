@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [FTSE 100 ends 2026 up 10.3% for sixth straight year](../markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md)
+<sub>2026-12-31 14:00 UTC</sub>
+
+The UK's FTSE 100 finished 2026 up 10.3%, closing at 10,954 for its sixth consecutive winning year, matching its longest-ever streak from 1984 to 1989.
+
+### [Markets Mixed on Last Trading Day of 2026](../markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md)
+<sub>2026-12-31 13:57 UTC</sub>
+
+Commodities and crypto mostly rose while major stocks fell on the final trading day of 2026. Copper led commodity gains and Nvidia led stock declines.
+
 ### [Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity](../markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md)
 <sub>2026-12-31 07:55 UTC</sub>
 

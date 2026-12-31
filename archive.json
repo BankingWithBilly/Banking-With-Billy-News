@@ -1,8 +1,73 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T08:09:15.561Z",
+ "updatedAt": "2026-12-31T14:06:36.854Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588196252988743851",
+   "path": "stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
+   "title": "VenHub Opens Second Las Vegas Production Facility",
+   "summary": "VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update.",
+   "desk": "stocks",
+   "date": "2026-12-31T14:04:53.972Z",
+   "tickers": [
+    "VHUB"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/C50PHs6Yrc"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md"
+  },
+  {
+   "id": "1588195260763213846",
+   "path": "markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
+   "title": "FTSE 100 ends 2026 up 10.3% for sixth straight year",
+   "summary": "The UK's FTSE 100 finished 2026 up 10.3%, closing at 10,954 for its sixth consecutive winning year, matching its longest-ever streak from 1984 to 1989.",
+   "desk": "markets",
+   "date": "2026-12-31T14:00:57.407Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md"
+  },
+  {
+   "id": "1588194490533937248",
+   "path": "markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
+   "title": "Markets Mixed on Last Trading Day of 2026",
+   "summary": "Commodities and crypto mostly rose while major stocks fell on the final trading day of 2026. Copper led commodity gains and Nvidia led stock declines.",
+   "desk": "markets",
+   "date": "2026-12-31T13:57:53.770Z",
+   "tickers": [
+    "CL",
+    "SOL",
+    "BTC",
+    "ETH",
+    "TSLA",
+    "ANT",
+    "GOOGL",
+    "AVGO"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md"
+  },
+  {
+   "id": "1588184171786932428",
+   "path": "banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
+   "title": "Jim Marous: Banks Can Profit From Fintech as Rails or Financiers",
+   "summary": "Jim Marous said banks can still profit from fintech by acting as payment rails, financiers, or both, with their position in the stack as the key question. He also noted Robinhood Banking has topped $3 billion in deposits.",
+   "desk": "banking",
+   "date": "2026-12-31T13:16:53.589Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md"
+  },
   {
    "id": "1588104656326885530",
    "path": "economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T08:09:15.561Z",
+ "updatedAt": "2026-12-31T14:06:36.854Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "VenHub Opens Second Las Vegas Production Facility",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
+   "publishedAt": "2026-12-31T14:04:53.972Z",
+   "excerpt": "VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update."
+  },
+  {
+   "title": "FTSE 100 ends 2026 up 10.3% for sixth straight year",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
+   "publishedAt": "2026-12-31T14:00:57.407Z",
+   "excerpt": "The UK's FTSE 100 finished 2026 up 10.3%, closing at 10,954 for its sixth consecutive winning year, matching its longest-ever streak from 1984 to 1989."
+  },
+  {
+   "title": "Markets Mixed on Last Trading Day of 2026",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
+   "publishedAt": "2026-12-31T13:57:53.770Z",
+   "excerpt": "Commodities and crypto mostly rose while major stocks fell on the final trading day of 2026. Copper led commodity gains and Nvidia led stock declines."
+  },
+  {
+   "title": "Jim Marous: Banks Can Profit From Fintech as Rails or Financiers",
+   "category": "banking",
+   "filePath": "banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
+   "publishedAt": "2026-12-31T13:16:53.589Z",
+   "excerpt": "Jim Marous said banks can still profit from fintech by acting as payment rails, financiers, or both, with their position in the stack as the key question. He also noted Robinhood Banking has topped $3 billion in deposits."
+  },
   {
    "title": "Critically endangered hooded vultures in Gambia targeted for illegal body-part trade",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-south-korea-growth-fund-approves-34-7-trillion-won-in-strategic-505034.md",
    "publishedAt": "2026-12-29T03:50:12.013Z",
    "excerpt": "South Korea said its public-private growth fund approved 34.7 trillion won ($25.9 billion) in financing this year for chips, AI, biotech and other strategic sectors, exceeding its 30 trillion won target."
-  },
-  {
-   "title": "Cuba's Leader Vows No Surrender After Trump Threat",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-cuba-s-leader-vows-no-surrender-after-trump-threat-905040.md",
-   "publishedAt": "2026-12-29T03:45:11.558Z",
-   "excerpt": "Cuba's communist leader vowed no surrender amid prospects of more US attacks on Tuesday. The vow followed President Donald Trump's threat to \"go all the way\" after an initial strike to topple the Havana government."
-  },
-  {
-   "title": "Wendy O says investors miss key Bitcoin point, cites AI and quantum fears",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-wendy-o-says-investors-miss-key-bitcoin-point-cites-ai-and-quant-236532.md",
-   "publishedAt": "2026-12-29T02:12:11.185Z",
-   "excerpt": "Wendy O said investors are missing a key point about Bitcoin and the outlook for altcoins heading into 2027. She also flagged market fears that AI and quantum computing could threaten Bitcoin, after earlier warning against buying Evernode’s token."
-  },
-  {
-   "title": "Taiwan industrial production rises 29.4% in November",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-taiwan-industrial-production-rises-29-4-in-november-671487.md",
-   "publishedAt": "2026-12-29T02:01:15.257Z",
-   "excerpt": "Taiwan's industrial production grew 29.4% year-on-year in November, the largest annual increase since May 2010, according to the post."
-  },
-  {
-   "title": "Red light may treat more ailments, newer research suggests",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
-   "publishedAt": "2026-12-29T02:01:14.644Z",
-   "excerpt": "Eye and skin experts have long used red light for age-related decline, and newer research suggests it could treat more ailments and diseases, including Alzheimer’s and ADHD."
   }
  ]
 }

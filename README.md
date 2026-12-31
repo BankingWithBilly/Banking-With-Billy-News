@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-327 articles · last updated 2026-12-31 08:09 UTC
+331 articles · last updated 2026-12-31 14:06 UTC
 
 </div>
 
 ## Top story
-### [Critically endangered hooded vultures in Gambia targeted for illegal body-part trade](./economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md)
-Gambia has long been a safe haven for critically endangered hooded vultures. The birds are now being poisoned and beheaded to supply an illegal trade in their body parts, according to the post.
+### [VenHub Opens Second Las Vegas Production Facility](./stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md)
+VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 14:00 | 📈 Markets | [FTSE 100 ends 2026 up 10.3% for sixth straight year](./markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md) |
+| 12-31 13:57 | 📈 Markets | [Markets Mixed on Last Trading Day of 2026](./markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md) |
+| 12-31 13:16 | 🏦 Banking | [Jim Marous: Banks Can Profit From Fintech as Rails or Financiers](./banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md) |
+| 12-31 08:00 | 🏛️ Economy | [Critically endangered hooded vultures in Gambia targeted for illegal body-part trade](./economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md) |
 | 12-31 07:55 | 📈 Markets | [Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity](./markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md) |
 | 12-31 07:55 | 🏛️ Economy | [Trump signs executive order banning US money transfers to Somalia](./economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md) |
 | 12-31 06:00 | ⚛️ Quantum Computing | [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](./quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md) |
@@ -38,22 +42,18 @@ Gambia has long been a safe haven for critically endangered hooded vultures. The
 | 12-30 23:16 | 🤖 AI | [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](./ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md) |
 | 12-30 22:01 | 📈 Markets | [Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription](./markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md) |
 | 12-30 21:58 | 🏛️ Economy | [Alan Reynolds disputes claim that capital earns over half of U.S. income](./economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md) |
-| 12-30 21:53 | 🏛️ Economy | [Report: Israel told Trump about Iran drones in Cuba](./economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md) |
-| 12-30 20:08 | 🏢 Stocks | [Goldman Sachs expects S&P 500 earnings growth to decelerate](./stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md) |
-| 12-30 20:01 | 🏛️ Economy | [Nearly a quarter of EU teenagers vape, report finds](./economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md) |
-| 12-30 20:00 | 🏛️ Economy | [Oil demand projected to grow across multiple sectors through 2050](./economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 61 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 38 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 63 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 39 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 30 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 134 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
-| 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
+| 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 6 | 2026-12-30 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
