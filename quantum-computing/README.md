@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](../quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md)
+<sub>2026-12-31 06:00 UTC</sub>
+
+Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist.
+
 ### [Fujitsu Plans $1.85 Billion Quantum Computing Investment](../quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md)
 <sub>2026-12-31 01:05 UTC</sub>
 

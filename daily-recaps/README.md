@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: December 30, 2026](../daily-recaps/2026-12-30.md)
+<sub>2026-12-30 23:59 UTC</sub>
+
+47 stories. Leading: US has left UNESCO for third time, with $757.1m unpaid
+
 ### [Daily Recap: December 29, 2026](../daily-recaps/2026-12-29.md)
 <sub>2026-12-29 23:59 UTC</sub>
 

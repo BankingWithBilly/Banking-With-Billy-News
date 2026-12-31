@@ -1,8 +1,70 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T04:06:51.606Z",
+ "updatedAt": "2026-12-31T06:10:22.399Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588074465915306089",
+   "path": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "title": "Stephen Hawking was diagnosed at 21, podcast discusses his path to physics",
+   "summary": "Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist.",
+   "desk": "quantum-computing",
+   "date": "2026-12-31T06:00:57.671Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/utvXa2kFgU"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md"
+  },
+  {
+   "id": "1588074439990452338",
+   "path": "economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
+   "title": "Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike",
+   "summary": "Cuban President Miguel Diaz-Canel said his country will never 'kneel' before the United States, as Washington pressed for an end to the communist government following an airstrike on Havana. US President Donald Trump said his administration has held talks with the island's leadership after Monday's bombing of a naval…",
+   "desk": "economy",
+   "date": "2026-12-31T06:00:51.490Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/iBuH6o4bmu"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md"
+  },
+  {
+   "id": "1588073181594255452",
+   "path": "economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
+   "title": "US has left UNESCO for third time, with $757.1m unpaid",
+   "summary": "According to the UN agency, the US has left UNESCO for the third time and $757.1m is unpaid. The source asks what the US stands to lose by walking away again.",
+   "desk": "economy",
+   "date": "2026-12-31T05:55:51.465Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/Tq0DflbKV2"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md"
+  },
+  {
+   "id": "1588046254225760276",
+   "path": "markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
+   "title": "India's rupee falls for 10th straight day, closes at 93.68 per dollar",
+   "summary": "India's rupee fell for a 10th straight day and closed at 93.68 per dollar, its longest losing streak since 2001. Oil refiners returning to the market for dollars added to the pressure.",
+   "desk": "markets",
+   "date": "2026-12-31T04:08:51.480Z",
+   "tickers": [
+    "INDA"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/t27iir8UHg"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md"
+  },
   {
    "id": "1588045251568734391",
    "path": "crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md",
@@ -162,6 +224,19 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md"
+  },
+  {
+   "id": "recap-2026-12-30",
+   "path": "daily-recaps/2026-12-30.md",
+   "title": "Daily Recap: December 30, 2026",
+   "summary": "47 stories. Leading: US has left UNESCO for third time, with $757.1m unpaid",
+   "desk": "daily-recaps",
+   "date": "2026-12-30T23:59:00.000Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-30.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-30.md"
   },
   {
    "id": "1587972759638638625",

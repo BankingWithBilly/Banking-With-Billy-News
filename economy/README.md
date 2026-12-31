@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike](../economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md)
+<sub>2026-12-31 06:00 UTC</sub>
+
+Cuban President Miguel Diaz-Canel said his country will never 'kneel' before the United States, as Washington pressed for an end to the communist government following an airstrike on Havana. US President Donald Trump said his administration has held talks with the island's leadership after Monday's bombing of a naval…
+
+### [US has left UNESCO for third time, with $757.1m unpaid](../economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md)
+<sub>2026-12-31 05:55 UTC</sub>
+
+According to the UN agency, the US has left UNESCO for the third time and $757.1m is unpaid. The source asks what the US stands to lose by walking away again.
+
 ### [Palestinians fear Al-Aqsa measures have become entrenched](../economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md)
 <sub>2026-12-31 04:00 UTC</sub>
 
@@ -491,16 +501,6 @@ Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in
 <sub>2026-12-28 03:30 UTC</sub>
 
 Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post.
-
-### [UNFPA reports over 6,500 miscarriages in Gaza in first nine months](../economy/2026-12-28-unfpa-reports-over-6-500-miscarriages-in-gaza-in-first-nine-mont-784106.md)
-<sub>2026-12-28 02:59 UTC</sub>
-
-More than 6,500 miscarriages were reported in Gaza in the first nine months of the year, according to a UNFPA situation report. The figure is more than three times the number recorded in the same period of 2025.
-
-### [Bangladesh tightens security ahead of Sheikh Hasina's possible return](../economy/2026-12-28-bangladesh-tightens-security-ahead-of-sheikh-hasina-s-possible-r-105560.md)
-<sub>2026-12-28 02:58 UTC</sub>
-
-Authorities in Bangladesh have tightened security ahead of former Prime Minister Sheikh Hasina’s possible return. The 79-year-old, who faces a death sentence, is expected to cross into Bangladesh from India.
 
 ---
 [← All desks](../README.md)

@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-318 articles · last updated 2026-12-31 04:06 UTC
+323 articles · last updated 2026-12-31 06:10 UTC
 
 </div>
 
 ## Top story
-### [Bitcoin Leads $426M Liquidations as Short Positions Dominate](./crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md)
-Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations.
+### [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](./quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md)
+Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 12-31 06:00 | 🏛️ Economy | [Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike](./economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md) |
+| 12-31 05:55 | 🏛️ Economy | [US has left UNESCO for third time, with $757.1m unpaid](./economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md) |
+| 12-31 04:08 | 📈 Markets | [India's rupee falls for 10th straight day, closes at 93.68 per dollar](./markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md) |
+| 12-31 04:04 | 🪙 Crypto | [Bitcoin Leads $426M Liquidations as Short Positions Dominate](./crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md) |
 | 12-31 04:00 | 🏛️ Economy | [Palestinians fear Al-Aqsa measures have become entrenched](./economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md) |
 | 12-31 03:58 | 🏛️ Economy | [Bill Gates gave $10.2 billion to new nonprofit, tax filing says](./economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md) |
 | 12-31 03:55 | 🏛️ Economy | [Papuan leaders call for peace talks amid recent unrest](./economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md) |
@@ -38,24 +42,20 @@ Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 
 | 12-30 19:57 | 🏛️ Economy | [Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP](./economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md) |
 | 12-30 18:02 | 🪙 Crypto | [Unchained Summit India examines tokenization, trust and adoption](./crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md) |
 | 12-30 18:00 | 📈 Markets | [VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year](./markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md) |
-| 12-30 18:00 | 🏛️ Economy | [Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports](./economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md) |
-| 12-30 17:15 | 🏢 Stocks | [Cypherpunk Technologies Stock Rises 23.61% to $19.84](./stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md) |
-| 12-30 16:04 | 🤖 AI | [Musk says researchers do not outrank engineers in exchange with LeCun on X](./ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md) |
-| 12-30 16:01 | 🏛️ Economy | [US new-home supply rises to 9.8 months in November](./economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 59 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 60 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 38 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 29 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 130 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 132 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 42 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 6 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 9 | 2026-12-30 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 17 | 2026-12-30 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 5 | 2026-12-29 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 6 | 2026-12-30 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

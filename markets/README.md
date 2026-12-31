@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [India's rupee falls for 10th straight day, closes at 93.68 per dollar](../markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md)
+<sub>2026-12-31 04:08 UTC</sub>
+
+India's rupee fell for a 10th straight day and closed at 93.68 per dollar, its longest losing streak since 2001. Oil refiners returning to the market for dollars added to the pressure.
+
 ### [Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks](../markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md)
 <sub>2026-12-31 02:04 UTC</sub>
 

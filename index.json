@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T04:06:51.606Z",
+ "updatedAt": "2026-12-31T06:10:22.399Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Stephen Hawking was diagnosed at 21, podcast discusses his path to physics",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "publishedAt": "2026-12-31T06:00:57.671Z",
+   "excerpt": "Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist."
+  },
+  {
+   "title": "Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
+   "publishedAt": "2026-12-31T06:00:51.490Z",
+   "excerpt": "Cuban President Miguel Diaz-Canel said his country will never 'kneel' before the United States, as Washington pressed for an end to the communist government following an airstrike on Havana. US President Donald Trump said his administration has held talks with the island's leadership after Monday's bombing of a naval…"
+  },
+  {
+   "title": "US has left UNESCO for third time, with $757.1m unpaid",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
+   "publishedAt": "2026-12-31T05:55:51.465Z",
+   "excerpt": "According to the UN agency, the US has left UNESCO for the third time and $757.1m is unpaid. The source asks what the US stands to lose by walking away again."
+  },
+  {
+   "title": "India's rupee falls for 10th straight day, closes at 93.68 per dollar",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
+   "publishedAt": "2026-12-31T04:08:51.480Z",
+   "excerpt": "India's rupee fell for a 10th straight day and closed at 93.68 per dollar, its longest losing streak since 2001. Oil refiners returning to the market for dollars added to the pressure."
+  },
   {
    "title": "Bitcoin Leads $426M Liquidations as Short Positions Dominate",
    "category": "crypto",
@@ -92,6 +124,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
    "publishedAt": "2026-12-31T00:02:49.795Z",
    "excerpt": "CryptoQuant CEO Ki Young Ju advised investors to buy when sentiment is at its lowest, stating that price weakness tests conviction. He also projected Bitcoin mining costs could double to $124,000 by the 2028 halving."
+  },
+  {
+   "title": "Daily Recap: December 30, 2026",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2026-12-30.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-30.md",
+   "publishedAt": "2026-12-30T23:59:00.000Z",
+   "excerpt": "47 stories. Leading: US has left UNESCO for third time, with $757.1m unpaid"
   },
   {
    "title": "Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death",
@@ -764,46 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
    "publishedAt": "2026-12-29T00:02:11.295Z",
    "excerpt": "French presidential candidate Raphael Glucksmann said the US attack on Cuba proves Europe cannot rely on Washington for security and accused Trump of trampling on international law."
-  },
-  {
-   "title": "Wall Street buybacks reach record $1.2 trillion as buyers shift",
-   "category": "markets",
-   "filePath": "markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-wall-street-buybacks-reach-record-1-2-trillion-as-buyers-shift-970370.md",
-   "publishedAt": "2026-12-29T00:01:16.925Z",
-   "excerpt": "Wall Street buybacks hit a record $1.2 trillion, with the mix of buyers changing. Buybacks by AI beneficiaries surged while hyperscalers cut theirs sharply, according to FT charts using Deutsche Bank data."
-  },
-  {
-   "title": "Daily Recap: December 28, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-28.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-28.md",
-   "publishedAt": "2026-12-28T23:59:00.000Z",
-   "excerpt": "99 stories. Leading: Cubans March With Díaz-Canel to Condemn US Strikes"
-  },
-  {
-   "title": "Declassified document shows Blair media guidance linking Islamic terrorism to Israel",
-   "category": "economy",
-   "filePath": "economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-28-declassified-document-shows-blair-media-guidance-linking-islamic-594706.md",
-   "publishedAt": "2026-12-28T23:02:09.590Z",
-   "excerpt": "A declassified document shows that Tony Blair’s government prepared media guidance on reporting Islamic terrorism, aiming to associate attacks by groups such as al‑Qaeda with criticism of Israeli actions in Palestine and Lebanon."
-  },
-  {
-   "title": "Elon Musk Claims AI Could Cause Deflation Through Abundance",
-   "category": "ai",
-   "filePath": "ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
-   "publishedAt": "2026-12-28T23:01:12.678Z",
-   "excerpt": "Elon Musk believes AI will produce so many goods and services that it will lead to deflation. The publisher's analysis suggests that this age of abundance may take longer to arrive."
-  },
-  {
-   "title": "SpaceX to give two shares per Trump Account, Bessent says",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-28-spacex-to-give-two-shares-per-trump-account-bessent-says-733534.md",
-   "publishedAt": "2026-12-28T22:58:09.478Z",
-   "excerpt": "Treasury Secretary Scott Bessent said SpaceX will grant two shares per claimed Trump Account."
   }
  ]
 }
