@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T06:10:22.399Z",
+ "updatedAt": "2026-12-31T08:09:15.561Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Critically endangered hooded vultures in Gambia targeted for illegal body-part trade",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
+   "publishedAt": "2026-12-31T08:00:55.626Z",
+   "excerpt": "Gambia has long been a safe haven for critically endangered hooded vultures. The birds are now being poisoned and beheaded to supply an illegal trade in their body parts, according to the post."
+  },
+  {
+   "title": "Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity",
+   "category": "markets",
+   "filePath": "markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
+   "publishedAt": "2026-12-31T07:55:52.511Z",
+   "excerpt": "Sharon AI said an unnamed US AI company agreed to pay about $230 million upfront to secure 10.6 megawatts of GPU capacity. Sharon AI described that payment as a quarter of an estimated $920 million deal running four years and nine months."
+  },
+  {
+   "title": "Trump signs executive order banning US money transfers to Somalia",
+   "category": "economy",
+   "filePath": "economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
+   "publishedAt": "2026-12-31T07:55:52.120Z",
+   "excerpt": "US President Donald Trump has signed an executive order banning money transfers to Somalia from or through the United States. Somalia’s central bank warns the ban could hurt families relying on money sent from abroad and push transfers into informal channels."
+  },
   {
    "title": "Stephen Hawking was diagnosed at 21, podcast discusses his path to physics",
    "category": "quantum-computing",
@@ -68,6 +92,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
    "publishedAt": "2026-12-31T03:55:51.052Z",
    "excerpt": "Papuan leaders have publicly called for peace talks to address the underlying causes of decades‑long violence in Indonesia’s Papua region, where recent unrest has killed at least 62 people and displaced more than 11,000."
+  },
+  {
+   "title": "Bittensor Halts Network After $39M TAO Theft, $14.3M Recovered",
+   "category": "crypto",
+   "filePath": "crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
+   "publishedAt": "2026-12-31T03:00:54.270Z",
+   "excerpt": "Bittensor halted its network after an estimated $39 million in TAO was stolen. Co-founder Jacob Steeves said the attacker exploited a flaw in third-party tool RISC Zero at the wallet layer, not in Bittensor's core code."
   },
   {
    "title": "Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
    "publishedAt": "2026-12-29T02:01:14.644Z",
    "excerpt": "Eye and skin experts have long used red light for age-related decline, and newer research suggests it could treat more ailments and diseases, including Alzheimer’s and ADHD."
-  },
-  {
-   "title": "CrowdStrike Reports 91-Fold Jump in AI-Assisted Intrusions",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-crowdstrike-reports-91-fold-jump-in-ai-assisted-intrusions-781318.md",
-   "publishedAt": "2026-12-29T02:00:11.579Z",
-   "excerpt": "CrowdStrike saw 91 times as many AI-assisted intrusions in November as in July, according to the Kobeissi Letter. Marc Benioff wants faster post-quantum encryption, and CRWD and CRM shares traded lower at 1:00 PM PT."
-  },
-  {
-   "title": "Jimmy Song splits content by audience, warns on soft fork costs",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-29-jimmy-song-splits-content-by-audience-warns-on-soft-fork-costs-284750.md",
-   "publishedAt": "2026-12-29T01:43:10.985Z",
-   "excerpt": "Jimmy Song said free posts cover research fraud and productivity, while paid posts focus on Bitcoin and Lightning. He also warned that a soft fork would create lasting support costs."
-  },
-  {
-   "title": "US F-35s Strike Havana, Officials Cite Drone Threat",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-us-f-35s-strike-havana-officials-cite-drone-threat-390785.md",
-   "publishedAt": "2026-12-29T00:03:11.587Z",
-   "excerpt": "Four U.S. F-35s dropped small-diameter bombs on Havana early Monday. Hegseth said the strikes destroyed Cuba's air and sea attack drones, while Rubio said the president must protect the U.S. from offensive drones 90 miles from shore."
-  },
-  {
-   "title": "Glucksmann Urges France and Europe to Reject US Attack on Cuba",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-glucksmann-urges-france-and-europe-to-reject-us-attack-on-cuba-278997.md",
-   "publishedAt": "2026-12-29T00:02:11.295Z",
-   "excerpt": "French presidential candidate Raphael Glucksmann said the US attack on Cuba proves Europe cannot rely on Washington for security and accused Trump of trampling on international law."
   }
  ]
 }

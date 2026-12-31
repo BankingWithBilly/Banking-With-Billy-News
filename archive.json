@@ -1,8 +1,49 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T06:10:22.399Z",
+ "updatedAt": "2026-12-31T08:09:15.561Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588104656326885530",
+   "path": "economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
+   "title": "Critically endangered hooded vultures in Gambia targeted for illegal body-part trade",
+   "summary": "Gambia has long been a safe haven for critically endangered hooded vultures. The birds are now being poisoned and beheaded to supply an illegal trade in their body parts, according to the post.",
+   "desk": "economy",
+   "date": "2026-12-31T08:00:55.626Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md"
+  },
+  {
+   "id": "1588103384970567744",
+   "path": "markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
+   "title": "Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity",
+   "summary": "Sharon AI said an unnamed US AI company agreed to pay about $230 million upfront to secure 10.6 megawatts of GPU capacity. Sharon AI described that payment as a quarter of an estimated $920 million deal running four years and nine months.",
+   "desk": "markets",
+   "date": "2026-12-31T07:55:52.511Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md"
+  },
+  {
+   "id": "1588103383330455694",
+   "path": "economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
+   "title": "Trump signs executive order banning US money transfers to Somalia",
+   "summary": "US President Donald Trump has signed an executive order banning money transfers to Somalia from or through the United States. Somalia’s central bank warns the ban could hurt families relying on money sent from abroad and push transfers into informal channels.",
+   "desk": "economy",
+   "date": "2026-12-31T07:55:52.120Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/z2WimMTVNd"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md"
+  },
   {
    "id": "1588074465915306089",
    "path": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
@@ -124,6 +165,21 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md"
+  },
+  {
+   "id": "1588029153167278243",
+   "path": "crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
+   "title": "Bittensor Halts Network After $39M TAO Theft, $14.3M Recovered",
+   "summary": "Bittensor halted its network after an estimated $39 million in TAO was stolen. Co-founder Jacob Steeves said the attacker exploited a flaw in third-party tool RISC Zero at the wallet layer, not in Bittensor's core code.",
+   "desk": "crypto",
+   "date": "2026-12-31T03:00:54.270Z",
+   "tickers": [
+    "TAO"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md"
   },
   {
    "id": "1588015044392652891",

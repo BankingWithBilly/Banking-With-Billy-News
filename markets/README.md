@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity](../markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md)
+<sub>2026-12-31 07:55 UTC</sub>
+
+Sharon AI said an unnamed US AI company agreed to pay about $230 million upfront to secure 10.6 megawatts of GPU capacity. Sharon AI described that payment as a quarter of an estimated $920 million deal running four years and nine months.
+
 ### [India's rupee falls for 10th straight day, closes at 93.68 per dollar](../markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md)
 <sub>2026-12-31 04:08 UTC</sub>
 

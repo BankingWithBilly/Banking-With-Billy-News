@@ -7,6 +7,11 @@ Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets
 
 Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations.
 
+### [Bittensor Halts Network After $39M TAO Theft, $14.3M Recovered](../crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md)
+<sub>2026-12-31 03:00 UTC</sub>
+
+Bittensor halted its network after an estimated $39 million in TAO was stolen. Co-founder Jacob Steeves said the attacker exploited a flaw in third-party tool RISC Zero at the wallet layer, not in Bittensor's core code.
+
 ### [CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge](../crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md)
 <sub>2026-12-31 00:02 UTC</sub>
 

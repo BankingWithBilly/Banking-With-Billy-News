@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Critically endangered hooded vultures in Gambia targeted for illegal body-part trade](../economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md)
+<sub>2026-12-31 08:00 UTC</sub>
+
+Gambia has long been a safe haven for critically endangered hooded vultures. The birds are now being poisoned and beheaded to supply an illegal trade in their body parts, according to the post.
+
+### [Trump signs executive order banning US money transfers to Somalia](../economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md)
+<sub>2026-12-31 07:55 UTC</sub>
+
+US President Donald Trump has signed an executive order banning money transfers to Somalia from or through the United States. Somalia’s central bank warns the ban could hurt families relying on money sent from abroad and push transfers into informal channels.
+
 ### [Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike](../economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md)
 <sub>2026-12-31 06:00 UTC</sub>
 
@@ -491,16 +501,6 @@ A US‑based diaspora group linked to Bangladesh’s NCP has called for the imme
 <sub>2026-12-28 05:19 UTC</sub>
 
 Writers LindaT_G and Jennifer Davis say the U.S. Department of State has witnessed an unprecedented exodus of career talent over the past two years. They ask how policymakers can repair and reset the U.S. diplomatic corps.
-
-### [Bangladesh Railway suspends 18 trains in western zone ahead of Hasina's return](../economy/2026-12-28-bangladesh-railway-suspends-18-trains-in-western-zone-ahead-of-h-954638.md)
-<sub>2026-12-28 05:01 UTC</sub>
-
-Bangladesh Railway has temporarily suspended 18 intercity and commuter trains in the country's western zone ahead of Hasina's planned return, according to local media reports.
-
-### [Awami League supporters board buses in Kolkata ahead of Hasina's planned return](../economy/2026-12-28-awami-league-supporters-board-buses-in-kolkata-ahead-of-hasina-s-800721.md)
-<sub>2026-12-28 03:30 UTC</sub>
-
-Photos show Awami League supporters boarding buses in Kolkata, India, heading toward the Petrapole-Benapole border ahead of former Bangladeshi PM Sheikh Hasina's planned return, according to the post.
 
 ---
 [← All desks](../README.md)
