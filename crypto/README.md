@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says](../crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md)
+<sub>2027-01-01 22:12 UTC</sub>
+
+A social media update claimed Wells Fargo and Visa both named Ripple in US patent applications published December 31, framing it as preparation for a new financial system.
+
 ### [Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps](../crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md)
 <sub>2027-01-01 16:31 UTC</sub>
 

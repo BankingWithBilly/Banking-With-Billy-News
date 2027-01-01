@@ -2,6 +2,16 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](../economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md)
+<sub>2027-01-01 23:23 UTC</sub>
+
+President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure.
+
+### [Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says](../crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md)
+<sub>2027-01-01 22:12 UTC</sub>
+
+A social media update claimed Wells Fargo and Visa both named Ripple in US patent applications published December 31, framing it as preparation for a new financial system.
+
 ### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
 <sub>2026-12-31 17:54 UTC</sub>
 

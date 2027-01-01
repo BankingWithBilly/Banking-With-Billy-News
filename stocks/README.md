@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva](../stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md)
+<sub>2027-01-01 22:39 UTC</sub>
+
+Tickeron AI's review of Sylebra Capital's latest 13F says the fund held nine stocks at quarter-end, with Aeva at 37% of the portfolio.
+
 ### [UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery](../stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md)
 <sub>2027-01-01 07:17 UTC</sub>
 

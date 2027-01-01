@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh](../markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md)
+<sub>2027-01-01 21:41 UTC</sub>
+
+Major U.S. indexes fell Thursday to close 2026 after four straight down days, while the S&P 500 still finished the year up about 6.1%.
+
 ### [Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying](../markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md)
 <sub>2027-01-01 16:30 UTC</sub>
 

@@ -1,8 +1,104 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T16:37:13.357Z",
+ "updatedAt": "2027-01-01T23:30:02.874Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588699273808060456",
+   "path": "economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md",
+   "title": "Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates",
+   "summary": "President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure.",
+   "desk": "economy",
+   "date": "2027-01-01T23:23:43.481Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha_A3LAWYAAFHmm.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md"
+  },
+  {
+   "id": "1588688187117535403",
+   "path": "stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md",
+   "title": "Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva",
+   "summary": "Tickeron AI's review of Sylebra Capital's latest 13F says the fund held nine stocks at quarter-end, with Aeva at 37% of the portfolio.",
+   "desk": "stocks",
+   "date": "2027-01-01T22:39:40.208Z",
+   "tickers": [
+    "AEVA",
+    "PCT",
+    "PI",
+    "PAYC",
+    "ESTC",
+    "AMPX",
+    "XMTR",
+    "LUXE"
+   ],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha-pSVtXoAABUdT.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md"
+  },
+  {
+   "id": "1588681379451899967",
+   "path": "crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md",
+   "title": "Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says",
+   "summary": "A social media update claimed Wells Fargo and Visa both named Ripple in US patent applications published December 31, framing it as preparation for a new financial system.",
+   "desk": "crypto",
+   "date": "2027-01-01T22:12:37.134Z",
+   "tickers": [
+    "XRP"
+   ],
+   "breaking": true,
+   "sources": [
+    "https://x.com/hashtag/XRP"
+   ],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Late_20th_century_NKC_14_mm_ratcheting_combination_wrench_German_patent_3406063_Japan_view_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/203300591",
+    "credit": "Late 20th century NKC 14 mm ratcheting combination wrench German patent 3406063 Japan view 2 by R. Henrik Nilsson (CC BY 4.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md"
+  },
+  {
+   "id": "1588673582915919874",
+   "path": "markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md",
+   "title": "U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh",
+   "summary": "Major U.S. indexes fell Thursday to close 2026 after four straight down days, while the S&P 500 still finished the year up about 6.1%.",
+   "desk": "markets",
+   "date": "2027-01-01T21:41:38.295Z",
+   "tickers": [
+    "FCX",
+    "BB",
+    "SNOW",
+    "IONQ",
+    "ASTS",
+    "MU",
+    "NBIS",
+    "ORCL"
+   ],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha-pio2W8AANjmB.png"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md"
+  },
   {
    "id": "1588595564226945147",
    "path": "crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md",
@@ -4111,6 +4207,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-china-s-ai-bill-proposes-varied-rules-liability-for-safety-failu-815956.md"
   },
@@ -4191,6 +4288,7 @@
    "tickers": [],
    "breaking": true,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-senator-bernie-sanders-says-openai-ceo-sam-altman-and-others-are-269547.md"
   },
@@ -4372,6 +4470,7 @@
    "tickers": [],
    "breaking": true,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-former-flock-engineer-warns-about-ai-surveillance-network-as-sta-217263.md"
   },
@@ -4454,6 +4553,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-mistral-says-unauthorized-third-party-access-involving-vibe-sand-447289.md"
   },
@@ -4510,6 +4610,7 @@
    "sources": [
     "https://t.co/cb1o43Jwsq"
    ],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-alex-jones-calls-video-dystopian-vision-of-post-ai-america-369341.md"
   },
@@ -4581,6 +4682,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-noah-smith-says-old-japanese-firm-practices-may-suit-ai-era-909920.md"
   },
@@ -4797,6 +4899,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-allegedly-chatgpt-hallucinated-complaint-triggers-journal-review-426807.md"
   },
@@ -4907,6 +5010,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-27-david-sacks-calls-anthropic-riskiest-superintelligence-company-b-050843.md"
   },
@@ -4974,6 +5078,7 @@
    ],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-27-injective-approves-frontier-post-quantum-testnet-powered-by-ml-d-562207.md"
   },
@@ -5108,6 +5213,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-24-unbelievable-openai-releases-images-of-its-ai-agents-getting-mar-272730.md"
   },

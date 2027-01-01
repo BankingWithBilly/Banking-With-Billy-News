@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-380 articles · last updated 2027-01-01 16:37 UTC
+384 articles · last updated 2027-01-01 23:30 UTC
 
 </div>
 
 ## Top story
-### [Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps](./crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md)
-Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts should be classified as futures rather than swaps, a position tied to expanding onchain market access.
+### [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](./economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md)
+President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 22:39 | 🏢 Stocks | [Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva](./stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md) |
+| 01-01 22:12 | 🪙 Crypto | [Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says](./crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md) |
+| 01-01 21:41 | 📈 Markets | [U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh](./markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md) |
+| 01-01 16:31 | 🪙 Crypto | [Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps](./crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md) |
 | 01-01 16:31 | 🏛️ Economy | [Survivors and bereaved mark one year since Swiss bar fire](./economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md) |
 | 01-01 16:30 | 📈 Markets | [Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying](./markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md) |
 | 01-01 15:16 | 🪙 Crypto | [Stephan Livera: Bitcoin's Quantum Upgrade Slower Than Google's](./crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md) |
@@ -38,23 +42,19 @@ Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts
 | 01-01 02:01 | 🏛️ Economy | [Trump blasts Canada over trade and defends tariffs](./economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md) |
 | 01-01 02:00 | 🤖 AI | [China confident of prevailing in tech dominance battle with America](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
 | 01-01 02:00 | 📈 Markets | [Iran foreign minister warns US threats target whole region](./markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md) |
-| 01-01 00:05 | 🤖 AI | [Arm Designs AGI CPU for Rack-Level Agentic AI Workloads](./ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md) |
-| 01-01 00:04 | 📈 Markets | [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md) |
-| 01-01 00:00 | 🏛️ Economy | [Trump raises tariffs on Canadian vehicles and auto parts to 35%](./economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md) |
-| 01-01 00:00 | 📈 Markets | [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](./markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 74 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 45 | 2027-01-01 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 36 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 148 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 📈 [**Markets**](./markets/) | 75 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 46 | 2027-01-01 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 🪙 [**Crypto**](./crypto/) | 37 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 149 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 51 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 9 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 20 | 2027-01-01 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T16:37:13.357Z",
+ "updatedAt": "2027-01-01T23:30:02.874Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md",
+   "publishedAt": "2027-01-01T23:23:43.481Z",
+   "excerpt": "President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure."
+  },
+  {
+   "title": "Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva",
+   "category": "stocks",
+   "filePath": "stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md",
+   "publishedAt": "2027-01-01T22:39:40.208Z",
+   "excerpt": "Tickeron AI's review of Sylebra Capital's latest 13F says the fund held nine stocks at quarter-end, with Aeva at 37% of the portfolio."
+  },
+  {
+   "title": "Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says",
+   "category": "crypto",
+   "filePath": "crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md",
+   "publishedAt": "2027-01-01T22:12:37.134Z",
+   "excerpt": "A social media update claimed Wells Fargo and Visa both named Ripple in US patent applications published December 31, framing it as preparation for a new financial system."
+  },
+  {
+   "title": "U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md",
+   "publishedAt": "2027-01-01T21:41:38.295Z",
+   "excerpt": "Major U.S. indexes fell Thursday to close 2026 after four straight down days, while the S&P 500 still finished the year up about 6.1%."
+  },
   {
    "title": "Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps",
    "category": "crypto",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
    "publishedAt": "2026-12-30T12:00:39.360Z",
    "excerpt": "A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others."
-  },
-  {
-   "title": "UN warns heavy rain worsens conditions for displaced Palestinians in Gaza",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-un-warns-heavy-rain-worsens-conditions-for-displaced-palestinian-639796.md",
-   "publishedAt": "2026-12-30T10:02:35.318Z",
-   "excerpt": "Displaced Palestinians in Gaza are facing flooded tents and shortages of basic supplies amid continuing Israeli attacks, according to the report. The United Nations warned that heavy rain is worsening already dire conditions."
-  },
-  {
-   "title": "Coinbase Says Hackers Stole $87.5 Million in Christmas Day Solana Exploit",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-says-hackers-stole-87-5-million-in-christmas-day-solana-223027.md",
-   "publishedAt": "2026-12-30T10:00:41.453Z",
-   "excerpt": "Coinbase said hackers stole an estimated $87.5 million from the company in a Christmas Day hack involving a bug in Solana deposit processing. The exchange said no customer funds were affected."
-  },
-  {
-   "title": "Cybersecurity stocks rise after Wyoming emergency declaration",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-cybersecurity-stocks-rise-after-wyoming-emergency-declaration-308997.md",
-   "publishedAt": "2026-12-30T09:56:35.417Z",
-   "excerpt": "Cybersecurity shares advanced following Wyoming's state of emergency declaration over recent cyberattacks, underscoring growing investor interest in the sector amid rising digital threats."
-  },
-  {
-   "title": "Trump says US struck Cuban weapons stockpiles in Havana, no deaths reported",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
-   "publishedAt": "2026-12-30T09:55:35.228Z",
-   "excerpt": "Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be \"free\" and that Marco Rubio is delivering the US's terms to Havana."
   }
  ]
 }

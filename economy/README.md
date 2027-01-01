@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](../economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md)
+<sub>2027-01-01 23:23 UTC</sub>
+
+President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure.
+
 ### [Survivors and bereaved mark one year since Swiss bar fire](../economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md)
 <sub>2027-01-01 16:31 UTC</sub>
 
@@ -496,11 +501,6 @@ President Trump told Fox News that 32 precision-guided bombs were dropped on Cub
 <sub>2026-12-28 08:53 UTC</sub>
 
 Bangladesh has deployed military forces and armored vehicles amid escalating violence, while former Prime Minister Sheikh Hasina pledges to return from exile despite a death sentence.
-
-### [Trump says US launched precision strike against Cuba](../economy/2026-12-28-trump-says-us-launched-precision-strike-against-cuba-568883.md)
-<sub>2026-12-28 08:42 UTC</sub>
-
-President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions.
 
 ---
 [← All desks](../README.md)
