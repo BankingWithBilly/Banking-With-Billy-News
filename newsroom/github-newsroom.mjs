@@ -20,6 +20,10 @@ const SOURCES = [
   { id: "1548372134705889280", name: "bwb-stock-report" },
 ];
 const PER_RUN = 4;
+// Every post in a channel with its own desk (AI, quantum) becomes an article; the rest are picked.
+const CHANNEL_PER_RUN = 20;
+const RUN_BUDGET_MS = 20 * 60_000;
+const DESKS_EVERY_MS = 100 * 60_000;
 const NEWSROOM_INTERVAL_MS = 2 * 60 * 60_000;
 const NEWSROOM_UTC_OFFSET_MS = 5 * 60_000;
 const WRITER_BACKOFF_BASE_MS = 60_000;
@@ -64,7 +68,8 @@ async function fetchCandidates(token, known) {
     for (const message of await response.json()) {
       const text = sourceText(message);
       const prose = text.replace(/https?:\/\/\S+/g, "").trim();
-      if (prose.length < 160 || PROMO.test(prose) || known.ids.has(message.id)) continue;
+      if (known.ids.has(message.id)) continue;
+      if (!source.desk && (prose.length < 160 || PROMO.test(prose))) continue;
       found.push({ id: message.id, at: message.timestamp, channel: source.name, text,
         desk: source.desk ?? classifyNewsCategory({ text, channelName: source.name }),
         forcedDesk: source.desk, image: postImage(message),
@@ -99,25 +104,29 @@ export async function findImage(query, seed, used = new Set()) {
   } catch (error) { log("image-search-failed", { error: error.name }); return null; }
 }
 
+const proseLength = text => String(text).replace(/https?:\/\/\S+|\[▻\]/g, "").replace(/[()\[\]<>]/g, "").trim().length;
+
+/** Every unwritten AI and quantum post, newest first. Only a post with no words and no link is left out. */
+export function channelQueue(candidates) {
+  return candidates.filter(c => c.forcedDesk && (proseLength(c.text) >= 15 || c.links?.length))
+    .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+}
+
 /** Recent posts first, but desks with the oldest coverage get a turn. */
 export function pickStories(candidates, archive, limit, now = Date.now()) {
   const lastByDesk = Object.fromEntries(DESKS.map(d => [d,
     Math.max(0, ...archive.filter(a => a.desk === d).map(a => Date.parse(a.date)))]));
   const fresh = candidates
-    .filter(c => !archive.some(a => similar(c.text.slice(0, 280), `${a.title} ${a.summary}`)))
+    .filter(c => !c.forcedDesk && !archive.some(a => similar(c.text.slice(0, 280), `${a.title} ${a.summary}`)))
     .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
   const chosen = [];
   const take = story => {
     if (story && chosen.length < limit && !chosen.some(c => similar(c.text.slice(0, 280), story.text.slice(0, 280))))
       chosen.push(story);
   };
-  // The AI and quantum channels feed a news site, so each gets a place in every run.
-  // Backups follow, so one greeting or failed draft cannot leave a desk empty run after run.
-  const reserved = ["quantum-computing", "ai"].map(desk => fresh.filter(c => c.forcedDesk === desk).slice(0, 5));
-  for (let i = 0; i < 5; i += 1) for (const list of reserved) take(list[i] && { ...list[i], backup: i > 0 });
   for (const desk of [...TOPIC_DESKS].sort((a, b) => lastByDesk[a] - lastByDesk[b]))
     if (now - lastByDesk[desk] > 6 * 3600_000) take(fresh.find(c => c.desk === desk));
-  for (const story of fresh) if (!chosen.some(c => c.id === story.id)) take(story);
+  for (const story of fresh) take(story);
   return chosen;
 }
 
@@ -165,6 +174,10 @@ Length: with a linked report, 250 to 450 words in the body, split by 2 or 3 shor
 If it is an advert, joke, meme, pure opinion with no news, gossip, or too thin to report, answer {"skip":true}.
 Otherwise answer with JSON only:
 {"headline":"max 90 characters, factual, specific, no emoji","summary":"one or two sentences that add to the headline","key_points":["3 to 5 short distinct facts"],"body":"paragraphs separated by \\n\\n","why_it_matters":"two careful sentences with no new facts or predictions","desk":"one of: ${TOPIC_DESKS.join(", ")}","image_query":"2 or 3 plain words for a stock photo of the subject, no names of people","tickers":["only symbols written in the material"]}`;
+
+// Used for the AI and quantum channels, where every post must become an article.
+const EVERY_POST = SYSTEM.replace(/If it is an advert[^\n]*\nOtherwise answer/,
+  "Every post gets an article; never skip. For a greeting, promotion or very short post, write a brief factual note of who posted what, in 20 to 80 words, adding nothing.\nAnswer");
 
 const WRITERS = [
   ...["openrouter/free", "nvidia/nemotron-3.5-super-vl:free", "kilo-auto/free"]
@@ -222,12 +235,12 @@ const numbers = text => (String(text).replace(/(\d),(?=\d{3})/g, "$1").match(/\d
   .map(Number);
 
 /** Rejects drafts that are malformed or contain a figure the source never stated. */
-export function checkDraft(draft, source, report = "") {
+export function checkDraft(draft, source, report = "", brief = false) {
   if (!draft || typeof draft !== "object") return "not-json";
   const { headline, summary, body, key_points: points, why_it_matters: why } = draft;
   if (![headline, summary, body, why].every(v => typeof v === "string" && v.trim()) ||
       !Array.isArray(points) || points.length < 1) return "missing-fields";
-  if (headline.length > 120 || body.split(/\s+/).length < (report ? 120 : 45)) return "bad-length";
+  if (headline.length > 120 || body.split(/\s+/).length < (report ? 120 : brief ? 15 : 45)) return "bad-length";
   if (report && copies([summary, body, why, ...points].join(" "), report)) return "copied-text";
   const allowed = new Set(numbers(`${source} ${report}`));
   const invented = numbers([headline, summary, body, why, ...points].join(" "))
@@ -236,7 +249,9 @@ export function checkDraft(draft, source, report = "") {
 }
 
 async function write(story) {
-  for (let attempt = 0; attempt < 4; attempt += 1) {
+  const every = Boolean(story.forcedDesk);
+  const brief = every && !story.report && proseLength(story.text) < 300;
+  for (let attempt = 0; attempt < (every ? 6 : 4); attempt += 1) {
     const writer = WRITERS[turn++ % WRITERS.length];
     const routeKey = writerRouteKey(writer);
     const cooldownUntil = writerCooldownUntil.get(routeKey) ?? 0;
@@ -255,7 +270,7 @@ async function write(story) {
         headers: { "Content-Type": "application/json", ...(key ? { Authorization: `Bearer ${key}` } : {}) },
         body: JSON.stringify({ model: writer.model, temperature: 0.3, max_tokens: 3_000,
           ...(key ? { provider: { max_price: { prompt: 0, completion: 0 } } } : {}),
-          messages: [{ role: "system", content: SYSTEM },
+          messages: [{ role: "system", content: every ? EVERY_POST : SYSTEM },
             { role: "user", content: `SOURCE POST:\n${story.text.slice(0, 3_500)}${story.report ? `\n\nLINKED REPORT:\n${story.report.text}` : ""}` }] }),
       });
       if (!response.ok) {
@@ -274,8 +289,8 @@ async function write(story) {
       writerFailureCounts.delete(routeKey);
       writerCooldownUntil.delete(routeKey);
       const draft = parseDraft((await response.json()).choices?.[0]?.message?.content ?? "");
-      if (draft?.skip === true) return { skip: true };
-      const problem = checkDraft(draft, story.text, story.report?.text);
+      if (draft?.skip === true && !every) return { skip: true };
+      const problem = checkDraft(draft, story.text, story.report?.text, brief);
       if (!problem) return { draft, model: writer.model };
       log("draft-rejected", { model: writer.model, problem });
     } catch (error) { log("writer-failed", { model: writer.model, error: error.name }); }
@@ -509,11 +524,19 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
   // Old entries only kept the last six digits of the post they came from.
   const known = { ids: { has: id => archive.some(a => a.id === id || a.id === id.slice(-6)) } };
 
-  const queue = pickStories(await fetchCandidates(token, known), archive, limit * 5);
+  const started = Date.now();
+  const candidates = await fetchCandidates(token, known);
+  // The other desks keep their two-hour pace; "[desks]" in a commit message marks their last turn.
+  const commits = await github(connectors, "/commits?per_page=100");
+  const lastDesks = commits.find(c => c.commit.message.includes("[desks]"));
+  const desksDue = !lastDesks || started - Date.parse(lastDesks.commit.committer.date) >= DESKS_EVERY_MS;
+  const channel = channelQueue(candidates);
+  const queue = [...(desksDue ? pickStories(candidates, archive, limit * 3) : []), ...channel];
   const written = [];
+  let picked = 0, fromChannels = 0;
   for (const story of queue) {
-    if (written.length >= limit) break;
-    if (story.backup && written.some(a => a.entry.desk === story.forcedDesk)) continue;
+    if (Date.now() - started > RUN_BUDGET_MS) break;
+    if (story.forcedDesk ? fromChannels >= CHANNEL_PER_RUN : picked >= limit) continue;
     story.report = await readReport(story.links);
     const result = await write(story);
     if (!result || result.skip) continue;
@@ -524,10 +547,12 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
         ?? (STOCK_QUERY[desk] ? await findImage(STOCK_QUERY[desk], story.id, used) : null);
     }
     const article = buildArticle(story, result.draft, result.model);
-    if (archive.some(a => similar(a.title, article.entry.title))) continue;
+    if (!story.forcedDesk && archive.some(a => similar(a.title, article.entry.title))) continue;
+    if (story.forcedDesk) fromChannels += 1; else picked += 1;
     written.push(article);
     archive.push(article.entry);
   }
+  log("channel-queue", { waiting: channel.length - fromChannels, written: fromChannels });
   if (dry) {
     for (const article of written) console.log(article.markdown);
     log("dry-run", { written: written.length });
@@ -559,7 +584,7 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
   const next = await github(connectors, "/git/trees", "POST", { base_tree: baseTree,
     tree: Object.entries(files).map(([path, content]) => ({ path, mode: "100644", type: "blob", content })) });
   const commit = await github(connectors, "/git/commits", "POST", { tree: next.sha, parents: [head],
-    message: written.length ? `News: ${clip(written[0].entry.title, 60)}${written.length > 1 ? ` (+${written.length - 1} more)` : ""}` : "Update news indexes" });
+    message: written.length ? `News: ${clip(written[0].entry.title, 60)}${written.length > 1 ? ` (+${written.length - 1} more)` : ""}${picked ? " [desks]" : ""}` : "Update news indexes" });
   await github(connectors, `/git/refs/heads/${BRANCH}`, "PATCH", { sha: commit.sha, force: false });
   log("published", { articles: written.length, upgraded: upgraded.length, recaps: recaps.length, commit: commit.sha.slice(0, 7),
     titles: written.map(a => a.entry.title) });
