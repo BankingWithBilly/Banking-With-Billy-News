@@ -5,18 +5,20 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-384 articles · last updated 2027-01-01 23:30 UTC
+388 articles · last updated 2027-01-01 23:41 UTC
 
 </div>
 
 ## Top story
-### [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](./economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md)
-President Trump said the US has carried out large-scale missile, aerial and drone strikes on Iran and warned that any Iranian attack on regional energy would trigger the destruction of Iran's energy and economic infrastructure.
+### [Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain](./markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md)
+A trader paid $3,600 for WTI oil call options on New Year's Day and saw them rise to an estimated $17,600 by 6:22 PM ET. The gain followed a New York Post report citing unnamed sources that said Trump may authorize new airstrikes on Iran.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 23:36 | 📈 Markets | [Trump Called Regional Leaders Hours Before Attack on Iran, Report Says](./markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md) |
+| 01-01 23:23 | 🏛️ Economy | [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](./economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md) |
 | 01-01 22:39 | 🏢 Stocks | [Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva](./stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md) |
 | 01-01 22:12 | 🪙 Crypto | [Wells Fargo and Visa Named Ripple in US Patent Filings, Post Says](./crypto/2027-01-01-wells-fargo-and-visa-named-ripple-in-us-patent-filings-post-says-899967.md) |
 | 01-01 21:41 | 📈 Markets | [U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh](./markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md) |
@@ -40,21 +42,19 @@ President Trump said the US has carried out large-scale missile, aerial and dron
 | 01-01 02:25 | 🤖 AI | [Anthropic engineering lead apologizes for privacy mistakes](./ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md) |
 | 01-01 02:01 | 📈 Markets | [Big Ben Chimes Mark London’s Welcome to 2027](./markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md) |
 | 01-01 02:01 | 🏛️ Economy | [Trump blasts Canada over trade and defends tariffs](./economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md) |
-| 01-01 02:00 | 🤖 AI | [China confident of prevailing in tech dominance battle with America](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
-| 01-01 02:00 | 📈 Markets | [Iran foreign minister warns US threats target whole region](./markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 75 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 77 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 46 | 2027-01-01 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 37 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 149 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 51 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 9 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| 🤖 [**AI**](./ai/) | 52 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 10 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 20 | 2027-01-01 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 21 | 2027-01-01 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

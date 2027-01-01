@@ -37,6 +37,11 @@ A post said SpaceX completed 136 Falcon missions and five Starship flights in 20
 
 A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies.
 
+### [CoreWeave Introduces Forge and ARIA for AI Experiment Loops](../ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md)
+<sub>2026-12-31 20:21 UTC</sub>
+
+CoreWeave says Forge and its AI Research and Iteration Agent, ARIA, help teams analyze experiments, propose next steps, and launch approved runs. The agent can also inspect failures, such as a missing tokenizer.pkl file, and show where to restore it.
+
 ### [David Sacks calls AI vision exciting, says no 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
 <sub>2026-12-31 20:02 UTC</sub>
 

@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Trump Called Regional Leaders Hours Before Attack on Iran, Report Says](../markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md)
+<sub>2027-01-01 23:36 UTC</sub>
+
+According to a Fox News report, President Trump spoke with multiple regional leaders, including Saudi Crown Prince Mohammad bin Salman, hours before a breaking attack on Iran. Officials say an assassination attempt inside Iran is only part of what is unfolding tonight.
+
 ### [Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates](../economy/2027-01-01-trump-confirms-massive-us-strikes-on-iran-warns-of-obliteration-060456.md)
 <sub>2027-01-01 23:23 UTC</sub>
 

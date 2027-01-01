@@ -1,10 +1,26 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T23:30:02.874Z",
+ "updatedAt": "2027-01-01T23:41:40.084Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md",
+   "publishedAt": "2027-01-01T23:37:42.288Z",
+   "excerpt": "A trader paid $3,600 for WTI oil call options on New Year's Day and saw them rise to an estimated $17,600 by 6:22 PM ET. The gain followed a New York Post report citing unnamed sources that said Trump may authorize new airstrikes on Iran."
+  },
+  {
+   "title": "Trump Called Regional Leaders Hours Before Attack on Iran, Report Says",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md",
+   "publishedAt": "2027-01-01T23:36:44.099Z",
+   "excerpt": "According to a Fox News report, President Trump spoke with multiple regional leaders, including Saudi Crown Prince Mohammad bin Salman, hours before a breaking attack on Iran. Officials say an assassination attempt inside Iran is only part of what is unfolding tonight."
+  },
   {
    "title": "Trump confirms massive US strikes on Iran, warns of obliteration if it retaliates",
    "category": "economy",
@@ -300,6 +316,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
    "publishedAt": "2026-12-31T20:44:17.047Z",
    "excerpt": "A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies."
+  },
+  {
+   "title": "CoreWeave Introduces Forge and ARIA for AI Experiment Loops",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
+   "publishedAt": "2026-12-31T20:21:17.247Z",
+   "excerpt": "CoreWeave says Forge and its AI Research and Iteration Agent, ARIA, help teams analyze experiments, propose next steps, and launch approved runs. The agent can also inspect failures, such as a missing tokenizer.pkl file, and show where to restore it."
   },
   {
    "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
@@ -742,6 +766,14 @@
    "excerpt": "Sei Labs says it is building an open standard for autonomous companies and has flagged the Giga testnet and a vote on SIP-5 post-quantum security."
   },
   {
+   "title": "SANS Review Highlights Phio TX Path to Post-Quantum Security",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
+   "publishedAt": "2026-12-30T15:43:44.696Z",
+   "excerpt": "A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography."
+  },
+  {
    "title": "Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank",
    "category": "banking",
    "filePath": "banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
    "publishedAt": "2026-12-30T13:21:40.497Z",
    "excerpt": "BNB Chain is preparing for a post-quantum future with new security measures and testing planned ahead of 2027."
-  },
-  {
-   "title": "Analyst says Israel-Saudi normalisation push 'requires medication'",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md",
-   "publishedAt": "2026-12-30T12:04:39.484Z",
-   "excerpt": "An analyst quoted in a social media post said policymakers pushing for normalisation between Israel and Saudi Arabia are 'imagining scenarios that require medication.' The post also links to Dr. Hellyer's analysis on how 2026 changed the Middle East and what comes next."
-  },
-  {
-   "title": "Elon Musk says SpaceX software cut AI model training time to 20 days",
-   "category": "ai",
-   "filePath": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
-   "publishedAt": "2026-12-30T12:04:36.635Z",
-   "excerpt": "Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8."
-  },
-  {
-   "title": "AI Cryptography Threats Drive Demand for Cybersecurity Spending",
-   "category": "markets",
-   "filePath": "markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
-   "publishedAt": "2026-12-30T12:02:36.745Z",
-   "excerpt": "New cryptographic weaknesses identified by AI models are accelerating the transition to post-quantum encryption."
-  },
-  {
-   "title": "13F post lists Ariel Investments buys, cuts and exits",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-13f-post-lists-ariel-investments-buys-cuts-and-exits-344725.md",
-   "publishedAt": "2026-12-30T12:00:39.360Z",
-   "excerpt": "A social media post tagged #13F and #ArielInvestments lists position changes, including added or new stakes in several stocks and full exits from others."
   }
  ]
 }

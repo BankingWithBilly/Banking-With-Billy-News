@@ -22,6 +22,11 @@ Fujitsu plans to spend $1.85 billion on quantum computing hardware and software 
 
 The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.
 
+### [SANS Review Highlights Phio TX Path to Post-Quantum Security](../quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md)
+<sub>2026-12-30 15:43 UTC</sub>
+
+A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography.
+
 ### [Five quantum computing stocks to know](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
 <sub>2026-12-29 23:23 UTC</sub>
 

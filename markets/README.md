@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain](../markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md)
+<sub>2027-01-01 23:37 UTC</sub>
+
+A trader paid $3,600 for WTI oil call options on New Year's Day and saw them rise to an estimated $17,600 by 6:22 PM ET. The gain followed a New York Post report citing unnamed sources that said Trump may authorize new airstrikes on Iran.
+
+### [Trump Called Regional Leaders Hours Before Attack on Iran, Report Says](../markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md)
+<sub>2027-01-01 23:36 UTC</sub>
+
+According to a Fox News report, President Trump spoke with multiple regional leaders, including Saudi Crown Prince Mohammad bin Salman, hours before a breaking attack on Iran. Officials say an assassination attempt inside Iran is only part of what is unfolding tonight.
+
 ### [U.S. stocks end 2026 with four red days as yields, oil and tariffs weigh](../markets/2027-01-01-u-s-stocks-end-2026-with-four-red-days-as-yields-oil-and-tariffs-919874.md)
 <sub>2027-01-01 21:41 UTC</sub>
 
