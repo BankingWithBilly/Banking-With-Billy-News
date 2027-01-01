@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T22:08:05.346Z",
+ "updatedAt": "2027-01-01T00:10:21.875Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588347105200701458",
+   "path": "markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md",
+   "title": "Libya's oil output lags target as pipeline shutdowns delay recovery",
+   "summary": "Crude output averaged 1.35 million barrels per day in the first 11 months of 2026, and the 1.5 million barrels per day year‑end target was pushed to 2027 after pipeline shutdowns reduced flows.",
+   "desk": "markets",
+   "date": "2027-01-01T00:04:19.942Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/elolyPhNP9"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md"
+  },
+  {
+   "id": "1588346115286372363",
+   "path": "economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md",
+   "title": "Trump raises tariffs on Canadian vehicles and auto parts to 35%",
+   "summary": "Trump ordered tariffs on Canadian vehicles and auto parts raised from 25% to 35%, saying Canada has been “ripping us off for years”; Carney warned in August Ottawa would retaliate.",
+   "desk": "economy",
+   "date": "2027-01-01T00:00:23.928Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/MbrRGkFKRg"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md"
+  },
+  {
+   "id": "1588346113801322670",
+   "path": "markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md",
+   "title": "Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison",
+   "summary": "Luigi Mangione received a New Year's Eve visit from his father and sister after a federal judge recommended placing him in a prison closer to home. The family of slain UnitedHealthcare CEO Brian Thompson said they are deeply disappointed by Mangione's more than 35-year federal prison sentence.",
+   "desk": "markets",
+   "date": "2027-01-01T00:00:23.574Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FRWvITsigM"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md"
+  },
+  {
+   "id": "1588346104217473337",
+   "path": "economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
+   "title": "WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture",
+   "summary": "A Wall Street Journal investigation found Ukrainian soldiers carried out near-continuous drone strikes for the RSF until a city was captured in October 2025, after Washington's January 2025 genocide determination.",
+   "desk": "economy",
+   "date": "2027-01-01T00:00:21.289Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/eF3TmMgUmr"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md"
+  },
   {
    "id": "1588316649734406216",
    "path": "ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",

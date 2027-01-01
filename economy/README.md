@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump raises tariffs on Canadian vehicles and auto parts to 35%](../economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md)
+<sub>2027-01-01 00:00 UTC</sub>
+
+Trump ordered tariffs on Canadian vehicles and auto parts raised from 25% to 35%, saying Canada has been “ripping us off for years”; Carney warned in August Ottawa would retaliate.
+
+### [WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture](../economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md)
+<sub>2027-01-01 00:00 UTC</sub>
+
+A Wall Street Journal investigation found Ukrainian soldiers carried out near-continuous drone strikes for the RSF until a city was captured in October 2025, after Washington's January 2025 genocide determination.
+
 ### [Sam Ro says lowest performance rating for fifth straight year](../economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md)
 <sub>2026-12-31 19:11 UTC</sub>
 
@@ -491,16 +501,6 @@ Former Bangladeshi prime minister Sheikh Hasina has arrived at the border betwee
 <sub>2026-12-28 06:16 UTC</sub>
 
 Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant.
-
-### [Late Pontiff's Private Diary Becomes Literary Hit](../economy/2026-12-28-late-pontiff-s-private-diary-becomes-literary-hit-037156.md)
-<sub>2026-12-28 06:13 UTC</sub>
-
-The late pontiff's private diary has become a literary hit. Italian journalist and author Mattia Ferraresi explores why it has resonated with readers.
-
-### [Sheikh Hasina seen at India border ahead of planned return](../economy/2026-12-28-sheikh-hasina-seen-at-india-border-ahead-of-planned-return-304158.md)
-<sub>2026-12-28 05:57 UTC</sub>
-
-Bangladesh’s former prime minister Sheikh Hasina has arrived at the border with India, according to a post. It is her first public sighting in nearly two and a half years ahead of a contentious planned return home.
 
 ---
 [← All desks](../README.md)

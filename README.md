@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-347 articles · last updated 2026-12-31 22:08 UTC
+351 articles · last updated 2027-01-01 00:10 UTC
 
 </div>
 
 ## Top story
-### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](./ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
-A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones.
+### [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md)
+Crude output averaged 1.35 million barrels per day in the first 11 months of 2026, and the 1.5 million barrels per day year‑end target was pushed to 2027 after pipeline shutdowns reduced flows.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 00:00 | 🏛️ Economy | [Trump raises tariffs on Canadian vehicles and auto parts to 35%](./economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md) |
+| 01-01 00:00 | 📈 Markets | [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](./markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md) |
+| 01-01 00:00 | 🏛️ Economy | [WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture](./economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md) |
+| 12-31 22:03 | 🤖 AI | [SpaceX reports 136 Falcon missions and five Starship flights in 2026](./ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md) |
 | 12-31 22:02 | 🏢 Stocks | [Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports](./stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md) |
 | 12-31 22:01 | 📈 Markets | [Real Bedford chairman says women's team crowds, commercial opportunity little changed](./markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md) |
 | 12-31 21:58 | 📈 Markets | [2026 returns list crypto, stock and commodity moves](./markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md) |
@@ -38,19 +42,15 @@ A post said SpaceX completed 136 Falcon missions and five Starship flights in 20
 | 12-31 13:16 | 🏦 Banking | [Jim Marous: Banks Can Profit From Fintech as Rails or Financiers](./banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md) |
 | 12-31 08:00 | 🏛️ Economy | [Critically endangered hooded vultures in Gambia targeted for illegal body-part trade](./economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md) |
 | 12-31 07:55 | 📈 Markets | [Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity](./markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md) |
-| 12-31 07:55 | 🏛️ Economy | [Trump signs executive order banning US money transfers to Somalia](./economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md) |
-| 12-31 06:00 | ⚛️ Quantum Computing | [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](./quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md) |
-| 12-31 06:00 | 🏛️ Economy | [Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike](./economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md) |
-| 12-31 05:55 | 🏛️ Economy | [US has left UNESCO for third time, with $757.1m unpaid](./economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 67 | 2026-12-31 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 69 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 42 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 138 | 2026-12-31 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🏛️ [**Economy**](./economy/) | 140 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 45 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

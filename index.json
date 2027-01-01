@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2026-12-31T22:08:05.346Z",
+ "updatedAt": "2027-01-01T00:10:21.875Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Libya's oil output lags target as pipeline shutdowns delay recovery",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md",
+   "publishedAt": "2027-01-01T00:04:19.942Z",
+   "excerpt": "Crude output averaged 1.35 million barrels per day in the first 11 months of 2026, and the 1.5 million barrels per day year‑end target was pushed to 2027 after pipeline shutdowns reduced flows."
+  },
+  {
+   "title": "Trump raises tariffs on Canadian vehicles and auto parts to 35%",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md",
+   "publishedAt": "2027-01-01T00:00:23.928Z",
+   "excerpt": "Trump ordered tariffs on Canadian vehicles and auto parts raised from 25% to 35%, saying Canada has been “ripping us off for years”; Carney warned in August Ottawa would retaliate."
+  },
+  {
+   "title": "Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md",
+   "publishedAt": "2027-01-01T00:00:23.574Z",
+   "excerpt": "Luigi Mangione received a New Year's Eve visit from his father and sister after a federal judge recommended placing him in a prison closer to home. The family of slain UnitedHealthcare CEO Brian Thompson said they are deeply disappointed by Mangione's more than 35-year federal prison sentence."
+  },
+  {
+   "title": "WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
+   "publishedAt": "2027-01-01T00:00:21.289Z",
+   "excerpt": "A Wall Street Journal investigation found Ukrainian soldiers carried out near-continuous drone strikes for the RSF until a city was captured in October 2025, after Washington's January 2025 genocide determination."
+  },
   {
    "title": "SpaceX reports 136 Falcon missions and five Starship flights in 2026",
    "category": "ai",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
    "publishedAt": "2026-12-29T18:01:21.288Z",
    "excerpt": "At a U.N. Security Council meeting on Tuesday, U.S. ambassador Mike Waltz defended U.S. military action against Cuba. Ian Ralby, president of Auxilium Worldwide, shared his thoughts in accompanying material."
-  },
-  {
-   "title": "Alex Jones alleges Google AI code theft and Anthropic scanner",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
-   "publishedAt": "2026-12-29T17:56:21.267Z",
-   "excerpt": "Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities."
-  },
-  {
-   "title": "Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
-   "publishedAt": "2026-12-29T17:53:21.352Z",
-   "excerpt": "A federal judge has blocked the CFTC's approval of perpetual futures on individual U.S. stocks and ordered trading platforms to halt activity while the lawsuit continues."
-  },
-  {
-   "title": "Analyst: Havana seeking to avoid escalation but not ready to deal with Washington",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-analyst-havana-seeking-to-avoid-escalation-but-not-ready-to-deal-568649.md",
-   "publishedAt": "2026-12-29T16:02:20.362Z",
-   "excerpt": "An analyst told The World that early indications suggest Havana is working to minimise the risk of further military escalation, but is not willing to come to the table immediately to give Washington what it wants."
-  },
-  {
-   "title": "China Condemns U.S. Attack on Cuba, Expert Says Reaction Likely Limited",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-china-condemns-u-s-attack-on-cuba-expert-says-reaction-likely-li-880874.md",
-   "publishedAt": "2026-12-29T16:01:26.315Z",
-   "excerpt": "Expert ZongyuanZoe Liu writes that China has strongly condemned the Trump administration’s attack on Cuba, though stern words are likely the full extent of Beijing’s reaction. She argues that U.S. military actions abroad reinforce Chinese views on self-reliance and global volatility."
   }
  ]
 }

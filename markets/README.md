@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Libya's oil output lags target as pipeline shutdowns delay recovery](../markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md)
+<sub>2027-01-01 00:04 UTC</sub>
+
+Crude output averaged 1.35 million barrels per day in the first 11 months of 2026, and the 1.5 million barrels per day year‑end target was pushed to 2027 after pipeline shutdowns reduced flows.
+
+### [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](../markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md)
+<sub>2027-01-01 00:00 UTC</sub>
+
+Luigi Mangione received a New Year's Eve visit from his father and sister after a federal judge recommended placing him in a prison closer to home. The family of slain UnitedHealthcare CEO Brian Thompson said they are deeply disappointed by Mangione's more than 35-year federal prison sentence.
+
 ### [Real Bedford chairman says women's team crowds, commercial opportunity little changed](../markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md)
 <sub>2026-12-31 22:01 UTC</sub>
 
