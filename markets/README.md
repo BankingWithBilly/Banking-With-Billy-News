@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Post claims 2026's top US ETF turned $1,000 into over $44,000](../markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md)
+<sub>2027-01-01 04:00 UTC</sub>
+
+A social media post claims 2026's best-performing US ETF turned $1,000 into more than $44,000, saying it was not in tech or crypto. The post also says it covers the year's biggest wins, from hedge funds to stocks.
+
 ### [Big Ben Chimes Mark London’s Welcome to 2027](../markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md)
 <sub>2027-01-01 02:01 UTC</sub>
 

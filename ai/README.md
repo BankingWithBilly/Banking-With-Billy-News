@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](../ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
+<sub>2027-01-01 04:04 UTC</sub>
+
+John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.
+
 ### [China confident of prevailing in tech dominance battle with America](../ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md)
 <sub>2027-01-01 02:00 UTC</sub>
 

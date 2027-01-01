@@ -5,18 +5,21 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-355 articles · last updated 2027-01-01 02:07 UTC
+359 articles · last updated 2027-01-01 04:06 UTC
 
 </div>
 
 ## Top story
-### [Big Ben Chimes Mark London’s Welcome to 2027](./markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md)
-Big Ben’s chimes echoed across London as the British capital officially welcomed the New Year, according to a post marking the arrival of 2027.
+### [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](./ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
+John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 04:00 | 📈 Markets | [Post claims 2026's top US ETF turned $1,000 into over $44,000](./markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md) |
+| 01-01 04:00 | 🏛️ Economy | [UNIFIL, established in 1978, to depart; UN pledges continued support for Lebanon](./economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md) |
+| 01-01 02:01 | 📈 Markets | [Big Ben Chimes Mark London’s Welcome to 2027](./markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md) |
 | 01-01 02:01 | 🏛️ Economy | [Trump blasts Canada over trade and defends tariffs](./economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md) |
 | 01-01 02:00 | 🤖 AI | [China confident of prevailing in tech dominance battle with America](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
 | 01-01 02:00 | 📈 Markets | [Iran foreign minister warns US threats target whole region](./markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md) |
@@ -39,19 +42,16 @@ Big Ben’s chimes echoed across London as the British capital officially welcom
 | 12-31 16:04 | 🪙 Crypto | [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](./crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md) |
 | 12-31 16:03 | 🪙 Crypto | [Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying](./crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md) |
 | 12-31 16:01 | 🏛️ Economy | [Iran Accuses Israel of Killing Scientist in Attack Earlier This Month](./economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md) |
-| 12-31 15:56 | 🏛️ Economy | [Trump Announces Tariffs on Refined Copper Imports Starting 2027](./economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md) |
-| 12-31 14:04 | 🏢 Stocks | [VenHub Opens Second Las Vegas Production Facility](./stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md) |
-| 12-31 14:00 | 📈 Markets | [FTSE 100 ends 2026 up 10.3% for sixth straight year](./markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 71 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 42 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 72 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 43 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 141 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 46 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 142 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 47 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |

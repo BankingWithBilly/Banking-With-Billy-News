@@ -1,8 +1,49 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T02:07:47.854Z",
+ "updatedAt": "2027-01-01T04:06:29.975Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588407515568279734",
+   "path": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "title": "John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities",
+   "summary": "John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.",
+   "desk": "ai",
+   "date": "2027-01-01T04:04:22.896Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md"
+  },
+  {
+   "id": "1588406520767451250",
+   "path": "markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md",
+   "title": "Post claims 2026's top US ETF turned $1,000 into over $44,000",
+   "summary": "A social media post claims 2026's best-performing US ETF turned $1,000 into more than $44,000, saying it was not in tech or crypto. The post also says it covers the year's biggest wins, from hedge funds to stocks.",
+   "desk": "markets",
+   "date": "2027-01-01T04:00:25.717Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md"
+  },
+  {
+   "id": "1588406512307540173",
+   "path": "economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md",
+   "title": "UNIFIL, established in 1978, to depart; UN pledges continued support for Lebanon",
+   "summary": "UNIFIL, established in 1978, has worked alongside people in south Lebanon and supported the Lebanese army; the UN says it will continue to support Lebanon after the mission's departure.",
+   "desk": "economy",
+   "date": "2027-01-01T04:00:23.700Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/vBkQBYQl5C"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md"
+  },
   {
    "id": "1588376563320356864",
    "path": "markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md",
@@ -648,6 +689,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
+  },
+  {
+   "id": "1588007243134148790",
+   "path": "stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
+   "title": "BYD rises on China’s 2027 EV purchase subsidies",
+   "summary": "BYD traded at CNY 77.93, up 5.30%, on December 30, 2026, with China’s 2027 EV purchase subsidies cited as a driver. Morningstar reported the new subsidies sent Chinese EV stocks higher that day.",
+   "desk": "stocks",
+   "date": "2026-12-31T01:33:50.511Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md"
   },
   {
    "id": "1588000196510617661",

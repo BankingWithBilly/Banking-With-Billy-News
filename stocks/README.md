@@ -22,6 +22,11 @@ BTIG raised its price target on Quantinuum from $60 to $90 while keeping its Buy
 
 VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update.
 
+### [BYD rises on China’s 2027 EV purchase subsidies](../stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md)
+<sub>2026-12-31 01:33 UTC</sub>
+
+BYD traded at CNY 77.93, up 5.30%, on December 30, 2026, with China’s 2027 EV purchase subsidies cited as a driver. Morningstar reported the new subsidies sent Chinese EV stocks higher that day.
+
 ### [Freedom Broker initiates two aluminum stocks at Buy](../stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md)
 <sub>2026-12-31 00:03 UTC</sub>
 

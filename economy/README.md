@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [UNIFIL, established in 1978, to depart; UN pledges continued support for Lebanon](../economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md)
+<sub>2027-01-01 04:00 UTC</sub>
+
+UNIFIL, established in 1978, has worked alongside people in south Lebanon and supported the Lebanese army; the UN says it will continue to support Lebanon after the mission's departure.
+
 ### [Trump blasts Canada over trade and defends tariffs](../economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md)
 <sub>2027-01-01 02:01 UTC</sub>
 
@@ -496,11 +501,6 @@ Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader
 <sub>2026-12-28 06:41 UTC</sub>
 
 A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits.
-
-### [Sheikh Hasina reaches Bangladesh-India border, says she is 'going back'](../economy/2026-12-28-sheikh-hasina-reaches-bangladesh-india-border-says-she-is-going-760727.md)
-<sub>2026-12-28 06:34 UTC</sub>
-
-Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is "going back" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh.
 
 ---
 [← All desks](../README.md)
