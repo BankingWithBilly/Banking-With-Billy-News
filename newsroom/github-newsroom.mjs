@@ -112,10 +112,12 @@ export function pickStories(candidates, archive, limit, now = Date.now()) {
       chosen.push(story);
   };
   // The AI and quantum channels feed a news site, so each gets a place in every run.
-  for (const desk of ["quantum-computing", "ai"]) take(fresh.find(c => c.forcedDesk === desk));
+  // Backups follow, so one greeting or failed draft cannot leave a desk empty run after run.
+  const reserved = ["quantum-computing", "ai"].map(desk => fresh.filter(c => c.forcedDesk === desk).slice(0, 5));
+  for (let i = 0; i < 5; i += 1) for (const list of reserved) take(list[i] && { ...list[i], backup: i > 0 });
   for (const desk of [...TOPIC_DESKS].sort((a, b) => lastByDesk[a] - lastByDesk[b]))
     if (now - lastByDesk[desk] > 6 * 3600_000) take(fresh.find(c => c.desk === desk));
-  for (const story of fresh) take(story);
+  for (const story of fresh) if (!chosen.some(c => c.id === story.id)) take(story);
   return chosen;
 }
 
@@ -507,10 +509,11 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
   // Old entries only kept the last six digits of the post they came from.
   const known = { ids: { has: id => archive.some(a => a.id === id || a.id === id.slice(-6)) } };
 
-  const queue = pickStories(await fetchCandidates(token, known), archive, limit * 3);
+  const queue = pickStories(await fetchCandidates(token, known), archive, limit * 5);
   const written = [];
   for (const story of queue) {
     if (written.length >= limit) break;
+    if (story.backup && written.some(a => a.entry.desk === story.forcedDesk)) continue;
     story.report = await readReport(story.links);
     const result = await write(story);
     if (!result || result.skip) continue;

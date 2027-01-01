@@ -2,7 +2,8 @@ name: News desk
 
 on:
   schedule:
-    - cron: "5 */2 * * *"
+    # GitHub often drops scheduled runs, so check twice an hour and write about every two hours.
+    - cron: "23,53 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -20,10 +21,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           sparse-checkout: newsroom
+      - id: due
+        run: |
+          age=$(( $(date +%s) - $(git log -1 --format=%ct) ))
+          if [ "$GITHUB_EVENT_NAME" != schedule ] || [ "$age" -ge 6000 ]; then echo run=yes >> "$GITHUB_OUTPUT"; fi
       - uses: actions/setup-node@v4
+        if: steps.due.outputs.run
         with:
           node-version: 22
       - run: node newsroom/github-newsroom.mjs --once
+        if: steps.due.outputs.run
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           GITHUB_TOKEN: ${{ github.token }}
