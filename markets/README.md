@@ -2,6 +2,16 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Big Ben Chimes Mark London’s Welcome to 2027](../markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md)
+<sub>2027-01-01 02:01 UTC</sub>
+
+Big Ben’s chimes echoed across London as the British capital officially welcomed the New Year, according to a post marking the arrival of 2027.
+
+### [Iran foreign minister warns US threats target whole region](../markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md)
+<sub>2027-01-01 02:00 UTC</sub>
+
+Iran's foreign minister wrote on X on Thursday that any US threat is against the whole region and said the country is "locked and loaded." The post followed a New York Times report that Trump is considering renewed strikes.
+
 ### [Libya's oil output lags target as pipeline shutdowns delay recovery](../markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md)
 <sub>2027-01-01 00:04 UTC</sub>
 

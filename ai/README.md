@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [China confident of prevailing in tech dominance battle with America](../ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md)
+<sub>2027-01-01 02:00 UTC</sub>
+
+A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back.
+
 ### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
 <sub>2026-12-31 22:03 UTC</sub>
 

@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Trump blasts Canada over trade and defends tariffs](../economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md)
+<sub>2027-01-01 02:01 UTC</sub>
+
+President Trump criticized Canada for taking advantage of the United States and defended his hard-hitting tariffs, saying the United States loses 90 billion a year with Canada and provides free military service.
+
 ### [Trump raises tariffs on Canadian vehicles and auto parts to 35%](../economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md)
 <sub>2027-01-01 00:00 UTC</sub>
 
@@ -496,11 +501,6 @@ A post says there are good scientific reasons to tend to your microbiome. It say
 <sub>2026-12-28 06:34 UTC</sub>
 
 Former Bangladeshi prime minister Sheikh Hasina has arrived at the border between Bangladesh and India, saying she is "going back" to the country she fled in August 2024. Sky's Helen-Ann Smith said significant unrest can be expected if she enters Bangladesh.
-
-### [Mount Fuji's volcanic risks draw renewed public awareness efforts](../economy/2026-12-28-mount-fuji-s-volcanic-risks-draw-renewed-public-awareness-effort-812650.md)
-<sub>2026-12-28 06:16 UTC</sub>
-
-Mount Fuji is an active volcano that last erupted 319 years ago with catastrophic consequences, and the Japanese government has stepped up efforts to raise public awareness of the risks. Hina Suzuki journeyed up the mountain to learn about the sleeping giant.
 
 ---
 [← All desks](../README.md)

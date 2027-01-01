@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-351 articles · last updated 2027-01-01 00:10 UTC
+355 articles · last updated 2027-01-01 02:07 UTC
 
 </div>
 
 ## Top story
-### [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md)
-Crude output averaged 1.35 million barrels per day in the first 11 months of 2026, and the 1.5 million barrels per day year‑end target was pushed to 2027 after pipeline shutdowns reduced flows.
+### [Big Ben Chimes Mark London’s Welcome to 2027](./markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md)
+Big Ben’s chimes echoed across London as the British capital officially welcomed the New Year, according to a post marking the arrival of 2027.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 02:01 | 🏛️ Economy | [Trump blasts Canada over trade and defends tariffs](./economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md) |
+| 01-01 02:00 | 🤖 AI | [China confident of prevailing in tech dominance battle with America](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
+| 01-01 02:00 | 📈 Markets | [Iran foreign minister warns US threats target whole region](./markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md) |
+| 01-01 00:04 | 📈 Markets | [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md) |
 | 01-01 00:00 | 🏛️ Economy | [Trump raises tariffs on Canadian vehicles and auto parts to 35%](./economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md) |
 | 01-01 00:00 | 📈 Markets | [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](./markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md) |
 | 01-01 00:00 | 🏛️ Economy | [WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture](./economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md) |
@@ -38,20 +42,16 @@ Crude output averaged 1.35 million barrels per day in the first 11 months of 202
 | 12-31 15:56 | 🏛️ Economy | [Trump Announces Tariffs on Refined Copper Imports Starting 2027](./economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md) |
 | 12-31 14:04 | 🏢 Stocks | [VenHub Opens Second Las Vegas Production Facility](./stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md) |
 | 12-31 14:00 | 📈 Markets | [FTSE 100 ends 2026 up 10.3% for sixth straight year](./markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md) |
-| 12-31 13:57 | 📈 Markets | [Markets Mixed on Last Trading Day of 2026](./markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md) |
-| 12-31 13:16 | 🏦 Banking | [Jim Marous: Banks Can Profit From Fintech as Rails or Financiers](./banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md) |
-| 12-31 08:00 | 🏛️ Economy | [Critically endangered hooded vultures in Gambia targeted for illegal body-part trade](./economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md) |
-| 12-31 07:55 | 📈 Markets | [Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity](./markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 69 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 71 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 42 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 140 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 45 | 2026-12-31 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| 🏛️ [**Economy**](./economy/) | 141 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🤖 [**AI**](./ai/) | 46 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |

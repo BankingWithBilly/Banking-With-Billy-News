@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T00:10:21.875Z",
+ "updatedAt": "2027-01-01T02:07:47.854Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Big Ben Chimes Mark London’s Welcome to 2027",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md",
+   "publishedAt": "2027-01-01T02:01:23.305Z",
+   "excerpt": "Big Ben’s chimes echoed across London as the British capital officially welcomed the New Year, according to a post marking the arrival of 2027."
+  },
+  {
+   "title": "Trump blasts Canada over trade and defends tariffs",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md",
+   "publishedAt": "2027-01-01T02:01:22.359Z",
+   "excerpt": "President Trump criticized Canada for taking advantage of the United States and defended his hard-hitting tariffs, saying the United States loses 90 billion a year with Canada and provides free military service."
+  },
+  {
+   "title": "China confident of prevailing in tech dominance battle with America",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "publishedAt": "2027-01-01T02:00:26.443Z",
+   "excerpt": "A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back."
+  },
+  {
+   "title": "Iran foreign minister warns US threats target whole region",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
+   "publishedAt": "2027-01-01T02:00:23.502Z",
+   "excerpt": "Iran's foreign minister wrote on X on Thursday that any US threat is against the whole region and said the country is \"locked and loaded.\" The post followed a New York Times report that Trump is considering renewed strikes."
+  },
   {
    "title": "Libya's oil output lags target as pipeline shutdowns delay recovery",
    "category": "markets",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-colombia-surrogacy-industry-draws-lawmaker-questions-342560.md",
    "publishedAt": "2026-12-29T20:01:23.941Z",
    "excerpt": "Colombia has become one of the world’s main destinations for international commercial surrogacy. Lawmakers are raising questions about the industry."
-  },
-  {
-   "title": "US faces criticism at UN over Cuba strikes; Russia, China denounce",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-us-faces-criticism-at-un-over-cuba-strikes-russia-china-denounce-032618.md",
-   "publishedAt": "2026-12-29T20:00:24.409Z",
-   "excerpt": "The United States faced broad criticism Tuesday at an emergency UN Security Council meeting, with Russia and China denouncing Washington's Cuba strikes while the US envoy defended the bombing."
-  },
-  {
-   "title": "Hedgeye's McCullough says U.S. dollar peak calls are premature",
-   "category": "markets",
-   "filePath": "markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-hedgeye-s-mccullough-says-u-s-dollar-peak-calls-are-premature-979705.md",
-   "publishedAt": "2026-12-29T19:57:22.653Z",
-   "excerpt": "Keith McCullough of Hedgeye said calls that the U.S. dollar has peaked are premature. He maintains a defensive stance with a lower Bitcoin target and an ongoing crypto sell call."
-  },
-  {
-   "title": "Venezuela Fell In Line After Maduro Capture; Cuba May Resist",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-venezuela-fell-in-line-after-maduro-capture-cuba-may-resist-314891.md",
-   "publishedAt": "2026-12-29T18:01:25.561Z",
-   "excerpt": "Venezuela's interim government quickly fell in line with Washington after Nicolás Maduro's capture. In the wake of U.S. strikes on Cuba, @dickinsonbeth tells @JesusMesa at Newsweek why Havana will not give in as easily."
-  },
-  {
-   "title": "Mike Waltz Defends U.S. Military Action Against Cuba at U.N.",
-   "category": "economy",
-   "filePath": "economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md",
-   "publishedAt": "2026-12-29T18:01:21.288Z",
-   "excerpt": "At a U.N. Security Council meeting on Tuesday, U.S. ambassador Mike Waltz defended U.S. military action against Cuba. Ian Ralby, president of Auxilium Worldwide, shared his thoughts in accompanying material."
   }
  ]
 }
