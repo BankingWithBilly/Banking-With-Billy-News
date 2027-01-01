@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-376 articles · last updated 2027-01-01 07:36 UTC
+380 articles · last updated 2027-01-01 16:37 UTC
 
 </div>
 
 ## Top story
-### [Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest](./economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md)
-Protesters waving Palestinian and Turkish flags demonstrated in Istanbul on Sunday against renewed Israeli attacks on Gaza.
+### [Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps](./crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md)
+Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts should be classified as futures rather than swaps, a position tied to expanding onchain market access.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 16:31 | 🏛️ Economy | [Survivors and bereaved mark one year since Swiss bar fire](./economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md) |
+| 01-01 16:30 | 📈 Markets | [Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying](./markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md) |
+| 01-01 15:16 | 🪙 Crypto | [Stephan Livera: Bitcoin's Quantum Upgrade Slower Than Google's](./crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md) |
+| 01-01 07:34 | 🏛️ Economy | [Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest](./economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md) |
 | 01-01 07:26 | 🏛️ Economy | [Caixin Says China’s Economic Problems Are Increasingly Structural](./economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md) |
 | 01-01 07:21 | 🤖 AI | [Anthropic Admits Unintentional Sharing of Claude User Data With Sift](./ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md) |
 | 01-01 07:17 | 🏢 Stocks | [UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery](./stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md) |
@@ -38,19 +42,15 @@ Protesters waving Palestinian and Turkish flags demonstrated in Istanbul on Sund
 | 01-01 00:04 | 📈 Markets | [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md) |
 | 01-01 00:00 | 🏛️ Economy | [Trump raises tariffs on Canadian vehicles and auto parts to 35%](./economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md) |
 | 01-01 00:00 | 📈 Markets | [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](./markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md) |
-| 01-01 00:00 | 🏛️ Economy | [WSJ: Ukrainian soldiers aided RSF drone strikes before October 2025 capture](./economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md) |
-| 12-31 22:03 | 🤖 AI | [SpaceX reports 136 Falcon missions and five Starship flights in 2026](./ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md) |
-| 12-31 22:02 | 🏢 Stocks | [Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports](./stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md) |
-| 12-31 22:01 | 📈 Markets | [Real Bedford chairman says women's team crowds, commercial opportunity little changed](./markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 73 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 📈 [**Markets**](./markets/) | 74 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 45 | 2027-01-01 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 34 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 147 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 36 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 148 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 51 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 9 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |

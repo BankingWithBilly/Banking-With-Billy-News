@@ -2,6 +2,11 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Survivors and bereaved mark one year since Swiss bar fire](../economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md)
+<sub>2027-01-01 16:31 UTC</sub>
+
+Survivors and grieving family members gathered amid snowfall on Friday at the site of a Swiss bar fire that killed 41 New Year's revellers, marking one year since the tragedy as a criminal investigation continues.
+
 ### [Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest](../economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md)
 <sub>2027-01-01 07:34 UTC</sub>
 
@@ -496,11 +501,6 @@ Bangladesh has deployed military forces and armored vehicles amid escalating vio
 <sub>2026-12-28 08:42 UTC</sub>
 
 President Donald Trump said the United States launched a “precision” strike against Cuba to destroy its offensive weapons, as his administration pushes for the communist government to leave power. An AFP reporter in Havana heard six explosions.
-
-### [Serbia elects student-backed chemistry professor Radomir Saicic as president](../economy/2026-12-28-serbia-elects-student-backed-chemistry-professor-radomir-saicic-914694.md)
-<sub>2026-12-28 08:41 UTC</sub>
-
-Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power.
 
 ---
 [← All desks](../README.md)

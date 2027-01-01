@@ -1,8 +1,90 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:36:04.178Z",
+ "updatedAt": "2027-01-01T16:37:13.357Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588595564226945147",
+   "path": "crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md",
+   "title": "Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps",
+   "summary": "Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts should be classified as futures rather than swaps, a position tied to expanding onchain market access.",
+   "desk": "crypto",
+   "date": "2027-01-01T16:31:37.190Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://live.staticflickr.com/65535/53388408984_5702facf1d_b.jpg",
+    "page": "https://www.flickr.com/photos/190906320@N06/53388408984",
+    "credit": "Bitcoin on phone trading charts by digicloudmedia (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md"
+  },
+  {
+   "id": "1588595556912074795",
+   "path": "economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md",
+   "title": "Survivors and bereaved mark one year since Swiss bar fire",
+   "summary": "Survivors and grieving family members gathered amid snowfall on Friday at the site of a Swiss bar fire that killed 41 New Year's revellers, marking one year since the tragedy as a criminal investigation continues.",
+   "desk": "economy",
+   "date": "2027-01-01T16:31:35.446Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://live.staticflickr.com/490/31482418592_744b600fa6_b.jpg",
+    "page": "https://www.flickr.com/photos/60455048@N02/31482418592",
+    "credit": "Noosa National Park, c 1958 by Queensland State Archives (CC PDM 1.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md"
+  },
+  {
+   "id": "1588595311100559401",
+   "path": "markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md",
+   "title": "Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying",
+   "summary": "A social media commentary argues that Donald Trump's recent actions and statements on Cuba, Taiwan and Ukraine suggest he accepts major powers bullying neighbours, threatening global peace.",
+   "desk": "markets",
+   "date": "2027-01-01T16:30:36.840Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/ZQb7GuDvnt"
+   ],
+   "rev": 2,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://live.staticflickr.com/20/72625932_b4b47c999a_b.jpg",
+    "page": "https://www.flickr.com/photos/48600082269@N01/72625932",
+    "credit": "population world map by upyernoz (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md"
+  },
+  {
+   "id": "1588576675036266577",
+   "path": "crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md",
+   "title": "Stephan Livera: Bitcoin's Quantum Upgrade Slower Than Google's",
+   "summary": "Stephan Livera contrasted Google's ability to move its own servers to post-quantum cryptography with Bitcoin's slower upgrade path, attributing the gap to structural differences in how changes are approved.",
+   "desk": "crypto",
+   "date": "2027-01-01T15:16:33.656Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://live.staticflickr.com/1460/25176639151_4c28b9685e_b.jpg",
+    "page": "https://www.flickr.com/photos/31013861@N00/25176639151",
+    "credit": "The promise of blockchain by Sebastiaan ter Burg (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md"
+  },
   {
    "id": "1588460379258884126",
    "path": "economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md",
@@ -2342,6 +2424,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30284222820",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md"
   },
@@ -2458,6 +2541,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30466646812",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md"
   },
@@ -2644,6 +2728,7 @@
     "page": "https://www.flickr.com/photos/91619724@N04/51918050245",
     "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md"
   },
@@ -2760,6 +2845,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-openssh-says-recent-changes-outpace-all-of-2025-credits-communit-860116.md"
   },
@@ -2859,6 +2945,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-steve-hou-challenges-claims-of-gpu-spot-rental-rate-collapse-651180.md"
   },
@@ -2975,6 +3062,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-brett-caughran-says-opus-5-5-5-6-covers-most-investment-banking-263276.md"
   },
@@ -3042,6 +3130,7 @@
     "page": "https://www.flickr.com/photos/44124348109@N01/9558389543",
     "credit": "Google's First Quantum Computer by jurvetson (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md"
   },
@@ -3085,6 +3174,7 @@
    "sources": [
     "https://t.co/aUHD1XHjAx"
    ],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-hollywood-appears-to-make-peace-with-ai-as-voices-urge-moviemake-004285.md"
   },
@@ -3496,6 +3586,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-ethan-mollick-says-boards-and-auditors-will-need-ai-agents-393469.md"
   },
@@ -3976,6 +4067,7 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-goldman-sachs-productivity-above-2-in-2027-as-ai-spending-grows-955275.md"
   },

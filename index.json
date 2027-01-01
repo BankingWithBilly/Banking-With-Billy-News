@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:36:04.178Z",
+ "updatedAt": "2027-01-01T16:37:13.357Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps",
+   "category": "crypto",
+   "filePath": "crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md",
+   "publishedAt": "2027-01-01T16:31:37.190Z",
+   "excerpt": "Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts should be classified as futures rather than swaps, a position tied to expanding onchain market access."
+  },
+  {
+   "title": "Survivors and bereaved mark one year since Swiss bar fire",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-survivors-and-bereaved-mark-one-year-since-swiss-bar-fire-074795.md",
+   "publishedAt": "2027-01-01T16:31:35.446Z",
+   "excerpt": "Survivors and grieving family members gathered amid snowfall on Friday at the site of a Swiss bar fire that killed 41 New Year's revellers, marking one year since the tragedy as a criminal investigation continues."
+  },
+  {
+   "title": "Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md",
+   "publishedAt": "2027-01-01T16:30:36.840Z",
+   "excerpt": "A social media commentary argues that Donald Trump's recent actions and statements on Cuba, Taiwan and Ukraine suggest he accepts major powers bullying neighbours, threatening global peace."
+  },
+  {
+   "title": "Stephan Livera: Bitcoin's Quantum Upgrade Slower Than Google's",
+   "category": "crypto",
+   "filePath": "crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md",
+   "publishedAt": "2027-01-01T15:16:33.656Z",
+   "excerpt": "Stephan Livera contrasted Google's ability to move its own servers to post-quantum cryptography with Bitcoin's slower upgrade path, attributing the gap to structural differences in how changes are approved."
+  },
   {
    "title": "Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest",
    "category": "economy",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-trump-says-us-struck-cuban-weapons-stockpiles-in-havana-no-death-607702.md",
    "publishedAt": "2026-12-30T09:55:35.228Z",
    "excerpt": "Donald Trump said US forces carried out strikes on Cuban weapons stockpiles in Havana and claimed no one was killed. The US president also said Cuba will be \"free\" and that Marco Rubio is delivering the US's terms to Havana."
-  },
-  {
-   "title": "U.S. Stock Futures Mixed Ahead of Fed Minutes",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-u-s-stock-futures-mixed-ahead-of-fed-minutes-410804.md",
-   "publishedAt": "2026-12-30T09:01:33.890Z",
-   "excerpt": "U.S. stock futures were mixed this morning as investors awaited the afternoon release of Federal Reserve meeting minutes. Several individual stocks were flagged for potential volatility or recent moves."
-  },
-  {
-   "title": "Retail Cross-Border Payments Hit USD 40 Trillion in 2024",
-   "category": "banking",
-   "filePath": "banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-retail-cross-border-payments-hit-usd-40-trillion-in-2024-221003.md",
-   "publishedAt": "2026-12-30T08:01:32.506Z",
-   "excerpt": "Retail cross-border payments reached USD 40 trillion in 2024. The post said OECD guidance helps consumers compare fees and exchange rates to make informed choices."
-  },
-  {
-   "title": "Iran's Army Vows Immediate Response to Threats",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iran-s-army-vows-immediate-response-to-threats-672037.md",
-   "publishedAt": "2026-12-30T08:00:34.960Z",
-   "excerpt": "Iran's army said it will respond immediately and decisively to any threat or act of aggression to defend the country's independence, security and territorial integrity."
-  },
-  {
-   "title": "Prominent figures lost in 2026 include O'Hara, Jackson, Hockney",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
-   "publishedAt": "2026-12-30T07:58:32.717Z",
-   "excerpt": "A post lists Catherine O'Hara, Jesse Jackson and David Hockney among prominent figures the world lost in 2026."
   }
  ]
 }

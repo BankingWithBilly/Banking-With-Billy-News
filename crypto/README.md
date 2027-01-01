@@ -2,6 +2,16 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Hyperliquid Executive Says Perpetuals Are Futures, Not Swaps](../crypto/2027-01-01-hyperliquid-executive-says-perpetuals-are-futures-not-swaps-945147.md)
+<sub>2027-01-01 16:31 UTC</sub>
+
+Jake Chervinsky of the Hyperliquid Policy Center argued that perpetual contracts should be classified as futures rather than swaps, a position tied to expanding onchain market access.
+
+### [Stephan Livera: Bitcoin's Quantum Upgrade Slower Than Google's](../crypto/2027-01-01-stephan-livera-bitcoin-s-quantum-upgrade-slower-than-google-s-266577.md)
+<sub>2027-01-01 15:16 UTC</sub>
+
+Stephan Livera contrasted Google's ability to move its own servers to post-quantum cryptography with Bitcoin's slower upgrade path, attributing the gap to structural differences in how changes are approved.
+
 ### [WhatsApp Mac app logs could expose chat metadata, firm says](../crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md)
 <sub>2027-01-01 07:10 UTC</sub>
 

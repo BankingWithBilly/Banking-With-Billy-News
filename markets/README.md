@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Commentary warns Trump's Cuba attack and Taiwan, Ukraine remarks signal tolerance for big-power bullying](../markets/2027-01-01-commentary-warns-trump-s-cuba-attack-and-taiwan-ukraine-remarks-559401.md)
+<sub>2027-01-01 16:30 UTC</sub>
+
+A social media commentary argues that Donald Trump's recent actions and statements on Cuba, Taiwan and Ukraine suggest he accepts major powers bullying neighbours, threatening global peace.
+
 ### [Wall Street Warns of 2027 Market Risks From AI Bubble to US Debt Crisis](../markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md)
 <sub>2027-01-01 07:16 UTC</sub>
 
