@@ -2,6 +2,11 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Wall Street Warns of 2027 Market Risks From AI Bubble to US Debt Crisis](../markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md)
+<sub>2027-01-01 07:16 UTC</sub>
+
+Financial strategists highlight multiple threats including AI investment slowdowns, cyberattacks, geopolitical tensions, and a potential US debt-ceiling confrontation that could destabilize markets.
+
 ### [Post claims 2026's top US ETF turned $1,000 into over $44,000](../markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md)
 <sub>2027-01-01 04:00 UTC</sub>
 

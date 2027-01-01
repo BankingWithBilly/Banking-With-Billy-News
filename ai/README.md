@@ -17,6 +17,11 @@ Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes
 
 A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back.
 
+### [Arm Designs AGI CPU for Rack-Level Agentic AI Workloads](../ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md)
+<sub>2027-01-01 00:05 UTC</sub>
+
+Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI.
+
 ### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
 <sub>2026-12-31 22:03 UTC</sub>
 

@@ -1,8 +1,38 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:16:17.683Z",
+ "updatedAt": "2027-01-01T07:26:49.837Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588456102843129859",
+   "path": "stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
+   "title": "UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery",
+   "summary": "Tesla and Admiral have partnered to let UK buyers arrange car insurance directly within the Tesla app when taking delivery, using vehicle details already stored there.",
+   "desk": "stocks",
+   "date": "2027-01-01T07:17:27.005Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md"
+  },
+  {
+   "id": "1588455851235090475",
+   "path": "markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md",
+   "title": "Wall Street Warns of 2027 Market Risks From AI Bubble to US Debt Crisis",
+   "summary": "Financial strategists highlight multiple threats including AI investment slowdowns, cyberattacks, geopolitical tensions, and a potential US debt-ceiling confrontation that could destabilize markets.",
+   "desk": "markets",
+   "date": "2027-01-01T07:16:27.017Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md"
+  },
   {
    "id": "1588454338458550296",
    "path": "crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md",
@@ -94,6 +124,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30284645320",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md"
   },
@@ -141,6 +172,7 @@
     "page": "https://www.flickr.com/photos/151691693@N02/41234375902",
     "credit": "data security by stockcatalog (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md"
   },
@@ -189,6 +221,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30466627572",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md"
   },
@@ -206,6 +239,28 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md"
+  },
+  {
+   "id": "1588347354774507594",
+   "path": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "title": "Arm Designs AGI CPU for Rack-Level Agentic AI Workloads",
+   "summary": "Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI.",
+   "desk": "ai",
+   "date": "2027-01-01T00:05:19.445Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/gyrRytYHqd"
+   ],
+   "rev": 2,
+   "channel": "ai-news",
+   "image": {
+    "url": "https://live.staticflickr.com/4190/33721186053_e0d41fb5a2_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/33721186053",
+    "credit": "ITU Briefing on Artificial Intelligence (AI) for Good by ITU Pictures (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md"
   },
   {
    "id": "1588347105200701458",
@@ -295,6 +350,7 @@
     "page": "https://www.flickr.com/photos/86078640@N00/2263161375",
     "credit": "Hitachi with Artificial Intelligence by deltaMike (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md"
   },
@@ -399,6 +455,7 @@
     "page": "https://www.flickr.com/photos/121483302@N02/14696937320",
     "credit": "Artificial Intelligence by theglobalpanorama (CC BY-SA 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md"
   },
@@ -479,6 +536,7 @@
     "page": "https://www.flickr.com/photos/61034561@N00/625533",
     "credit": "artificial intelligence debate, ray kurzweil, rod brooks by cohærence * (CC BY-SA 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md"
   },
@@ -681,6 +739,7 @@
     "page": "https://www.flickr.com/photos/44124348109@N01/14105339228",
     "credit": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing by jurvetson (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md"
   },
@@ -849,6 +908,7 @@
     "page": "https://www.flickr.com/photos/91619724@N04/51917430076",
     "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
   },
@@ -882,6 +942,7 @@
     "page": "https://www.flickr.com/photos/44124348109@N01/8744236353",
     "credit": "D-Wave Quantum Computer Going to Google by jurvetson (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md"
   },
@@ -959,8 +1020,29 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30495671441",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
+  },
+  {
+   "id": "1587957159348412456",
+   "path": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "title": "NIST Releases Early New Year's Countdown Video for Tired Parents",
+   "summary": "The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.",
+   "desk": "quantum-computing",
+   "date": "2026-12-30T22:14:49.606Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
+    "page": "https://www.flickr.com/photos/12836528@N00/35388675155",
+    "credit": "Quantum computing by kevin dooley (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md"
   },
   {
    "id": "1587953884268208198",
@@ -1498,6 +1580,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5589/30284648540_f65db771c8_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284648540",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md"
   },
@@ -1646,6 +1733,11 @@
    ],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/4444/37777719711_79fd49a157_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/37777719711",
+    "credit": "A quantum computing primer by Scott Aaronson by jurvetson (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md"
   },
@@ -1661,6 +1753,11 @@
    ],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/8620/29951929354_32054530e7_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/29951929354",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md"
   },
@@ -1674,6 +1771,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/1801/43267970922_94ebb5b7e6.jpg",
+    "page": "https://www.flickr.com/photos/158301585@N08/43267970922",
+    "credit": "Artificial Intelligence - Resembling Human Brain by deepakiqlect (CC BY-SA 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md"
   },
@@ -1801,6 +1903,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5444/30284651450_612d7298ef_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284651450",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md"
   },
@@ -1877,6 +1984,11 @@
    ],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/3732/33106602201_3351615639_b.jpg",
+    "page": "https://www.flickr.com/photos/40748696@N07/33106602201",
+    "credit": "Quantum Computer Interior by IBM Research (CC BY-ND 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md"
   },
@@ -1905,6 +2017,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/1910/30030748197_51724fa0ed_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30030748197",
+    "credit": "ITU-WHO Workshop on Artificial intelligence for Health by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md"
   },
@@ -1918,6 +2035,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5579/29951832194_0d32aa3001_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/29951832194",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md"
   },
@@ -2127,6 +2249,11 @@
    "sources": [
     "https://t.co/5TAFYLnUtX"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/5510/30284222820_97b9e75286_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284222820",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-red-light-may-treat-more-ailments-newer-research-suggests-562966.md"
   },
@@ -2238,6 +2365,11 @@
    "sources": [
     "https://t.co/eLQxFuwwWA"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/5806/30466646812_ef581bf8de_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30466646812",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-elon-musk-claims-ai-could-cause-deflation-through-abundance-492383.md"
   },
@@ -2419,6 +2551,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/65535/51918050245_2ac4e700b0_b.jpg",
+    "page": "https://www.flickr.com/photos/91619724@N04/51918050245",
+    "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-28-sam-altman-s-napa-ranch-to-get-generators-gates-and-solar-microg-259903.md"
   },

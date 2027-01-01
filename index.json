@@ -1,10 +1,26 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:16:17.683Z",
+ "updatedAt": "2027-01-01T07:26:49.837Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery",
+   "category": "stocks",
+   "filePath": "stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
+   "publishedAt": "2027-01-01T07:17:27.005Z",
+   "excerpt": "Tesla and Admiral have partnered to let UK buyers arrange car insurance directly within the Tesla app when taking delivery, using vehicle details already stored there."
+  },
+  {
+   "title": "Wall Street Warns of 2027 Market Risks From AI Bubble to US Debt Crisis",
+   "category": "markets",
+   "filePath": "markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md",
+   "publishedAt": "2027-01-01T07:16:27.017Z",
+   "excerpt": "Financial strategists highlight multiple threats including AI investment slowdowns, cyberattacks, geopolitical tensions, and a potential US debt-ceiling confrontation that could destabilize markets."
+  },
   {
    "title": "WhatsApp Mac app logs could expose chat metadata, firm says",
    "category": "crypto",
@@ -108,6 +124,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "publishedAt": "2027-01-01T02:00:23.502Z",
    "excerpt": "Iran's foreign minister wrote on X on Thursday that any US threat is against the whole region and said the country is \"locked and loaded.\" The post followed a New York Times report that Trump is considering renewed strikes."
+  },
+  {
+   "title": "Arm Designs AGI CPU for Rack-Level Agentic AI Workloads",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "publishedAt": "2027-01-01T00:05:19.445Z",
+   "excerpt": "Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI."
   },
   {
    "title": "Libya's oil output lags target as pipeline shutdowns delay recovery",
@@ -494,6 +518,14 @@
    "excerpt": "A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her."
   },
   {
+   "title": "NIST Releases Early New Year's Countdown Video for Tired Parents",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "publishedAt": "2026-12-30T22:14:49.606Z",
+   "excerpt": "The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate."
+  },
+  {
    "title": "Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription",
    "category": "markets",
    "filePath": "markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md",
    "publishedAt": "2026-12-30T05:50:32.132Z",
    "excerpt": "Conor Grogan, a director at Coinbase, has estimated that Satoshi may hold 1,116,702 BTC worth $53.3 billion. The estimate puts the fortune $1 billion higher than previously thought."
-  },
-  {
-   "title": "Huawei expects record revenue above 1 trillion yuan in 2026",
-   "category": "ai",
-   "filePath": "ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
-   "publishedAt": "2026-12-30T04:56:32.493Z",
-   "excerpt": "Huawei expects record revenue of more than 1 trillion yuan for 2026. Rotating chairman Eric Xu said the company will prioritize AI factories and tackling supply bottlenecks in 2027."
-  },
-  {
-   "title": "Latin America ageing population may slow growth, post says",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-latin-america-ageing-population-may-slow-growth-post-says-935332.md",
-   "publishedAt": "2026-12-30T02:01:30.648Z",
-   "excerpt": "A post says Latin America’s ageing population could hold back economic growth. It adds that some countries in the region will take action in 2027, but it may be too little, too late."
-  },
-  {
-   "title": "Astronauts finish ISS cooling pump replacement, NASA says",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-astronauts-finish-iss-cooling-pump-replacement-nasa-says-070312.md",
-   "publishedAt": "2026-12-30T01:55:30.395Z",
-   "excerpt": "NASA and CSA astronauts Anil Menon and Joshua Kutryk completed a six-hour spacewalk to finish replacing a faulty cooling pump on the outside of the International Space Station. NASA says the pump is now working normally."
-  },
-  {
-   "title": "Iraqi PM Reverses Decision to Release Kataib Hezbollah Detainees",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
-   "publishedAt": "2026-12-30T01:54:30.410Z",
-   "excerpt": "Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters."
   }
  ]
 }

@@ -5,18 +5,20 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-368 articles · last updated 2027-01-01 07:16 UTC
+372 articles · last updated 2027-01-01 07:26 UTC
 
 </div>
 
 ## Top story
-### [WhatsApp Mac app logs could expose chat metadata, firm says](./crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md)
-Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs that can record detailed metadata about chats, though encryption remains intact.
+### [UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery](./stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md)
+Tesla and Admiral have partnered to let UK buyers arrange car insurance directly within the Tesla app when taking delivery, using vehicle details already stored there.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 07:16 | 📈 Markets | [Wall Street Warns of 2027 Market Risks From AI Bubble to US Debt Crisis](./markets/2027-01-01-wall-street-warns-of-2027-market-risks-from-ai-bubble-to-us-debt-090475.md) |
+| 01-01 07:10 | 🪙 Crypto | [WhatsApp Mac app logs could expose chat metadata, firm says](./crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md) |
 | 01-01 05:56 | 🏛️ Economy | [Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs](./economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md) |
 | 01-01 05:55 | 🏛️ Economy | [Times Square Rings in 2027 With Confetti and Ball Drop](./economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md) |
 | 01-01 05:51 | 🏛️ Economy | [At least six Palestinians killed in Israeli air attack in Gaza City](./economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md) |
@@ -29,6 +31,7 @@ Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs t
 | 01-01 02:01 | 🏛️ Economy | [Trump blasts Canada over trade and defends tariffs](./economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md) |
 | 01-01 02:00 | 🤖 AI | [China confident of prevailing in tech dominance battle with America](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
 | 01-01 02:00 | 📈 Markets | [Iran foreign minister warns US threats target whole region](./markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md) |
+| 01-01 00:05 | 🤖 AI | [Arm Designs AGI CPU for Rack-Level Agentic AI Workloads](./ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md) |
 | 01-01 00:04 | 📈 Markets | [Libya's oil output lags target as pipeline shutdowns delay recovery](./markets/2027-01-01-libya-s-oil-output-lags-target-as-pipeline-shutdowns-delay-recov-701458.md) |
 | 01-01 00:00 | 🏛️ Economy | [Trump raises tariffs on Canadian vehicles and auto parts to 35%](./economy/2027-01-01-trump-raises-tariffs-on-canadian-vehicles-and-auto-parts-to-35-372363.md) |
 | 01-01 00:00 | 📈 Markets | [Luigi Mangione Gets Family Visit as Judge Recommends Closer Prison](./markets/2027-01-01-luigi-mangione-gets-family-visit-as-judge-recommends-closer-pris-322670.md) |
@@ -39,20 +42,17 @@ Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs t
 | 12-31 21:58 | 📈 Markets | [2026 returns list crypto, stock and commodity moves](./markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md) |
 | 12-31 20:04 | 📈 Markets | [BNO ETF up 5.80% as Brent crude surges about 6%](./markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md) |
 | 12-31 20:03 | 🏢 Stocks | [Broadcom and Marvell Face Long Waits for AI Optical Chips](./stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md) |
-| 12-31 20:02 | 🤖 AI | [David Sacks calls AI vision exciting, says no 'WokeBots' risk](./ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md) |
-| 12-31 19:15 | ⚛️ Quantum Computing | [NIST moves post-quantum cryptography deadlines forward](./quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md) |
-| 12-31 19:11 | 🏛️ Economy | [Sam Ro says lowest performance rating for fifth straight year](./economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md) |
 
 ## Desks
 
 | Desk | Articles | Latest | Coverage |
 | :-- | --: | :-- | :-- |
-| 📈 [**Markets**](./markets/) | 72 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
-| 🏢 [**Stocks**](./stocks/) | 44 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
+| 📈 [**Markets**](./markets/) | 73 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
+| 🏢 [**Stocks**](./stocks/) | 45 | 2027-01-01 | Individual equities, earnings, price action, technical setups, and stock reports. |
 | 🪙 [**Crypto**](./crypto/) | 34 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 145 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
-| 🤖 [**AI**](./ai/) | 48 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 8 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| 🤖 [**AI**](./ai/) | 49 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 9 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |

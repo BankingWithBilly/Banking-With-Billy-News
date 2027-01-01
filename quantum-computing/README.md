@@ -17,6 +17,11 @@ Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage”
 
 Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT.
 
+### [NIST Releases Early New Year's Countdown Video for Tired Parents](../quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md)
+<sub>2026-12-30 22:14 UTC</sub>
+
+The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.
+
 ### [Five quantum computing stocks to know](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
 <sub>2026-12-29 23:23 UTC</sub>
 

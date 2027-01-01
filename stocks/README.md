@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery](../stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md)
+<sub>2027-01-01 07:17 UTC</sub>
+
+Tesla and Admiral have partnered to let UK buyers arrange car insurance directly within the Tesla app when taking delivery, using vehicle details already stored there.
+
 ### [Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports](../stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md)
 <sub>2026-12-31 22:02 UTC</sub>
 
