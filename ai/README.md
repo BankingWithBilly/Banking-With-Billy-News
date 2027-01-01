@@ -2,6 +2,11 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Anthropic Admits Unintentional Sharing of Claude User Data With Sift](../ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md)
+<sub>2027-01-01 07:21 UTC</sub>
+
+The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication.
+
 ### [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](../ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
 <sub>2027-01-01 04:04 UTC</sub>
 
@@ -26,6 +31,11 @@ Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in paralle
 <sub>2026-12-31 22:03 UTC</sub>
 
 A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones.
+
+### [Grok 5 Tops Frontier Models on SpaceX and Tesla Engineering Benchmarks](../ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md)
+<sub>2026-12-31 20:44 UTC</sub>
+
+A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies.
 
 ### [David Sacks calls AI vision exciting, says no 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
 <sub>2026-12-31 20:02 UTC</sub>

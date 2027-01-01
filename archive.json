@@ -1,8 +1,68 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:26:49.837Z",
+ "updatedAt": "2027-01-01T07:36:04.178Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588460379258884126",
+   "path": "economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md",
+   "title": "Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest",
+   "summary": "Protesters waving Palestinian and Turkish flags demonstrated in Istanbul on Sunday against renewed Israeli attacks on Gaza.",
+   "desk": "economy",
+   "date": "2027-01-01T07:34:26.582Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/EMoZMVQr2T"
+   ],
+   "rev": 2,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha7nAvjWMAACMuc.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md"
+  },
+  {
+   "id": "1588458365447835701",
+   "path": "economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md",
+   "title": "Caixin Says China’s Economic Problems Are Increasingly Structural",
+   "summary": "The outlet said short-term demand support alone will not be enough. Economist Michael Pettis agreed that stimulus has limits in addressing deeper imbalances.",
+   "desk": "economy",
+   "date": "2027-01-01T07:26:26.452Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Air_China_Economy_Meal_CA109_%2820120114143035%29.JPG",
+    "page": "https://commons.wikimedia.org/w/index.php?curid=32101967",
+    "credit": "Air China Economy Meal CA109 (20120114143035) by N509FZ (CC BY-SA 3.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md"
+  },
+  {
+   "id": "1588457107110232176",
+   "path": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "title": "Anthropic Admits Unintentional Sharing of Claude User Data With Sift",
+   "summary": "The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication.",
+   "desk": "ai",
+   "date": "2027-01-01T07:21:26.441Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://live.staticflickr.com/805/41281346051_6acbb8f9da_b.jpg",
+    "page": "https://www.flickr.com/photos/147131183@N04/41281346051",
+    "credit": "data security privacy by Book Catalog (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md"
+  },
   {
    "id": "1588456102843129859",
    "path": "stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
@@ -404,6 +464,24 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md"
+  },
+  {
+   "id": "1588296761410199715",
+   "path": "ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "title": "Grok 5 Tops Frontier Models on SpaceX and Tesla Engineering Benchmarks",
+   "summary": "A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies.",
+   "desk": "ai",
+   "date": "2026-12-31T20:44:17.047Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 2,
+   "channel": "ai-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha5PzX0WMAEsgsD.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md"
   },
   {
    "id": "1588286691599319084",
@@ -1347,6 +1425,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30495530131",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md"
   },
@@ -1520,6 +1599,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/29949919183",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md"
   },
@@ -1585,6 +1665,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30284648540",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md"
   },
@@ -1738,6 +1819,7 @@
     "page": "https://www.flickr.com/photos/44124348109@N01/37777719711",
     "credit": "A quantum computing primer by Scott Aaronson by jurvetson (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md"
   },
@@ -1758,6 +1840,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/29951929354",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md"
   },
@@ -1776,6 +1859,7 @@
     "page": "https://www.flickr.com/photos/158301585@N08/43267970922",
     "credit": "Artificial Intelligence - Resembling Human Brain by deepakiqlect (CC BY-SA 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md"
   },
@@ -1908,6 +1992,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30284651450",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md"
   },
@@ -1989,6 +2074,7 @@
     "page": "https://www.flickr.com/photos/40748696@N07/33106602201",
     "credit": "Quantum Computer Interior by IBM Research (CC BY-ND 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md"
   },
@@ -2022,6 +2108,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/30030748197",
     "credit": "ITU-WHO Workshop on Artificial intelligence for Health by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md"
   },
@@ -2040,6 +2127,7 @@
     "page": "https://www.flickr.com/photos/42121221@N07/29951832194",
     "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
    },
+   "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md"
   },
@@ -2949,6 +3037,11 @@
    "sources": [
     "https://t.co/Wez6FJxxHp"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/7285/9558389543_71333dd6a9_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/9558389543",
+    "credit": "Google's First Quantum Computer by jurvetson (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md"
   },

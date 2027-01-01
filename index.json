@@ -1,10 +1,34 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T07:26:49.837Z",
+ "updatedAt": "2027-01-01T07:36:04.178Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md",
+   "publishedAt": "2027-01-01T07:34:26.582Z",
+   "excerpt": "Protesters waving Palestinian and Turkish flags demonstrated in Istanbul on Sunday against renewed Israeli attacks on Gaza."
+  },
+  {
+   "title": "Caixin Says China’s Economic Problems Are Increasingly Structural",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md",
+   "publishedAt": "2027-01-01T07:26:26.452Z",
+   "excerpt": "The outlet said short-term demand support alone will not be enough. Economist Michael Pettis agreed that stimulus has limits in addressing deeper imbalances."
+  },
+  {
+   "title": "Anthropic Admits Unintentional Sharing of Claude User Data With Sift",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "publishedAt": "2027-01-01T07:21:26.441Z",
+   "excerpt": "The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication."
+  },
   {
    "title": "UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery",
    "category": "stocks",
@@ -204,6 +228,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
    "publishedAt": "2026-12-31T21:58:20.948Z",
    "excerpt": "A list of 2026 returns shows declines for several crypto assets and stocks, gains for others, and mixed moves across commodities and indexes."
+  },
+  {
+   "title": "Grok 5 Tops Frontier Models on SpaceX and Tesla Engineering Benchmarks",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "publishedAt": "2026-12-31T20:44:17.047Z",
+   "excerpt": "A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies."
   },
   {
    "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
    "publishedAt": "2026-12-30T07:58:32.717Z",
    "excerpt": "A post lists Catherine O'Hara, Jesse Jackson and David Hockney among prominent figures the world lost in 2026."
-  },
-  {
-   "title": "Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards",
-   "category": "ai",
-   "filePath": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
-   "publishedAt": "2026-12-30T07:57:32.703Z",
-   "excerpt": "Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin."
-  },
-  {
-   "title": "Türkiye Petrol Rafinerileri rises 3.13% to TRY 362.00",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
-   "publishedAt": "2026-12-30T06:36:32.191Z",
-   "excerpt": "Türkiye Petrol Rafinerileri traded at TRY 362.00, up 3.13%, with reported buying through Yatırım Finansman and HSBC. Local market coverage said Yatırım Finansman accounted for 35% of net purchases, and reported volume was 23,486,798 shares."
-  },
-  {
-   "title": "Humanitarians Call for Sustained Funding and Safe Access in 2027",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",
-   "publishedAt": "2026-12-30T06:01:31.981Z",
-   "excerpt": "Humanitarian organizations say collective efforts from 2026 must continue, but warn that 2027 requires increased funding and safe access to reach more people in need."
-  },
-  {
-   "title": "Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-coinbase-director-estimates-satoshi-holds-53-3-billion-in-bitcoi-980245.md",
-   "publishedAt": "2026-12-30T05:50:32.132Z",
-   "excerpt": "Conor Grogan, a director at Coinbase, has estimated that Satoshi may hold 1,116,702 BTC worth $53.3 billion. The estimate puts the fortune $1 billion higher than previously thought."
   }
  ]
 }

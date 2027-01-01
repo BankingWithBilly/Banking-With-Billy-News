@@ -2,6 +2,16 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Thousands march in Istanbul toward Galata Bridge in Gaza solidarity protest](../economy/2027-01-01-thousands-march-in-istanbul-toward-galata-bridge-in-gaza-solidar-884126.md)
+<sub>2027-01-01 07:34 UTC</sub>
+
+Protesters waving Palestinian and Turkish flags demonstrated in Istanbul on Sunday against renewed Israeli attacks on Gaza.
+
+### [Caixin Says China’s Economic Problems Are Increasingly Structural](../economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md)
+<sub>2027-01-01 07:26 UTC</sub>
+
+The outlet said short-term demand support alone will not be enough. Economist Michael Pettis agreed that stimulus has limits in addressing deeper imbalances.
+
 ### [Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs](../economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md)
 <sub>2027-01-01 05:56 UTC</sub>
 
@@ -491,16 +501,6 @@ President Donald Trump said the United States launched a “precision” strike 
 <sub>2026-12-28 08:41 UTC</sub>
 
 Serbia has elected Radomir Saicic, a student-backed chemistry professor, as president with 84.7% of the vote. The result is described as cementing the rise of an anticorruption movement that ended Aleksandar Vucic’s 14-year grip on power.
-
-### [Demonstrators March in Mexico City in Solidarity With Cuba](../economy/2026-12-28-demonstrators-march-in-mexico-city-in-solidarity-with-cuba-271549.md)
-<sub>2026-12-28 08:31 UTC</sub>
-
-Demonstrators marched through Mexico City in solidarity with Cuba before the US launched strikes on the island.
-
-### [Chatham House experts outline 2027 flashpoints across regions](../economy/2026-12-28-chatham-house-experts-outline-2027-flashpoints-across-regions-285033.md)
-<sub>2026-12-28 07:01 UTC</sub>
-
-Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges.
 
 ---
 [← All desks](../README.md)
