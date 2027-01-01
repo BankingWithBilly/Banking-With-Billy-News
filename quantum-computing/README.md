@@ -2,6 +2,11 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [NIST moves post-quantum cryptography deadlines forward](../quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md)
+<sub>2026-12-31 19:15 UTC</sub>
+
+NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post.
+
 ### [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](../quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md)
 <sub>2026-12-31 06:00 UTC</sub>
 

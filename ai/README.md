@@ -7,6 +7,11 @@ Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI marke
 
 John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.
 
+### [Anthropic engineering lead apologizes for privacy mistakes](../ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md)
+<sub>2027-01-01 02:25 UTC</sub>
+
+Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems.
+
 ### [China confident of prevailing in tech dominance battle with America](../ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md)
 <sub>2027-01-01 02:00 UTC</sub>
 

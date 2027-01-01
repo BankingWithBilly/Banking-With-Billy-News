@@ -62,6 +62,11 @@ Cybersecurity shares advanced following Wyoming's state of emergency declaration
 
 U.S. stock futures were mixed this morning as investors awaited the afternoon release of Federal Reserve meeting minutes. Several individual stocks were flagged for potential volatility or recent moves.
 
+### [Türkiye Petrol Rafinerileri rises 3.13% to TRY 362.00](../stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md)
+<sub>2026-12-30 06:36 UTC</sub>
+
+Türkiye Petrol Rafinerileri traded at TRY 362.00, up 3.13%, with reported buying through Yatırım Finansman and HSBC. Local market coverage said Yatırım Finansman accounted for 35% of net purchases, and reported volume was 23,486,798 shares.
+
 ### [BYD shares rise 5.23% after Beijing announces 2027 EV subsidies](../stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md)
 <sub>2026-12-30 01:48 UTC</sub>
 

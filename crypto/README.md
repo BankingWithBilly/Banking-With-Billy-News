@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [WhatsApp Mac app logs could expose chat metadata, firm says](../crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md)
+<sub>2027-01-01 07:10 UTC</sub>
+
+Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs that can record detailed metadata about chats, though encryption remains intact.
+
 ### [Sberbank launches ruble-pegged RUBS token on Ethereum](../crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md)
 <sub>2027-01-01 05:49 UTC</sub>
 

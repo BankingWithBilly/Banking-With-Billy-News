@@ -1,8 +1,25 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T06:07:13.001Z",
+ "updatedAt": "2027-01-01T07:16:17.683Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588454338458550296",
+   "path": "crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md",
+   "title": "WhatsApp Mac app logs could expose chat metadata, firm says",
+   "summary": "Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs that can record detailed metadata about chats, though encryption remains intact.",
+   "desk": "crypto",
+   "date": "2027-01-01T07:10:26.343Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha7d6_AbYAA0k3L.png"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md"
+  },
   {
    "id": "1588435706601279579",
    "path": "economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md",
@@ -72,6 +89,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5628/30284645320_6c22cf0fa5_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284645320",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md"
   },
@@ -102,6 +124,25 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md"
+  },
+  {
+   "id": "1588382595509391483",
+   "path": "ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "title": "Anthropic engineering lead apologizes for privacy mistakes",
+   "summary": "Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems.",
+   "desk": "ai",
+   "date": "2027-01-01T02:25:21.491Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "channel": "ai-news",
+   "image": {
+    "url": "https://live.staticflickr.com/896/41234375902_5bf6d26b4d_b.jpg",
+    "page": "https://www.flickr.com/photos/151691693@N02/41234375902",
+    "credit": "data security by stockcatalog (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md"
   },
   {
    "id": "1588376563320356864",
@@ -143,6 +184,11 @@
    "sources": [
     "https://t.co/a9FRjRBLdb"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/8664/30466627572_6ab18c4125_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30466627572",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md"
   },
@@ -244,6 +290,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/2284/2263161375_820c5a83c2_b.jpg",
+    "page": "https://www.flickr.com/photos/86078640@N00/2263161375",
+    "credit": "Hitachi with Artificial Intelligence by deltaMike (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md"
   },
@@ -343,8 +394,32 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5567/14696937320_c76e4b8646_b.jpg",
+    "page": "https://www.flickr.com/photos/121483302@N02/14696937320",
+    "credit": "Artificial Intelligence by theglobalpanorama (CC BY-SA 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md"
+  },
+  {
+   "id": "1588274359586398228",
+   "path": "quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
+   "title": "NIST moves post-quantum cryptography deadlines forward",
+   "summary": "NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post.",
+   "desk": "quantum-computing",
+   "date": "2026-12-31T19:15:16.036Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/pnTpFmApJV"
+   ],
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha4-eUZXgAI2CPx.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md"
   },
   {
    "id": "1588273350860476549",
@@ -399,6 +474,11 @@
    "tickers": [],
    "breaking": true,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/1/625533_9379b86613.jpg",
+    "page": "https://www.flickr.com/photos/61034561@N00/625533",
+    "credit": "artificial intelligence debate, ray kurzweil, rod brooks by cohærence * (CC BY-SA 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md"
   },
@@ -596,6 +676,11 @@
    "sources": [
     "https://t.co/utvXa2kFgU"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/14105339228",
+    "credit": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing by jurvetson (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md"
   },
@@ -759,6 +844,11 @@
    "sources": [
     "https://t.co/AsUiNrJzsL"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/65535/51917430076_f988efa3bd_b.jpg",
+    "page": "https://www.flickr.com/photos/91619724@N04/51917430076",
+    "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
   },
@@ -787,6 +877,11 @@
    ],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/7287/8744236353_37b1389934_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/8744236353",
+    "credit": "D-Wave Quantum Computer Going to Google by jurvetson (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md"
   },
@@ -859,6 +954,11 @@
    "sources": [
     "https://t.co/kLyOpYCmzf"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/5350/30495671441_8ffef49d47_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30495671441",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
   },
@@ -1045,6 +1145,11 @@
    "sources": [
     "https://t.co/EvrVlaiR91"
    ],
+   "image": {
+    "url": "https://live.staticflickr.com/5667/30583288495_b61554f216_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30583288495",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md"
   },
@@ -1155,6 +1260,11 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5328/30495530131_01771909a2_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30495530131",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md"
   },
@@ -1323,8 +1433,30 @@
    "tickers": [],
    "breaking": false,
    "sources": [],
+   "image": {
+    "url": "https://live.staticflickr.com/5672/29949919183_74ebb78def_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/29949919183",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md"
+  },
+  {
+   "id": "1587721030875484261",
+   "path": "stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
+   "title": "Türkiye Petrol Rafinerileri rises 3.13% to TRY 362.00",
+   "summary": "Türkiye Petrol Rafinerileri traded at TRY 362.00, up 3.13%, with reported buying through Yatırım Finansman and HSBC. Local market coverage said Yatırım Finansman accounted for 35% of net purchases, and reported volume was 23,486,798 shares.",
+   "desk": "stocks",
+   "date": "2026-12-30T06:36:32.191Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "channel": "bwb-stock-report",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HaxHJLQWgAARM0O.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md"
   },
   {
    "id": "1587712221956538469",

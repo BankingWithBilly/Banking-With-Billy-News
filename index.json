@@ -1,10 +1,18 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T06:07:13.001Z",
+ "updatedAt": "2027-01-01T07:16:17.683Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "WhatsApp Mac app logs could expose chat metadata, firm says",
+   "category": "crypto",
+   "filePath": "crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-whatsapp-mac-app-logs-could-expose-chat-metadata-firm-says-550296.md",
+   "publishedAt": "2027-01-01T07:10:26.343Z",
+   "excerpt": "Symbolic Software says it reverse engineered WhatsApp's Mac app and found logs that can record detailed metadata about chats, though encryption remains intact."
+  },
   {
    "title": "Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs",
    "category": "economy",
@@ -60,6 +68,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md",
    "publishedAt": "2027-01-01T04:00:23.700Z",
    "excerpt": "UNIFIL, established in 1978, has worked alongside people in south Lebanon and supported the Lebanese army; the UN says it will continue to support Lebanon after the mission's departure."
+  },
+  {
+   "title": "Anthropic engineering lead apologizes for privacy mistakes",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "publishedAt": "2027-01-01T02:25:21.491Z",
+   "excerpt": "Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems."
   },
   {
    "title": "Big Ben Chimes Mark London’s Welcome to 2027",
@@ -188,6 +204,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
    "publishedAt": "2026-12-31T20:02:18.243Z",
    "excerpt": "David Sacks described a future AI vision as “exciting” and said there was no risk of “WokeBots,” saying he was comfortable because it came from a company he trusts. The comments contrast with his earlier warning that Anthropic was the riskiest superintelligence company."
+  },
+  {
+   "title": "NIST moves post-quantum cryptography deadlines forward",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
+   "publishedAt": "2026-12-31T19:15:16.036Z",
+   "excerpt": "NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post."
   },
   {
    "title": "Sam Ro says lowest performance rating for fifth straight year",
@@ -726,6 +750,14 @@
    "excerpt": "Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin."
   },
   {
+   "title": "Türkiye Petrol Rafinerileri rises 3.13% to TRY 362.00",
+   "category": "stocks",
+   "filePath": "stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-t-rkiye-petrol-rafinerileri-rises-3-13-to-try-362-00-484261.md",
+   "publishedAt": "2026-12-30T06:36:32.191Z",
+   "excerpt": "Türkiye Petrol Rafinerileri traded at TRY 362.00, up 3.13%, with reported buying through Yatırım Finansman and HSBC. Local market coverage said Yatırım Finansman accounted for 35% of net purchases, and reported volume was 23,486,798 shares."
+  },
+  {
    "title": "Humanitarians Call for Sustained Funding and Safe Access in 2027",
    "category": "economy",
    "filePath": "economy/2026-12-30-humanitarians-call-for-sustained-funding-and-safe-access-in-2027-538469.md",
@@ -772,38 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-iraqi-pm-reverses-decision-to-release-kataib-hezbollah-detainees-006986.md",
    "publishedAt": "2026-12-30T01:54:30.410Z",
    "excerpt": "Iraqi Prime Minister Ali al Zaydi reportedly reversed his decision to release detained Kataib Hezbollah members after a detainee claimed the group was responsible for recent oil tanker attacks in Iraqi waters."
-  },
-  {
-   "title": "BYD shares rise 5.23% after Beijing announces 2027 EV subsidies",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-byd-shares-rise-5-23-after-beijing-announces-2027-ev-subsidies-325820.md",
-   "publishedAt": "2026-12-30T01:48:30.347Z",
-   "excerpt": "BYD traded at CNY 77.88, up 5.23%, after Beijing announced 2027 subsidies for new-energy vehicle purchases. China auto stocks rose on December 30, 2026, with reports linking the policy to gains in BYD and other automakers."
-  },
-  {
-   "title": "Daniel Batten warns 148 banks in 34 countries hacked since November",
-   "category": "banking",
-   "filePath": "banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-daniel-batten-warns-148-banks-in-34-countries-hacked-since-novem-754492.md",
-   "publishedAt": "2026-12-30T00:37:32.069Z",
-   "excerpt": "Daniel Batten says 148 banks across 34 countries have reportedly been breached since Nov. 1 and warns banking networks could become a major source of scams."
-  },
-  {
-   "title": "Sherritt Seeks US Treasury Approval to Restart Cuba Operations",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-sherritt-seeks-us-treasury-approval-to-restart-cuba-operations-097219.md",
-   "publishedAt": "2026-12-30T00:04:31.355Z",
-   "excerpt": "Sherritt International is seeking US Treasury approval to restart its Cuba operations as soon as possible, according to its interim CEO, who spoke to the Financial Times."
-  },
-  {
-   "title": "Gold hit records in 2026 as Bitcoin lagged, post says",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
-   "publishedAt": "2026-12-30T00:00:25.680Z",
-   "excerpt": "A post says gold hit record after record in 2026 while Bitcoin did not follow, and points to a year of digital-gold debate on its shows."
   }
  ]
 }
