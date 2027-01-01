@@ -5,18 +5,22 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-359 articles · last updated 2027-01-01 04:06 UTC
+364 articles · last updated 2027-01-01 06:07 UTC
 
 </div>
 
 ## Top story
-### [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](./ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
-John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.
+### [Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs](./economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md)
+Economist Kevin Bryan said a lab researcher told him in 2024 that a clear sign of AGI would be no fundraising because the lab could trade to fund itself. He also cited rising grad unemployment and about $5,000 in dealer markups and financing per median car.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-01 05:55 | 🏛️ Economy | [Times Square Rings in 2027 With Confetti and Ball Drop](./economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md) |
+| 01-01 05:51 | 🏛️ Economy | [At least six Palestinians killed in Israeli air attack in Gaza City](./economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md) |
+| 01-01 05:49 | 🪙 Crypto | [Sberbank launches ruble-pegged RUBS token on Ethereum](./crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md) |
+| 01-01 04:04 | 🤖 AI | [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](./ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md) |
 | 01-01 04:00 | 📈 Markets | [Post claims 2026's top US ETF turned $1,000 into over $44,000](./markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md) |
 | 01-01 04:00 | 🏛️ Economy | [UNIFIL, established in 1978, to depart; UN pledges continued support for Lebanon](./economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md) |
 | 01-01 02:01 | 📈 Markets | [Big Ben Chimes Mark London’s Welcome to 2027](./markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md) |
@@ -38,10 +42,6 @@ John Preskill says OpenAI’s proof on naked singularities could settle a 1997 b
 | 12-31 18:02 | 🏛️ Economy | [Israeli authorities agree to return body of Palestinian detainee after 18‑month hold](./economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md) |
 | 12-31 18:01 | 📈 Markets | [Venezuela story led single-day readership among Trump foreign stories](./markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md) |
 | 12-31 17:54 | 🤖 AI | [Virginia declares state of emergency amid cyberattacks on government agencies](./ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md) |
-| 12-31 17:15 | 🏢 Stocks | [BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating](./stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md) |
-| 12-31 16:04 | 🪙 Crypto | [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](./crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md) |
-| 12-31 16:03 | 🪙 Crypto | [Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying](./crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md) |
-| 12-31 16:01 | 🏛️ Economy | [Iran Accuses Israel of Killing Scientist in Attack Earlier This Month](./economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md) |
 
 ## Desks
 
@@ -49,13 +49,13 @@ John Preskill says OpenAI’s proof on naked singularities could settle a 1997 b
 | :-- | --: | :-- | :-- |
 | 📈 [**Markets**](./markets/) | 72 | 2027-01-01 | Broad market indices, sector rotation, futures, bonds, and global market moves. |
 | 🏢 [**Stocks**](./stocks/) | 43 | 2026-12-31 | Individual equities, earnings, price action, technical setups, and stock reports. |
-| 🪙 [**Crypto**](./crypto/) | 32 | 2026-12-31 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
-| 🏛️ [**Economy**](./economy/) | 142 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
+| 🪙 [**Crypto**](./crypto/) | 33 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
+| 🏛️ [**Economy**](./economy/) | 145 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 47 | 2027-01-01 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
 | ⚛️ [**Quantum Computing**](./quantum-computing/) | 7 | 2026-12-31 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 18 | 2026-12-31 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 6 | 2026-12-30 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

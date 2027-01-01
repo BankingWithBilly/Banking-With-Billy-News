@@ -2,6 +2,11 @@
 
 Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets.
 
+### [Sberbank launches ruble-pegged RUBS token on Ethereum](../crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md)
+<sub>2027-01-01 05:49 UTC</sub>
+
+Sberbank has launched RUBS, a ruble-pegged token, on Ethereum. The token can be traded for crypto through Whitebird, while Sberbank retains powers to freeze wallets, restrict transfers and burn tokens.
+
 ### [Kevin Susanto Tells Traders to Stop Being Exit Liquidity](../crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md)
 <sub>2026-12-31 16:04 UTC</sub>
 

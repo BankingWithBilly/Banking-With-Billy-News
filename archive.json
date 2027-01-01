@@ -1,8 +1,67 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T04:06:29.975Z",
+ "updatedAt": "2027-01-01T06:07:13.001Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1588435706601279579",
+   "path": "economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md",
+   "title": "Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs",
+   "summary": "Economist Kevin Bryan said a lab researcher told him in 2024 that a clear sign of AGI would be no fundraising because the lab could trade to fund itself. He also cited rising grad unemployment and about $5,000 in dealer markups and financing per median car.",
+   "desk": "economy",
+   "date": "2027-01-01T05:56:24.162Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md"
+  },
+  {
+   "id": "1588435454196195512",
+   "path": "economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md",
+   "title": "Times Square Rings in 2027 With Confetti and Ball Drop",
+   "summary": "Thousands of revelers welcomed 2027 in Times Square as more than a ton of confetti fell at midnight, with Mayor Zohran Mamdani and First Lady Rama Duwaji pressing the button to start the ball drop.",
+   "desk": "economy",
+   "date": "2027-01-01T05:55:23.984Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/gPHiho5zni",
+    "https://t.co/ISpW9Fc0R3"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md"
+  },
+  {
+   "id": "1588434449497067652",
+   "path": "economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md",
+   "title": "At least six Palestinians killed in Israeli air attack in Gaza City",
+   "summary": "An emergency services source told Al Jazeera that at least six Palestinians, including two children, were killed in an Israeli air attack on a home in eastern Gaza City's Tuffah neighbourhood at dawn today.",
+   "desk": "economy",
+   "date": "2027-01-01T05:51:24.445Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/1jHwvPa1Do"
+   ],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md"
+  },
+  {
+   "id": "1588433945178144851",
+   "path": "crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md",
+   "title": "Sberbank launches ruble-pegged RUBS token on Ethereum",
+   "summary": "Sberbank has launched RUBS, a ruble-pegged token, on Ethereum. The token can be traded for crypto through Whitebird, while Sberbank retains powers to freeze wallets, restrict transfers and burn tokens.",
+   "desk": "crypto",
+   "date": "2027-01-01T05:49:24.206Z",
+   "tickers": [
+    "RUBS"
+   ],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md"
+  },
   {
    "id": "1588407515568279734",
    "path": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
@@ -161,6 +220,19 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md"
+  },
+  {
+   "id": "recap-2026-12-31",
+   "path": "daily-recaps/2026-12-31.md",
+   "title": "Daily Recap: December 31, 2026",
+   "summary": "40 stories. Leading: Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs",
+   "desk": "daily-recaps",
+   "date": "2026-12-31T23:59:00.000Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-31.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-31.md"
   },
   {
    "id": "1588316649734406216",

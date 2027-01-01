@@ -1,10 +1,42 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T04:06:29.975Z",
+ "updatedAt": "2027-01-01T06:07:13.001Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md",
+   "publishedAt": "2027-01-01T05:56:24.162Z",
+   "excerpt": "Economist Kevin Bryan said a lab researcher told him in 2024 that a clear sign of AGI would be no fundraising because the lab could trade to fund itself. He also cited rising grad unemployment and about $5,000 in dealer markups and financing per median car."
+  },
+  {
+   "title": "Times Square Rings in 2027 With Confetti and Ball Drop",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md",
+   "publishedAt": "2027-01-01T05:55:23.984Z",
+   "excerpt": "Thousands of revelers welcomed 2027 in Times Square as more than a ton of confetti fell at midnight, with Mayor Zohran Mamdani and First Lady Rama Duwaji pressing the button to start the ball drop."
+  },
+  {
+   "title": "At least six Palestinians killed in Israeli air attack in Gaza City",
+   "category": "economy",
+   "filePath": "economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md",
+   "publishedAt": "2027-01-01T05:51:24.445Z",
+   "excerpt": "An emergency services source told Al Jazeera that at least six Palestinians, including two children, were killed in an Israeli air attack on a home in eastern Gaza City's Tuffah neighbourhood at dawn today."
+  },
+  {
+   "title": "Sberbank launches ruble-pegged RUBS token on Ethereum",
+   "category": "crypto",
+   "filePath": "crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md",
+   "publishedAt": "2027-01-01T05:49:24.206Z",
+   "excerpt": "Sberbank has launched RUBS, a ruble-pegged token, on Ethereum. The token can be traded for crypto through Whitebird, while Sberbank retains powers to freeze wallets, restrict transfers and burn tokens."
+  },
   {
    "title": "John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities",
    "category": "ai",
@@ -92,6 +124,14 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2027-01-01-wsj-ukrainian-soldiers-aided-rsf-drone-strikes-before-october-20-473337.md",
    "publishedAt": "2027-01-01T00:00:21.289Z",
    "excerpt": "A Wall Street Journal investigation found Ukrainian soldiers carried out near-continuous drone strikes for the RSF until a city was captured in October 2025, after Washington's January 2025 genocide determination."
+  },
+  {
+   "title": "Daily Recap: December 31, 2026",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2026-12-31.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-31.md",
+   "publishedAt": "2026-12-31T23:59:00.000Z",
+   "excerpt": "40 stories. Leading: Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs"
   },
   {
    "title": "SpaceX reports 136 Falcon missions and five Starship flights in 2026",
@@ -764,46 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-gold-hit-records-in-2026-as-bitcoin-lagged-post-says-334914.md",
    "publishedAt": "2026-12-30T00:00:25.680Z",
    "excerpt": "A post says gold hit record after record in 2026 while Bitcoin did not follow, and points to a year of digital-gold debate on its shows."
-  },
-  {
-   "title": "S&P 500 Falls While Breadth Gauge Hits Year-High Overbought Level",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-29-s-p-500-falls-while-breadth-gauge-hits-year-high-overbought-leve-252910.md",
-   "publishedAt": "2026-12-29T23:59:24.867Z",
-   "excerpt": "The S&P 500 declined Tuesday, but the 10-day advance/decline line continued rising to its most overbought level in a year, according to Bespoke."
-  },
-  {
-   "title": "Daily Recap: December 29, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-29.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-29.md",
-   "publishedAt": "2026-12-29T23:59:00.000Z",
-   "excerpt": "37 stories. Leading: Coinbase Director Estimates Satoshi Holds $53.3 Billion in Bitcoin"
-  },
-  {
-   "title": "Five quantum computing stocks to know",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
-   "publishedAt": "2026-12-29T23:23:25.353Z",
-   "excerpt": "The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain."
-  },
-  {
-   "title": "Patrick Moorhead criticizes hidden test in ANT's Claude desktop app",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
-   "publishedAt": "2026-12-29T22:01:25.469Z",
-   "excerpt": "Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety."
-  },
-  {
-   "title": "Goldman expects AI investment to rise $500B in 2027",
-   "category": "ai",
-   "filePath": "ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
-   "publishedAt": "2026-12-29T22:01:24.517Z",
-   "excerpt": "Goldman expects AI investment to rise another $500 billion in 2027, to a $1.4 trillion annual pace. The post says that increase is only slightly less than the $550 billion increase in 2026."
   }
  ]
 }

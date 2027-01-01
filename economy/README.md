@@ -2,6 +2,21 @@
 
 Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy.
 
+### [Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs](../economy/2027-01-01-economist-kevin-bryan-relays-agi-sign-and-cites-grad-unemploymen-279579.md)
+<sub>2027-01-01 05:56 UTC</sub>
+
+Economist Kevin Bryan said a lab researcher told him in 2024 that a clear sign of AGI would be no fundraising because the lab could trade to fund itself. He also cited rising grad unemployment and about $5,000 in dealer markups and financing per median car.
+
+### [Times Square Rings in 2027 With Confetti and Ball Drop](../economy/2027-01-01-times-square-rings-in-2027-with-confetti-and-ball-drop-195512.md)
+<sub>2027-01-01 05:55 UTC</sub>
+
+Thousands of revelers welcomed 2027 in Times Square as more than a ton of confetti fell at midnight, with Mayor Zohran Mamdani and First Lady Rama Duwaji pressing the button to start the ball drop.
+
+### [At least six Palestinians killed in Israeli air attack in Gaza City](../economy/2027-01-01-at-least-six-palestinians-killed-in-israeli-air-attack-in-gaza-c-067652.md)
+<sub>2027-01-01 05:51 UTC</sub>
+
+An emergency services source told Al Jazeera that at least six Palestinians, including two children, were killed in an Israeli air attack on a home in eastern Gaza City's Tuffah neighbourhood at dawn today.
+
 ### [UNIFIL, established in 1978, to depart; UN pledges continued support for Lebanon](../economy/2027-01-01-unifil-established-in-1978-to-depart-un-pledges-continued-suppor-540173.md)
 <sub>2027-01-01 04:00 UTC</sub>
 
@@ -486,21 +501,6 @@ Demonstrators marched through Mexico City in solidarity with Cuba before the US 
 <sub>2026-12-28 07:01 UTC</sub>
 
 Chatham House experts identify regional and global flashpoints to watch in 2027, including Middle East security, US-Iran talks, China and India economic tests, Ukraine, Latin America and global economy challenges.
-
-### [Violence in Sudan's Gedaref displaces thousands; polio campaign launched](../economy/2026-12-28-violence-in-sudan-s-gedaref-displaces-thousands-polio-campaign-l-780664.md)
-<sub>2026-12-28 07:01 UTC</sub>
-
-The post reported that escalating violence in Sudan’s Gedaref state has forced thousands to flee, and said the health ministry, with WHO and UNICEF support, began a second polio vaccination round targeting 6.6 million children.
-
-### [Ousted Bangladesh PM Hasina accuses Yunus of sowing division](../economy/2026-12-28-ousted-bangladesh-pm-hasina-accuses-yunus-of-sowing-division-593930.md)
-<sub>2026-12-28 06:46 UTC</sub>
-
-Sheikh Hasina, Bangladesh's ousted prime minister, accused former interim leader Muhammad Yunus of sowing division. It was her first public appearance in more than two years.
-
-### [Post says tending to microbiome may bring broad health benefits](../economy/2026-12-28-post-says-tending-to-microbiome-may-bring-broad-health-benefits-080837.md)
-<sub>2026-12-28 06:41 UTC</sub>
-
-A post says there are good scientific reasons to tend to your microbiome. It says a diverse assortment of gut bugs, with plenty of the good kind, seems to confer broad health benefits.
 
 ---
 [← All desks](../README.md)

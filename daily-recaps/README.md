@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: December 31, 2026](../daily-recaps/2026-12-31.md)
+<sub>2026-12-31 23:59 UTC</sub>
+
+40 stories. Leading: Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs
+
 ### [Daily Recap: December 30, 2026](../daily-recaps/2026-12-30.md)
 <sub>2026-12-30 23:59 UTC</sub>
 
