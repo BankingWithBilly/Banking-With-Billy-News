@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Virginia declares emergency over cyberattacks on agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
+<sub>2026-12-31 17:54 UTC</sub>
+
+A Dec. 31, 2026 post says Virginia declared a state of emergency as cyberattacks hit government agencies statewide, with Governor Spanberger warning AI agents are disrupting essential services.
+
 ### [Qiskit video ranks quantum metaphors from S to F tier](../quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md)
 <sub>2027-01-02 00:34 UTC</sub>
 
@@ -31,11 +36,6 @@ President Trump said the US has carried out large-scale missile, aerial and dron
 <sub>2027-01-01 22:12 UTC</sub>
 
 A social media update claimed Wells Fargo and Visa both named Ripple in US patent applications published December 31, framing it as preparation for a new financial system.
-
-### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
-<sub>2026-12-31 17:54 UTC</sub>
-
-Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are "working to disrupt essential services."
 
 ### [BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027](../crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md)
 <sub>2026-12-30 13:21 UTC</sub>

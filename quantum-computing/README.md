@@ -2,6 +2,51 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub](../quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md)
+<sub>2027-01-02 01:06 UTC</sub>
+
+NIST published a second wave of implementation resources for its Digital Identity Guidelines, including a browser-based tool that walks organizations through the Digital Identity Risk Management process and generates an exportable acceptance statement.
+
+### [Google names 2026 academic research award recipients](../quantum-computing/2027-01-02-google-names-2026-academic-research-award-recipients-095255.md)
+<sub>2027-01-02 01:06 UTC</sub>
+
+A December 18, 2026 post says Google.org and Google Quantum AI will support 16 projects led by 25 researchers after a global open call on quantum computing. A linked page lists named researchers and project titles across quantum computing and AI-related topics.
+
+### [Google.org and Google Quantum AI name 2026 award recipients](../quantum-computing/2027-01-02-google-org-and-google-quantum-ai-name-2026-award-recipients-542996.md)
+<sub>2027-01-02 01:05 UTC</sub>
+
+A December 18, 2026 post congratulates recipients of Google academic research awards and links to a page listing named researchers and project titles. The post says the awards follow a global open call on quantum computing.
+
+### [Source note: December 2026 post shares an image and asks about an illusion](../quantum-computing/2027-01-02-source-note-december-2026-post-shares-an-image-and-asks-about-an-378476.md)
+<sub>2027-01-02 01:05 UTC</sub>
+
+The December 18, 2026 post contains only a caption and an image link. No report, data, or later news was supplied.
+
+### [NIST lists cybersecurity drafts open for public comment](../quantum-computing/2027-01-02-nist-lists-cybersecurity-drafts-open-for-public-comment-475085.md)
+<sub>2027-01-02 01:02 UTC</sub>
+
+NIST's Computer Security Resource Center lists public drafts open for comment, including PIV post-quantum cryptography updates, a block cipher mode revision, COSIS overlays and a semiconductor manufacturing profile.
+
+### [Source note: IonQ promotes CES 2027 quantum sessions](../quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-455234.md)
+<sub>2027-01-02 00:59 UTC</sub>
+
+IonQ's post announces a CES 2027 booth and three January 7 talks; it is vendor promotion, not independent evidence of products or outcomes.
+
+### [Source note: IonQ promotes CES 2027 quantum sessions](../quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-590583.md)
+<sub>2027-01-02 00:59 UTC</sub>
+
+The post lists IonQ's planned CES 2027 booth and three January 7 talks; it is a vendor promotion with no independent evidence of products or outcomes.
+
+### [Moth and Quantinuum test quantum Go on Helios against classical results](../quantum-computing/2027-01-02-moth-and-quantinuum-test-quantum-go-on-helios-against-classical-231350.md)
+<sub>2027-01-02 00:57 UTC</sub>
+
+Moth Quantum ran a Go-influence task on Quantinuum’s 98-qubit Helios trapped-ion computer and compared its output with an exact classical tensor-network simulation. The report says Helios scored 0.93 on a 9x9 board at evolution time t=4, while Moth frames the run as calibration rather than quantum advantage.
+
+### [Quantum networking hardware and network integration differ](../quantum-computing/2027-01-02-quantum-networking-hardware-and-network-integration-differ-227557.md)
+<sub>2027-01-02 00:55 UTC</sub>
+
+A December 17, 2026 post argues that quantum networking hardware must be judged both in isolation and as part of a network. A January 2, 2027 Aliro post adds that component choices can have different effects at network scale.
+
 ### [Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event](../quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md)
 <sub>2027-01-02 00:46 UTC</sub>
 

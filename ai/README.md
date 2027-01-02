@@ -2,6 +2,36 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Virginia declares emergency over cyberattacks on agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
+<sub>2026-12-31 17:54 UTC</sub>
+
+A Dec. 31, 2026 post says Virginia declared a state of emergency as cyberattacks hit government agencies statewide, with Governor Spanberger warning AI agents are disrupting essential services.
+
+### [David Sacks calls AI vision exciting, denies 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
+<sub>2026-12-31 20:02 UTC</sub>
+
+A Dec. 31, 2026 post reports David Sacks called a future AI vision exciting and said there was no 'WokeBots' risk because it came from a company he trusts. It also notes his earlier warning that Anthropic was the riskiest superintelligence company.
+
+### [CoreWeave launches Forge platform with ARIA agent for automated AI experiment loops](../ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md)
+<sub>2026-12-31 20:21 UTC</sub>
+
+CoreWeave introduces Forge, a project-organized platform, and ARIA, an AI research agent that analyzes experiments, proposes next steps, and launches approved runs with in-chat visualizations.
+
+### [Unverified Grok 5 claim cites SpaceX and Tesla benchmark lead](../ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md)
+<sub>2026-12-31 20:44 UTC</sub>
+
+A Dec. 31, 2026 post claims Grok 5 exceeded other frontier models on SpaceX and Tesla engineering benchmarks and scored 60 on Artificial Analysis. The post supplies no benchmark names, methodology, or independent verification.
+
+### [SpaceX 2026 post cites 136 Falcon missions, five Starship flights](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
+<sub>2026-12-31 22:03 UTC</sub>
+
+A Dec. 31, 2026 social post lists launch, crew, recovery, and SpaceXSI AI/compute milestones; the claims are vendor-reported and lack independent verification in the supplied material.
+
+### [Anthropic engineering lead apologizes for two privacy incidents](../ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md)
+<sub>2027-01-01 02:25 UTC</sub>
+
+Rahul Patil, Anthropic's engineering lead, said the company disclosed two privacy incidents in the past week and acknowledged slow communication. He outlined planned privacy principles, vendor and data-collection audits, and increased staffing and infrastructure investment.
+
 ### [Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads](../ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md)
 <sub>2027-01-01 00:05 UTC</sub>
 
@@ -86,36 +116,6 @@ A January 1, 2027 post shares a video and a short celebratory caption; no report
 <sub>2027-01-02 00:16 UTC</sub>
 
 Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.
-
-### [Anthropic engineering lead apologizes for privacy mistakes](../ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md)
-<sub>2027-01-01 02:25 UTC</sub>
-
-Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems.
-
-### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
-<sub>2026-12-31 22:03 UTC</sub>
-
-A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones.
-
-### [Grok 5 Tops Frontier Models on SpaceX and Tesla Engineering Benchmarks](../ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md)
-<sub>2026-12-31 20:44 UTC</sub>
-
-A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies.
-
-### [CoreWeave Introduces Forge and ARIA for AI Experiment Loops](../ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md)
-<sub>2026-12-31 20:21 UTC</sub>
-
-CoreWeave says Forge and its AI Research and Iteration Agent, ARIA, help teams analyze experiments, propose next steps, and launch approved runs. The agent can also inspect failures, such as a missing tokenizer.pkl file, and show where to restore it.
-
-### [David Sacks calls AI vision exciting, says no 'WokeBots' risk](../ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md)
-<sub>2026-12-31 20:02 UTC</sub>
-
-David Sacks described a future AI vision as “exciting” and said there was no risk of “WokeBots,” saying he was comfortable because it came from a company he trusts. The comments contrast with his earlier warning that Anthropic was the riskiest superintelligence company.
-
-### [Virginia declares state of emergency amid cyberattacks on government agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
-<sub>2026-12-31 17:54 UTC</sub>
-
-Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are "working to disrupt essential services."
 
 ### [NSA urges faster switch to new encryption tools amid AI concerns](../ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md)
 <sub>2026-12-31 02:00 UTC</sub>

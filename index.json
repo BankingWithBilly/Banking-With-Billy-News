@@ -1,10 +1,130 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T00:47:47.686Z",
+ "updatedAt": "2027-01-02T01:07:24.112Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md",
+   "publishedAt": "2027-01-02T01:06:51.647Z",
+   "excerpt": "NIST published a second wave of implementation resources for its Digital Identity Guidelines, including a browser-based tool that walks organizations through the Digital Identity Risk Management process and generates an exportable acceptance statement."
+  },
+  {
+   "title": "Google names 2026 academic research award recipients",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-google-names-2026-academic-research-award-recipients-095255.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-google-names-2026-academic-research-award-recipients-095255.md",
+   "publishedAt": "2027-01-02T01:06:08.429Z",
+   "excerpt": "A December 18, 2026 post says Google.org and Google Quantum AI will support 16 projects led by 25 researchers after a global open call on quantum computing. A linked page lists named researchers and project titles across quantum computing and AI-related topics."
+  },
+  {
+   "title": "Google.org and Google Quantum AI name 2026 award recipients",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-google-org-and-google-quantum-ai-name-2026-award-recipients-542996.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-google-org-and-google-quantum-ai-name-2026-award-recipients-542996.md",
+   "publishedAt": "2027-01-02T01:05:53.933Z",
+   "excerpt": "A December 18, 2026 post congratulates recipients of Google academic research awards and links to a page listing named researchers and project titles. The post says the awards follow a global open call on quantum computing."
+  },
+  {
+   "title": "Source note: December 2026 post shares an image and asks about an illusion",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-december-2026-post-shares-an-image-and-asks-about-an-378476.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-december-2026-post-shares-an-image-and-asks-about-an-378476.md",
+   "publishedAt": "2027-01-02T01:05:40.997Z",
+   "excerpt": "The December 18, 2026 post contains only a caption and an image link. No report, data, or later news was supplied."
+  },
+  {
+   "title": "NIST lists cybersecurity drafts open for public comment",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-nist-lists-cybersecurity-drafts-open-for-public-comment-475085.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-nist-lists-cybersecurity-drafts-open-for-public-comment-475085.md",
+   "publishedAt": "2027-01-02T01:02:04.152Z",
+   "excerpt": "NIST's Computer Security Resource Center lists public drafts open for comment, including PIV post-quantum cryptography updates, a block cipher mode revision, COSIS overlays and a semiconductor manufacturing profile."
+  },
+  {
+   "title": "Source note: IonQ promotes CES 2027 quantum sessions",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-455234.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-455234.md",
+   "publishedAt": "2027-01-02T00:59:13.928Z",
+   "excerpt": "IonQ's post announces a CES 2027 booth and three January 7 talks; it is vendor promotion, not independent evidence of products or outcomes."
+  },
+  {
+   "title": "Source note: IonQ promotes CES 2027 quantum sessions",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-590583.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-590583.md",
+   "publishedAt": "2027-01-02T00:59:02.810Z",
+   "excerpt": "The post lists IonQ's planned CES 2027 booth and three January 7 talks; it is a vendor promotion with no independent evidence of products or outcomes."
+  },
+  {
+   "title": "Moth and Quantinuum test quantum Go on Helios against classical results",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-moth-and-quantinuum-test-quantum-go-on-helios-against-classical-231350.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-moth-and-quantinuum-test-quantum-go-on-helios-against-classical-231350.md",
+   "publishedAt": "2027-01-02T00:57:55.926Z",
+   "excerpt": "Moth Quantum ran a Go-influence task on Quantinuum’s 98-qubit Helios trapped-ion computer and compared its output with an exact classical tensor-network simulation. The report says Helios scored 0.93 on a 9x9 board at evolution time t=4, while Moth frames the run as calibration rather than quantum advantage."
+  },
+  {
+   "title": "Quantum networking hardware and network integration differ",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-quantum-networking-hardware-and-network-integration-differ-227557.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-quantum-networking-hardware-and-network-integration-differ-227557.md",
+   "publishedAt": "2027-01-02T00:55:54.157Z",
+   "excerpt": "A December 17, 2026 post argues that quantum networking hardware must be judged both in isolation and as part of a network. A January 2, 2027 Aliro post adds that component choices can have different effects at network scale."
+  },
+  {
+   "title": "Virginia declares emergency over cyberattacks on agencies",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
+   "publishedAt": "2026-12-31T17:54:14.288Z",
+   "excerpt": "A Dec. 31, 2026 post says Virginia declared a state of emergency as cyberattacks hit government agencies statewide, with Governor Spanberger warning AI agents are disrupting essential services."
+  },
+  {
+   "title": "David Sacks calls AI vision exciting, denies 'WokeBots' risk",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
+   "publishedAt": "2026-12-31T20:02:18.243Z",
+   "excerpt": "A Dec. 31, 2026 post reports David Sacks called a future AI vision exciting and said there was no 'WokeBots' risk because it came from a company he trusts. It also notes his earlier warning that Anthropic was the riskiest superintelligence company."
+  },
+  {
+   "title": "CoreWeave launches Forge platform with ARIA agent for automated AI experiment loops",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
+   "publishedAt": "2026-12-31T20:21:17.247Z",
+   "excerpt": "CoreWeave introduces Forge, a project-organized platform, and ARIA, an AI research agent that analyzes experiments, proposes next steps, and launches approved runs with in-chat visualizations."
+  },
+  {
+   "title": "Unverified Grok 5 claim cites SpaceX and Tesla benchmark lead",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
+   "publishedAt": "2026-12-31T20:44:17.047Z",
+   "excerpt": "A Dec. 31, 2026 post claims Grok 5 exceeded other frontier models on SpaceX and Tesla engineering benchmarks and scored 60 on Artificial Analysis. The post supplies no benchmark names, methodology, or independent verification."
+  },
+  {
+   "title": "SpaceX 2026 post cites 136 Falcon missions, five Starship flights",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
+   "publishedAt": "2026-12-31T22:03:18.793Z",
+   "excerpt": "A Dec. 31, 2026 social post lists launch, crew, recovery, and SpaceXSI AI/compute milestones; the claims are vendor-reported and lack independent verification in the supplied material."
+  },
+  {
+   "title": "Anthropic engineering lead apologizes for two privacy incidents",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
+   "publishedAt": "2027-01-01T02:25:21.491Z",
+   "excerpt": "Rahul Patil, Anthropic's engineering lead, said the company disclosed two privacy incidents in the past week and acknowledged slow communication. He outlined planned privacy principles, vendor and data-collection audits, and increased staffing and infrastructure investment."
+  },
   {
    "title": "Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event",
    "category": "quantum-computing",
@@ -478,14 +598,6 @@
    "excerpt": "UNIFIL, established in 1978, has worked alongside people in south Lebanon and supported the Lebanese army; the UN says it will continue to support Lebanon after the mission's departure."
   },
   {
-   "title": "Anthropic engineering lead apologizes for privacy mistakes",
-   "category": "ai",
-   "filePath": "ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md",
-   "publishedAt": "2027-01-01T02:25:21.491Z",
-   "excerpt": "Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems."
-  },
-  {
    "title": "Big Ben Chimes Mark London’s Welcome to 2027",
    "category": "markets",
    "filePath": "markets/2027-01-01-big-ben-chimes-mark-london-s-welcome-to-2027-356864.md",
@@ -550,14 +662,6 @@
    "excerpt": "40 stories. Leading: Economist Kevin Bryan relays AGI sign and cites grad unemployment, car costs"
   },
   {
-   "title": "SpaceX reports 136 Falcon missions and five Starship flights in 2026",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md",
-   "publishedAt": "2026-12-31T22:03:18.793Z",
-   "excerpt": "A post said SpaceX completed 136 Falcon missions and five Starship flights in 2026, and its SpaceXSI unit reported AI and compute milestones."
-  },
-  {
    "title": "Trump signs law banning Chinese cars from U.S. until at least 2042, AP reports",
    "category": "stocks",
    "filePath": "stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md",
@@ -582,22 +686,6 @@
    "excerpt": "A list of 2026 returns shows declines for several crypto assets and stocks, gains for others, and mixed moves across commodities and indexes."
   },
   {
-   "title": "Grok 5 Tops Frontier Models on SpaceX and Tesla Engineering Benchmarks",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md",
-   "publishedAt": "2026-12-31T20:44:17.047Z",
-   "excerpt": "A claim states Grok 5 outperforms other frontier models on real-world SpaceX and Tesla engineering benchmarks, scoring 60 on Artificial Analysis and placing SpaceX among the top three Super Intelligence companies."
-  },
-  {
-   "title": "CoreWeave Introduces Forge and ARIA for AI Experiment Loops",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md",
-   "publishedAt": "2026-12-31T20:21:17.247Z",
-   "excerpt": "CoreWeave says Forge and its AI Research and Iteration Agent, ARIA, help teams analyze experiments, propose next steps, and launch approved runs. The agent can also inspect failures, such as a missing tokenizer.pkl file, and show where to restore it."
-  },
-  {
    "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
    "category": "markets",
    "filePath": "markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md",
@@ -612,14 +700,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md",
    "publishedAt": "2026-12-31T20:03:16.503Z",
    "excerpt": "TrendForce says Broadcom and Marvell are the only two reliable suppliers of advanced 1.6T optical DSP chips, with buyers waiting over a year and some orders potentially arriving in late 2028."
-  },
-  {
-   "title": "David Sacks calls AI vision exciting, says no 'WokeBots' risk",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md",
-   "publishedAt": "2026-12-31T20:02:18.243Z",
-   "excerpt": "David Sacks described a future AI vision as “exciting” and said there was no risk of “WokeBots,” saying he was comfortable because it came from a company he trusts. The comments contrast with his earlier warning that Anthropic was the riskiest superintelligence company."
   },
   {
    "title": "NIST moves post-quantum cryptography deadlines forward",
@@ -652,14 +732,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
    "publishedAt": "2026-12-31T18:01:20.590Z",
    "excerpt": "A social media post claims that news about Donald Trump in Venezuela generated the highest single-day readership among his foreign stories, outpacing all other conflicts and stories."
-  },
-  {
-   "title": "Virginia declares state of emergency amid cyberattacks on government agencies",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md",
-   "publishedAt": "2026-12-31T17:54:14.288Z",
-   "excerpt": "Virginia declared a state of emergency as cyberattacks hit government agencies across the state, according to the post. Governor Spanberger warned that AI agents are \"working to disrupt essential services.\""
   },
   {
    "title": "BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating",
@@ -732,78 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
    "publishedAt": "2026-12-31T13:16:53.589Z",
    "excerpt": "Jim Marous said banks can still profit from fintech by acting as payment rails, financiers, or both, with their position in the stack as the key question. He also noted Robinhood Banking has topped $3 billion in deposits."
-  },
-  {
-   "title": "Critically endangered hooded vultures in Gambia targeted for illegal body-part trade",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-critically-endangered-hooded-vultures-in-gambia-targeted-for-ill-885530.md",
-   "publishedAt": "2026-12-31T08:00:55.626Z",
-   "excerpt": "Gambia has long been a safe haven for critically endangered hooded vultures. The birds are now being poisoned and beheaded to supply an illegal trade in their body parts, according to the post."
-  },
-  {
-   "title": "Sharon AI says unnamed US AI company to pay $230M upfront for GPU capacity",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-sharon-ai-says-unnamed-us-ai-company-to-pay-230m-upfront-for-gpu-567744.md",
-   "publishedAt": "2026-12-31T07:55:52.511Z",
-   "excerpt": "Sharon AI said an unnamed US AI company agreed to pay about $230 million upfront to secure 10.6 megawatts of GPU capacity. Sharon AI described that payment as a quarter of an estimated $920 million deal running four years and nine months."
-  },
-  {
-   "title": "Trump signs executive order banning US money transfers to Somalia",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md",
-   "publishedAt": "2026-12-31T07:55:52.120Z",
-   "excerpt": "US President Donald Trump has signed an executive order banning money transfers to Somalia from or through the United States. Somalia’s central bank warns the ban could hurt families relying on money sent from abroad and push transfers into informal channels."
-  },
-  {
-   "title": "Stephen Hawking was diagnosed at 21, podcast discusses his path to physics",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
-   "publishedAt": "2026-12-31T06:00:57.671Z",
-   "excerpt": "Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist."
-  },
-  {
-   "title": "Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
-   "publishedAt": "2026-12-31T06:00:51.490Z",
-   "excerpt": "Cuban President Miguel Diaz-Canel said his country will never 'kneel' before the United States, as Washington pressed for an end to the communist government following an airstrike on Havana. US President Donald Trump said his administration has held talks with the island's leadership after Monday's bombing of a naval…"
-  },
-  {
-   "title": "US has left UNESCO for third time, with $757.1m unpaid",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-us-has-left-unesco-for-third-time-with-757-1m-unpaid-255452.md",
-   "publishedAt": "2026-12-31T05:55:51.465Z",
-   "excerpt": "According to the UN agency, the US has left UNESCO for the third time and $757.1m is unpaid. The source asks what the US stands to lose by walking away again."
-  },
-  {
-   "title": "India's rupee falls for 10th straight day, closes at 93.68 per dollar",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-india-s-rupee-falls-for-10th-straight-day-closes-at-93-68-per-do-760276.md",
-   "publishedAt": "2026-12-31T04:08:51.480Z",
-   "excerpt": "India's rupee fell for a 10th straight day and closed at 93.68 per dollar, its longest losing streak since 2001. Oil refiners returning to the market for dollars added to the pressure."
-  },
-  {
-   "title": "Bitcoin Leads $426M Liquidations as Short Positions Dominate",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-bitcoin-leads-426m-liquidations-as-short-positions-dominate-734391.md",
-   "publishedAt": "2026-12-31T04:04:52.428Z",
-   "excerpt": "Bitcoin saw $425.87 million in liquidations over 24 hours with shorts making up 82.7%, while Ethereum and Zcash also recorded significant short-driven liquidations."
-  },
-  {
-   "title": "Palestinians fear Al-Aqsa measures have become entrenched",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md",
-   "publishedAt": "2026-12-31T04:00:51.180Z",
-   "excerpt": "Palestinians familiar with Al-Aqsa's affairs say extreme measures from the previous Israeli government have become the new reality at the mosque, with tacit backing allegedly coming from Arab states and the international community."
   }
  ]
 }
