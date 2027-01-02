@@ -2,6 +2,26 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads](../ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md)
+<sub>2027-01-01 00:05 UTC</sub>
+
+Arm says its AGI CPU is designed to coordinate multiple AI agents in parallel and improve rack-level data-center output. The supplied material includes no specifications, availability, or independent test results.
+
+### [China post voices long-term confidence in U.S. tech rivalry](../ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md)
+<sub>2027-01-01 02:00 UTC</sub>
+
+A January 1, 2027 post says China is confident it will eventually prevail in a technology dominance contest with the United States, while remaining cautious in the near term and planning a response. The post credits an illustration to Cornelia Li and includes a link.
+
+### [Preskill says OpenAI proof could settle 1997 naked-singularity bet](../ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
+<sub>2027-01-01 04:04 UTC</sub>
+
+John Preskill said an OpenAI proof about naked singularities could win a 1997 bet with Kip Thorne and Stephen Hawking, with the loser's concession embroidered on clothing.
+
+### [Anthropic says Claude user data was unintentionally shared with Sift](../ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md)
+<sub>2027-01-01 07:21 UTC</sub>
+
+Anthropic acknowledged that chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift; its CTO apologized and outlined privacy steps.
+
 ### [Source note: Spanish poll asks what to prioritize in next year's laptop](../ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md)
 <sub>2027-01-02 00:25 UTC</sub>
 
@@ -67,30 +87,10 @@ A January 1, 2027 post shares a video and a short celebratory caption; no report
 
 Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.
 
-### [Anthropic Admits Unintentional Sharing of Claude User Data With Sift](../ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md)
-<sub>2027-01-01 07:21 UTC</sub>
-
-The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication.
-
-### [John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities](../ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md)
-<sub>2027-01-01 04:04 UTC</sub>
-
-John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.
-
 ### [Anthropic engineering lead apologizes for privacy mistakes](../ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md)
 <sub>2027-01-01 02:25 UTC</sub>
 
 Rahul Patil, who leads engineering at Anthropic, apologized for privacy mistakes and said the company disclosed two privacy incidents in the past week. He outlined audits, principles, and increased investment in privacy and anti-fraud systems.
-
-### [China confident of prevailing in tech dominance battle with America](../ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md)
-<sub>2027-01-01 02:00 UTC</sub>
-
-A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back.
-
-### [Arm Designs AGI CPU for Rack-Level Agentic AI Workloads](../ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md)
-<sub>2027-01-01 00:05 UTC</sub>
-
-Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI.
 
 ### [SpaceX reports 136 Falcon missions and five Starship flights in 2026](../ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md)
 <sub>2026-12-31 22:03 UTC</sub>

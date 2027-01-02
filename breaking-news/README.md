@@ -2,6 +2,11 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Qiskit video ranks quantum metaphors from S to F tier](../quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md)
+<sub>2027-01-02 00:34 UTC</sub>
+
+A Qiskit post promotes a video asking when quantum metaphors help and when they confuse. Its preview names quantum cats, spinning coins and quantum dish pods as examples.
+
 ### [Post reports smoke near US Embassy in Baghdad](../markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md)
 <sub>2027-01-02 00:13 UTC</sub>
 

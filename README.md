@@ -5,18 +5,32 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-412 articles · last updated 2027-01-02 00:27 UTC
+422 articles · last updated 2027-01-02 00:47 UTC
 
 </div>
 
 ## Top story
-### [Source note: Spanish poll asks what to prioritize in next year's laptop](./ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md)
-A December 30, 2026 post in Spanish invites followers to say what they would choose first when designing a laptop for the coming year, with an attached video. No data, product details, or results are included in the supplied material.
+### [Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event](./quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md)
+The post announces QuantumNOW 2027 as a quantum industry conference and business platform in Tel Aviv. It lists topics and registration details but provides no independent evidence of speakers, outcomes, or technology claims.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-02 00:46 | ⚛️ Quantum Computing | [Source note: AWS promotes on-demand re:Invent 2026 session library](./quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md) |
+| 01-02 00:45 | ⚛️ Quantum Computing | [PennyLane 2 beta demo compiles 176-qubit NIR spectroscopy circuit](./quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md) |
+| 01-02 00:41 | ⚛️ Quantum Computing | [AWS Quick Post Describes Sam's Sales Pipeline Dashboard](./quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md) |
+| 01-02 00:41 | ⚛️ Quantum Computing | [PennyLane 2.0 open beta: vendor Q&A and Jan. 12 deep dive](./quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md) |
+| 01-02 00:36 | ⚛️ Quantum Computing | [Source note: Xanadu hosts Jan. 12 LinkedIn Live on PennyLane 2.0](./quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md) |
+| 01-02 00:35 | ⚛️ Quantum Computing | [Source note: AWS abbreviation quiz post from Dec 16, 2026](./quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md) |
+| 01-02 00:35 | ⚛️ Quantum Computing | [Liquid-crystal model links breast cancer cluster motion to survival](./quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md) |
+| 01-02 00:34 | ⚛️ Quantum Computing | [Source note: AWS Quick post describes automated sales meeting recaps](./quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md) |
+| 01-02 00:34 | ⚛️ Quantum Computing | [Qiskit video ranks quantum metaphors from S to F tier](./quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md) |
+| 01-02 00:33 | 🤖 AI | [Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads](./ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md) |
+| 01-02 00:33 | 🤖 AI | [China post voices long-term confidence in U.S. tech rivalry](./ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md) |
+| 01-02 00:33 | 🤖 AI | [Preskill says OpenAI proof could settle 1997 naked-singularity bet](./ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md) |
+| 01-02 00:32 | 🤖 AI | [Anthropic says Claude user data was unintentionally shared with Sift](./ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md) |
+| 01-02 00:25 | 🤖 AI | [Source note: Spanish poll asks what to prioritize in next year's laptop](./ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md) |
 | 01-02 00:25 | 🤖 AI | [Source note: Metals market swings headline, no details supplied](./ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md) |
 | 01-02 00:25 | 🤖 AI | [Source note: Post labels 2026 with the word 'Chokepoint'](./ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md) |
 | 01-02 00:25 | ⚛️ Quantum Computing | [NIST NCCoE finalizes SP 1800-41 for manufacturing cyber response](./quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md) |
@@ -28,20 +42,6 @@ A December 30, 2026 post in Spanish invites followers to say what they would cho
 | 01-02 00:23 | 🤖 AI | [CoreWeave pitches isolated sandboxes as test bed for coding agents](./ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md) |
 | 01-02 00:22 | 🤖 AI | [Source note: Account says it shared 650+ repos in 2026](./ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md) |
 | 01-02 00:21 | 🤖 AI | [Source note: Indonesia faces difficult choice over nickel output curbs](./ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md) |
-| 01-02 00:21 | 🤖 AI | [Source note: Oil rises on fears of fresh Iran attack](./ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md) |
-| 01-02 00:18 | ⚛️ Quantum Computing | [Source note: Quantum XChange posts New Year greeting with PQC hashtag](./quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md) |
-| 01-02 00:16 | ⚛️ Quantum Computing | [Gauge Blocks Provide 30,000x Accuracy Over Tape Measures](./quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md) |
-| 01-02 00:16 | 🤖 AI | [Trump's 'nothing imminent' Iran remark followed by same-day strike reports](./ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md) |
-| 01-02 00:16 | 🤖 AI | [Source note: New Year video post with no accompanying text or report](./ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md) |
-| 01-02 00:16 | 🤖 AI | [Source note: Intel posts New Year greeting with video](./ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md) |
-| 01-02 00:15 | ⚛️ Quantum Computing | [Source note: New Year prompt asks about quantum learning goals](./quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md) |
-| 01-02 00:14 | ⚛️ Quantum Computing | [Source note: QuEra posts New Year greeting with atom-grid video](./quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md) |
-| 01-02 00:13 | 📈 Markets | [Post reports smoke near US Embassy in Baghdad](./markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md) |
-| 01-02 00:13 | 📈 Markets | [Baier: Trump discussed possible Iran strikes with regional leaders](./markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md) |
-| 01-02 00:13 | 📈 Markets | [US and Israel Resume Major Combat Operations Against Iran](./markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md) |
-| 01-02 00:13 | 🏢 Stocks | [Guangzhi Technology discloses up to $601M Coherent substrate supply deal](./stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md) |
-| 01-01 23:37 | 📈 Markets | [Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain](./markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md) |
-| 01-01 23:36 | 📈 Markets | [Trump Called Regional Leaders Hours Before Attack on Iran, Report Says](./markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md) |
 
 ## Desks
 
@@ -52,9 +52,9 @@ A December 30, 2026 post in Spanish invites followers to say what they would cho
 | 🪙 [**Crypto**](./crypto/) | 37 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 149 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 65 | 2027-01-02 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 17 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 27 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
-| 🚨 [**Breaking News**](./breaking-news/) | 23 | 2027-01-02 | High-priority developing stories and rapid market alerts. |
+| 🚨 [**Breaking News**](./breaking-news/) | 24 | 2027-01-02 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers

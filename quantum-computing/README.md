@@ -2,6 +2,56 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event](../quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md)
+<sub>2027-01-02 00:46 UTC</sub>
+
+The post announces QuantumNOW 2027 as a quantum industry conference and business platform in Tel Aviv. It lists topics and registration details but provides no independent evidence of speakers, outcomes, or technology claims.
+
+### [Source note: AWS promotes on-demand re:Invent 2026 session library](../quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md)
+<sub>2027-01-02 00:46 UTC</sub>
+
+A promotional post says AWS re:Invent 2026 sessions are available on demand, free, until March 15.
+
+### [PennyLane 2 beta demo compiles 176-qubit NIR spectroscopy circuit](../quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md)
+<sub>2027-01-02 00:45 UTC</sub>
+
+A December 2026 Xanadu demo uses PennyLane 2 beta to estimate and compile a 176-qubit near-infrared spectroscopy circuit. The reported resource figures come from vendor-authored material and are not independently verified.
+
+### [AWS Quick Post Describes Sam's Sales Pipeline Dashboard](../quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md)
+<sub>2027-01-02 00:41 UTC</sub>
+
+A December 17, 2026 post credits AWS Quick with helping a user named Sam organize his sales pipeline into a dashboard that flagged at-risk deals and set next-day priorities. The material includes a video link but no independent metrics or test conditions.
+
+### [PennyLane 2.0 open beta: vendor Q&A and Jan. 12 deep dive](../quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md)
+<sub>2027-01-02 00:41 UTC</sub>
+
+A Dec. 17, 2026 post said PennyLane 2.0 had entered open beta and invited questions for a Dec. 21 X session. A later Jan. 2, 2027 note says the team plans a Jan. 12 LinkedIn deep dive after the open beta.
+
+### [Source note: Xanadu hosts Jan. 12 LinkedIn Live on PennyLane 2.0](../quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md)
+<sub>2027-01-02 00:36 UTC</sub>
+
+A December 17, 2026 post announces a January 12, 2027 LinkedIn Live about PennyLane 2.0 with two Xanadu Senior Quantum Scientists. The available material is promotional and does not include feature, benchmark, or methodology details.
+
+### [Source note: AWS abbreviation quiz post from Dec 16, 2026](../quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md)
+<sub>2027-01-02 00:35 UTC</sub>
+
+A December 16, 2026 social post invited readers to count AWS abbreviations they know and share obscure ones in comments. It included a video link but no quiz answers or definitions.
+
+### [Liquid-crystal model links breast cancer cluster motion to survival](../quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md)
+<sub>2027-01-02 00:35 UTC</sub>
+
+A computational study models invasive breast cancer clusters as active nematic aggregates in aligned extracellular matrix. It reports that collective cluster motion, not cell division, shapes tumor structure and that less motion is associated with better patient survival.
+
+### [Source note: AWS Quick post describes automated sales meeting recaps](../quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md)
+<sub>2027-01-02 00:34 UTC</sub>
+
+A December 16, 2026 social post shows a sales representative using AWS Quick to draft meeting recaps and CRM updates after a client call. A December 21 AWS announcement expands the tool to lead scoring, outreach personalization, pipeline forecasting, and deal preparation.
+
+### [Qiskit video ranks quantum metaphors from S to F tier](../quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md)
+<sub>2027-01-02 00:34 UTC</sub>
+
+A Qiskit post promotes a video asking when quantum metaphors help and when they confuse. Its preview names quantum cats, spinning coins and quantum dish pods as examples.
+
 ### [NIST NCCoE finalizes SP 1800-41 for manufacturing cyber response](../quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md)
 <sub>2027-01-02 00:25 UTC</sub>
 

@@ -1,8 +1,320 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T00:27:19.557Z",
+ "updatedAt": "2027-01-02T00:47:47.686Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1583496609881137202",
+   "path": "quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md",
+   "title": "Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event",
+   "summary": "The post announces QuantumNOW 2027 as a quantum industry conference and business platform in Tel Aviv. It lists topics and registration details but provides no independent evidence of speakers, outcomes, or technology claims.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:46:57.546Z",
+   "sourceDate": "2026-12-18T14:50:11.740Z",
+   "modifiedAt": "2027-01-02T00:46:57.546Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/DtkaAeUGrf",
+    "https://t.co/n14DWjFIhR",
+    "https://www.nvidia.com/en-us/events/ces/",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://static.wixstatic.com/media/47316a_bbbee56c6a7b4d9d8a9151dd0475a2fc%7Emv2.png/v1/fit/w_2500,h_1330,al_c/47316a_bbbee56c6a7b4d9d8a9151dd0475a2fc%7Emv2.png"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md"
+  },
+  {
+   "id": "1583487558988337352",
+   "path": "quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md",
+   "title": "Source note: AWS promotes on-demand re:Invent 2026 session library",
+   "summary": "A promotional post says AWS re:Invent 2026 sessions are available on demand, free, until March 15.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:46:48.792Z",
+   "sourceDate": "2026-12-18T14:14:13.839Z",
+   "modifiedAt": "2027-01-02T00:46:48.792Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md"
+  },
+  {
+   "id": "1583482268607844362",
+   "path": "quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md",
+   "title": "PennyLane 2 beta demo compiles 176-qubit NIR spectroscopy circuit",
+   "summary": "A December 2026 Xanadu demo uses PennyLane 2 beta to estimate and compile a 176-qubit near-infrared spectroscopy circuit. The reported resource figures come from vendor-authored material and are not independently verified.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:45:49.413Z",
+   "sourceDate": "2026-12-18T13:53:12.514Z",
+   "modifiedAt": "2027-01-02T00:45:49.413Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://pennylane.ai/demos/pennylane2_NIR_spectroscopy?utm_source=twitter&utm_medium=social&utm_campaign=pl2_2026&utm_content=pennylane_demo",
+    "https://t.co/MhFASywxbe",
+    "https://t.co/n14DWjFIhR",
+    "https://t.co/2WUgfdX6LI"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HZ0BUWGbYAMRwJ5.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md"
+  },
+  {
+   "id": "1583182188772597922",
+   "path": "quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md",
+   "title": "AWS Quick Post Describes Sam's Sales Pipeline Dashboard",
+   "summary": "A December 17, 2026 post credits AWS Quick with helping a user named Sam organize his sales pipeline into a dashboard that flagged at-risk deals and set next-day priorities. The material includes a video link but no independent metrics or test conditions.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:41:40.483Z",
+   "sourceDate": "2026-12-17T18:00:47.906Z",
+   "modifiedAt": "2027-01-02T00:41:40.483Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md"
+  },
+  {
+   "id": "1583167800112054365",
+   "path": "quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md",
+   "title": "PennyLane 2.0 open beta: vendor Q&A and Jan. 12 deep dive",
+   "summary": "A Dec. 17, 2026 post said PennyLane 2.0 had entered open beta and invited questions for a Dec. 21 X session. A later Jan. 2, 2027 note says the team plans a Jan. 12 LinkedIn deep dive after the open beta.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:41:23.935Z",
+   "sourceDate": "2026-12-17T17:03:37.382Z",
+   "modifiedAt": "2027-01-02T00:41:23.935Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LXBB09RuwP"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md"
+  },
+  {
+   "id": "1583122952277467186",
+   "path": "quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md",
+   "title": "Source note: Xanadu hosts Jan. 12 LinkedIn Live on PennyLane 2.0",
+   "summary": "A December 17, 2026 post announces a January 12, 2027 LinkedIn Live about PennyLane 2.0 with two Xanadu Senior Quantum Scientists. The available material is promotional and does not include feature, benchmark, or methodology details.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:36:07.491Z",
+   "sourceDate": "2026-12-17T14:05:24.825Z",
+   "modifiedAt": "2027-01-02T00:36:07.491Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/n14DWjFIhR",
+    "https://t.co/LXBB09RuwP",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650171955151012"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HZuefH5aMAAT-Sr.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md"
+  },
+  {
+   "id": "1582850177000153108",
+   "path": "quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md",
+   "title": "Source note: AWS abbreviation quiz post from Dec 16, 2026",
+   "summary": "A December 16, 2026 social post invited readers to count AWS abbreviations they know and share obscure ones in comments. It included a video link but no quiz answers or definitions.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:35:32.490Z",
+   "sourceDate": "2026-12-16T20:01:30.131Z",
+   "modifiedAt": "2027-01-02T00:35:32.490Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md"
+  },
+  {
+   "id": "1582836259917930600",
+   "path": "quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md",
+   "title": "Liquid-crystal model links breast cancer cluster motion to survival",
+   "summary": "A computational study models invasive breast cancer clusters as active nematic aggregates in aligned extracellular matrix. It reports that collective cluster motion, not cell division, shapes tumor structure and that less motion is associated with better patient survival.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:35:24.659Z",
+   "sourceDate": "2026-12-16T19:06:12.040Z",
+   "modifiedAt": "2027-01-02T00:35:24.659Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://journals.aps.org/prx/abstract/10.1103/z8gf-q6rh",
+    "https://t.co/cEJF9SQ06S",
+    "https://t.co/rzqaSIXBT5",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585333110999097374"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md"
+  },
+  {
+   "id": "1582819933656449264",
+   "path": "quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md",
+   "title": "Source note: AWS Quick post describes automated sales meeting recaps",
+   "summary": "A December 16, 2026 social post shows a sales representative using AWS Quick to draft meeting recaps and CRM updates after a client call. A December 21 AWS announcement expands the tool to lead scoring, outreach personalization, pipeline forecasting, and deal preparation.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:34:53.690Z",
+   "sourceDate": "2026-12-16T18:01:19.556Z",
+   "modifiedAt": "2027-01-02T00:34:53.690Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/M8glMUFZVR"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md"
+  },
+  {
+   "id": "1582806074371608647",
+   "path": "quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md",
+   "title": "Qiskit video ranks quantum metaphors from S to F tier",
+   "summary": "A Qiskit post promotes a video asking when quantum metaphors help and when they confuse. Its preview names quantum cats, spinning coins and quantum dish pods as examples.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:34:32.571Z",
+   "sourceDate": "2026-12-16T17:06:15.245Z",
+   "modifiedAt": "2027-01-02T00:34:32.571Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [
+    "https://t.co/Qq63KEPKh0",
+    "https://t.co/ISpW9Fc0R3",
+    "https://t.co/Qla2D9BIJm"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HZrLIy5XMAAE1sr.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md"
+  },
+  {
+   "id": "1588347354774507594",
+   "path": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "title": "Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads",
+   "summary": "Arm says its AGI CPU is designed to coordinate multiple AI agents in parallel and improve rack-level data-center output. The supplied material includes no specifications, availability, or independent test results.",
+   "desk": "ai",
+   "date": "2027-01-01T00:05:19.445Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/gyrRytYHqd",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587666670678442095",
+    "https://t.co/LXBB09RuwP",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "image": {
+    "url": "https://live.staticflickr.com/4190/33721186053_e0d41fb5a2_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/33721186053",
+    "credit": "ITU Briefing on Artificial Intelligence (AI) for Good by ITU Pictures (CC BY 2.0)"
+   },
+   "sourceDate": "2027-01-01T00:05:19.445Z",
+   "modifiedAt": "2027-01-02T00:33:57.319Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md"
+  },
+  {
+   "id": "1588376324823715983",
+   "path": "ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "title": "China post voices long-term confidence in U.S. tech rivalry",
+   "summary": "A January 1, 2027 post says China is confident it will eventually prevail in a technology dominance contest with the United States, while remaining cautious in the near term and planning a response. The post credits an illustration to Cornelia Li and includes a link.",
+   "desk": "ai",
+   "date": "2027-01-01T02:00:26.443Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/a9FRjRBLdb",
+    "https://t.co/LmWsgMwcy9",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588599575621533768"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/8664/30466627572_6ab18c4125_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30466627572",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2027-01-01T02:00:26.443Z",
+   "modifiedAt": "2027-01-02T00:33:47.442Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md"
+  },
+  {
+   "id": "1588407515568279734",
+   "path": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "title": "Preskill says OpenAI proof could settle 1997 naked-singularity bet",
+   "summary": "John Preskill said an OpenAI proof about naked singularities could win a 1997 bet with Kip Thorne and Stephen Hawking, with the loser's concession embroidered on clothing.",
+   "desk": "ai",
+   "date": "2027-01-01T04:04:22.896Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/E0Y4WD8Cax"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/5628/30284645320_6c22cf0fa5_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284645320",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2027-01-01T04:04:22.896Z",
+   "modifiedAt": "2027-01-02T00:33:08.436Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md"
+  },
+  {
+   "id": "1588457107110232176",
+   "path": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "title": "Anthropic says Claude user data was unintentionally shared with Sift",
+   "summary": "Anthropic acknowledged that chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift; its CTO apologized and outlined privacy steps.",
+   "desk": "ai",
+   "date": "2027-01-01T07:21:26.441Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587666670678442095",
+    "https://t.co/LXBB09RuwP",
+    "https://t.co/sooEKmuTFK"
+   ],
+   "rev": 3,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://live.staticflickr.com/805/41281346051_6acbb8f9da_b.jpg",
+    "page": "https://www.flickr.com/photos/147131183@N04/41281346051",
+    "credit": "data security privacy by Book Catalog (CC BY 2.0)"
+   },
+   "sourceDate": "2027-01-01T07:21:26.441Z",
+   "modifiedAt": "2027-01-02T00:32:57.560Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md"
+  },
   {
    "id": "1587666670678442095",
    "path": "ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md",
@@ -830,26 +1142,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-caixin-says-china-s-economic-problems-are-increasingly-structura-835701.md"
   },
   {
-   "id": "1588457107110232176",
-   "path": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
-   "title": "Anthropic Admits Unintentional Sharing of Claude User Data With Sift",
-   "summary": "The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication.",
-   "desk": "ai",
-   "date": "2027-01-01T07:21:26.441Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "rev": 2,
-   "channel": "bwb-news",
-   "image": {
-    "url": "https://live.staticflickr.com/805/41281346051_6acbb8f9da_b.jpg",
-    "page": "https://www.flickr.com/photos/147131183@N04/41281346051",
-    "credit": "data security privacy by Book Catalog (CC BY 2.0)"
-   },
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md"
-  },
-  {
    "id": "1588456102843129859",
    "path": "stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
    "title": "UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery",
@@ -956,25 +1248,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2027-01-01-sberbank-launches-ruble-pegged-rubs-token-on-ethereum-144851.md"
   },
   {
-   "id": "1588407515568279734",
-   "path": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
-   "title": "John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities",
-   "summary": "John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing.",
-   "desk": "ai",
-   "date": "2027-01-01T04:04:22.896Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/5628/30284645320_6c22cf0fa5_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30284645320",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md"
-  },
-  {
    "id": "1588406520767451250",
    "path": "markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md",
    "title": "Post claims 2026's top US ETF turned $1,000 into over $44,000",
@@ -1051,27 +1324,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2027-01-01-trump-blasts-canada-over-trade-and-defends-tariffs-283156.md"
   },
   {
-   "id": "1588376324823715983",
-   "path": "ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
-   "title": "China confident of prevailing in tech dominance battle with America",
-   "summary": "A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back.",
-   "desk": "ai",
-   "date": "2027-01-01T02:00:26.443Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://t.co/a9FRjRBLdb"
-   ],
-   "image": {
-    "url": "https://live.staticflickr.com/8664/30466627572_6ab18c4125_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30466627572",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md"
-  },
-  {
    "id": "1588376312488263822",
    "path": "markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "title": "Iran foreign minister warns US threats target whole region",
@@ -1085,28 +1337,6 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md"
-  },
-  {
-   "id": "1588347354774507594",
-   "path": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
-   "title": "Arm Designs AGI CPU for Rack-Level Agentic AI Workloads",
-   "summary": "Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI.",
-   "desk": "ai",
-   "date": "2027-01-01T00:05:19.445Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://t.co/gyrRytYHqd"
-   ],
-   "rev": 2,
-   "channel": "ai-news",
-   "image": {
-    "url": "https://live.staticflickr.com/4190/33721186053_e0d41fb5a2_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/33721186053",
-    "credit": "ITU Briefing on Artificial Intelligence (AI) for Good by ITU Pictures (CC BY 2.0)"
-   },
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md"
   },
   {
    "id": "1588347105200701458",

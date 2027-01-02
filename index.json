@@ -1,10 +1,122 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T00:27:19.557Z",
+ "updatedAt": "2027-01-02T00:47:47.686Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md",
+   "publishedAt": "2027-01-02T00:46:57.546Z",
+   "excerpt": "The post announces QuantumNOW 2027 as a quantum industry conference and business platform in Tel Aviv. It lists topics and registration details but provides no independent evidence of speakers, outcomes, or technology claims."
+  },
+  {
+   "title": "Source note: AWS promotes on-demand re:Invent 2026 session library",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md",
+   "publishedAt": "2027-01-02T00:46:48.792Z",
+   "excerpt": "A promotional post says AWS re:Invent 2026 sessions are available on demand, free, until March 15."
+  },
+  {
+   "title": "PennyLane 2 beta demo compiles 176-qubit NIR spectroscopy circuit",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md",
+   "publishedAt": "2027-01-02T00:45:49.413Z",
+   "excerpt": "A December 2026 Xanadu demo uses PennyLane 2 beta to estimate and compile a 176-qubit near-infrared spectroscopy circuit. The reported resource figures come from vendor-authored material and are not independently verified."
+  },
+  {
+   "title": "AWS Quick Post Describes Sam's Sales Pipeline Dashboard",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md",
+   "publishedAt": "2027-01-02T00:41:40.483Z",
+   "excerpt": "A December 17, 2026 post credits AWS Quick with helping a user named Sam organize his sales pipeline into a dashboard that flagged at-risk deals and set next-day priorities. The material includes a video link but no independent metrics or test conditions."
+  },
+  {
+   "title": "PennyLane 2.0 open beta: vendor Q&A and Jan. 12 deep dive",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md",
+   "publishedAt": "2027-01-02T00:41:23.935Z",
+   "excerpt": "A Dec. 17, 2026 post said PennyLane 2.0 had entered open beta and invited questions for a Dec. 21 X session. A later Jan. 2, 2027 note says the team plans a Jan. 12 LinkedIn deep dive after the open beta."
+  },
+  {
+   "title": "Source note: Xanadu hosts Jan. 12 LinkedIn Live on PennyLane 2.0",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md",
+   "publishedAt": "2027-01-02T00:36:07.491Z",
+   "excerpt": "A December 17, 2026 post announces a January 12, 2027 LinkedIn Live about PennyLane 2.0 with two Xanadu Senior Quantum Scientists. The available material is promotional and does not include feature, benchmark, or methodology details."
+  },
+  {
+   "title": "Source note: AWS abbreviation quiz post from Dec 16, 2026",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md",
+   "publishedAt": "2027-01-02T00:35:32.490Z",
+   "excerpt": "A December 16, 2026 social post invited readers to count AWS abbreviations they know and share obscure ones in comments. It included a video link but no quiz answers or definitions."
+  },
+  {
+   "title": "Liquid-crystal model links breast cancer cluster motion to survival",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md",
+   "publishedAt": "2027-01-02T00:35:24.659Z",
+   "excerpt": "A computational study models invasive breast cancer clusters as active nematic aggregates in aligned extracellular matrix. It reports that collective cluster motion, not cell division, shapes tumor structure and that less motion is associated with better patient survival."
+  },
+  {
+   "title": "Source note: AWS Quick post describes automated sales meeting recaps",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md",
+   "publishedAt": "2027-01-02T00:34:53.690Z",
+   "excerpt": "A December 16, 2026 social post shows a sales representative using AWS Quick to draft meeting recaps and CRM updates after a client call. A December 21 AWS announcement expands the tool to lead scoring, outreach personalization, pipeline forecasting, and deal preparation."
+  },
+  {
+   "title": "Qiskit video ranks quantum metaphors from S to F tier",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md",
+   "publishedAt": "2027-01-02T00:34:32.571Z",
+   "excerpt": "A Qiskit post promotes a video asking when quantum metaphors help and when they confuse. Its preview names quantum cats, spinning coins and quantum dish pods as examples."
+  },
+  {
+   "title": "Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
+   "publishedAt": "2027-01-01T00:05:19.445Z",
+   "excerpt": "Arm says its AGI CPU is designed to coordinate multiple AI agents in parallel and improve rack-level data-center output. The supplied material includes no specifications, availability, or independent test results."
+  },
+  {
+   "title": "China post voices long-term confidence in U.S. tech rivalry",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
+   "publishedAt": "2027-01-01T02:00:26.443Z",
+   "excerpt": "A January 1, 2027 post says China is confident it will eventually prevail in a technology dominance contest with the United States, while remaining cautious in the near term and planning a response. The post credits an illustration to Cornelia Li and includes a link."
+  },
+  {
+   "title": "Preskill says OpenAI proof could settle 1997 naked-singularity bet",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
+   "publishedAt": "2027-01-01T04:04:22.896Z",
+   "excerpt": "John Preskill said an OpenAI proof about naked singularities could win a 1997 bet with Kip Thorne and Stephen Hawking, with the loser's concession embroidered on clothing."
+  },
+  {
+   "title": "Anthropic says Claude user data was unintentionally shared with Sift",
+   "category": "ai",
+   "filePath": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
+   "publishedAt": "2027-01-01T07:21:26.441Z",
+   "excerpt": "Anthropic acknowledged that chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift; its CTO apologized and outlined privacy steps."
+  },
   {
    "title": "Source note: Spanish poll asks what to prioritize in next year's laptop",
    "category": "ai",
@@ -294,14 +406,6 @@
    "excerpt": "The outlet said short-term demand support alone will not be enough. Economist Michael Pettis agreed that stimulus has limits in addressing deeper imbalances."
   },
   {
-   "title": "Anthropic Admits Unintentional Sharing of Claude User Data With Sift",
-   "category": "ai",
-   "filePath": "ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md",
-   "publishedAt": "2027-01-01T07:21:26.441Z",
-   "excerpt": "The company said chat titles, page addresses and possibly prompt text reached fraud-detection firm Sift, and its CTO apologized for slow communication."
-  },
-  {
    "title": "UK Tesla Buyers Can Now Get Admiral Insurance in the App at Delivery",
    "category": "stocks",
    "filePath": "stocks/2027-01-01-uk-tesla-buyers-can-now-get-admiral-insurance-in-the-app-at-deli-129859.md",
@@ -358,14 +462,6 @@
    "excerpt": "Sberbank has launched RUBS, a ruble-pegged token, on Ethereum. The token can be traded for crypto through Whitebird, while Sberbank retains powers to freeze wallets, restrict transfers and burn tokens."
   },
   {
-   "title": "John Preskill says OpenAI proof could settle 1997 bet with Thorne over naked singularities",
-   "category": "ai",
-   "filePath": "ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-john-preskill-says-openai-proof-could-settle-1997-bet-with-thorn-279734.md",
-   "publishedAt": "2027-01-01T04:04:22.896Z",
-   "excerpt": "John Preskill says OpenAI’s proof on naked singularities could settle a 1997 bet with Kip Thorne that he and Thorne made with Stephen Hawking, the loser’s concession to be embroidered on clothing."
-  },
-  {
    "title": "Post claims 2026's top US ETF turned $1,000 into over $44,000",
    "category": "markets",
    "filePath": "markets/2027-01-01-post-claims-2026-s-top-us-etf-turned-1-000-into-over-44-000-451250.md",
@@ -406,28 +502,12 @@
    "excerpt": "President Trump criticized Canada for taking advantage of the United States and defended his hard-hitting tariffs, saying the United States loses 90 billion a year with Canada and provides free military service."
   },
   {
-   "title": "China confident of prevailing in tech dominance battle with America",
-   "category": "ai",
-   "filePath": "ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-china-confident-of-prevailing-in-tech-dominance-battle-with-amer-715983.md",
-   "publishedAt": "2027-01-01T02:00:26.443Z",
-   "excerpt": "A post says China is confident it will eventually prevail in a battle for tech dominance with America, but for now is wary of getting mauled and is plotting how to fight back."
-  },
-  {
    "title": "Iran foreign minister warns US threats target whole region",
    "category": "markets",
    "filePath": "markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-01-iran-foreign-minister-warns-us-threats-target-whole-region-263822.md",
    "publishedAt": "2027-01-01T02:00:23.502Z",
    "excerpt": "Iran's foreign minister wrote on X on Thursday that any US threat is against the whole region and said the country is \"locked and loaded.\" The post followed a New York Times report that Trump is considering renewed strikes."
-  },
-  {
-   "title": "Arm Designs AGI CPU for Rack-Level Agentic AI Workloads",
-   "category": "ai",
-   "filePath": "ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md",
-   "publishedAt": "2027-01-01T00:05:19.445Z",
-   "excerpt": "Arm said it designed the Arm AGI CPU to coordinate multiple AI agents in parallel and help data centers get more work out of each rack. A linked EE Times piece explores why CPU performance per watt matters for agentic AI."
   },
   {
    "title": "Libya's oil output lags target as pipeline shutdowns delay recovery",
@@ -724,86 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-palestinians-fear-al-aqsa-measures-have-become-entrenched-278824.md",
    "publishedAt": "2026-12-31T04:00:51.180Z",
    "excerpt": "Palestinians familiar with Al-Aqsa's affairs say extreme measures from the previous Israeli government have become the new reality at the mosque, with tacit backing allegedly coming from Arab states and the international community."
-  },
-  {
-   "title": "Bill Gates gave $10.2 billion to new nonprofit, tax filing says",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-bill-gates-gave-10-2-billion-to-new-nonprofit-tax-filing-says-979822.md",
-   "publishedAt": "2026-12-31T03:58:51.078Z",
-   "excerpt": "According to its tax filing, Bill Gates quietly gave $10.2 billion to a new nonprofit with zero employees, which made just one $5 million grant last year."
-  },
-  {
-   "title": "Papuan leaders call for peace talks amid recent unrest",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-papuan-leaders-call-for-peace-talks-amid-recent-unrest-347172.md",
-   "publishedAt": "2026-12-31T03:55:51.052Z",
-   "excerpt": "Papuan leaders have publicly called for peace talks to address the underlying causes of decades‑long violence in Indonesia’s Papua region, where recent unrest has killed at least 62 people and displaced more than 11,000."
-  },
-  {
-   "title": "Bittensor Halts Network After $39M TAO Theft, $14.3M Recovered",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-bittensor-halts-network-after-39m-tao-theft-14-3m-recovered-278243.md",
-   "publishedAt": "2026-12-31T03:00:54.270Z",
-   "excerpt": "Bittensor halted its network after an estimated $39 million in TAO was stolen. Co-founder Jacob Steeves said the attacker exploited a flaw in third-party tool RISC Zero at the wallet layer, not in Bittensor's core code."
-  },
-  {
-   "title": "Iranian Regime Using Measured Force in Strait of Hormuz Shipping Attacks",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-iranian-regime-using-measured-force-in-strait-of-hormuz-shipping-652891.md",
-   "publishedAt": "2026-12-31T02:04:50.476Z",
-   "excerpt": "A new report states that the Iranian regime is using measured force in attacks on commercial shipping in the Strait of Hormuz. The post says the aim is to degrade US political will and achieve war aims while avoiding major combat operations."
-  },
-  {
-   "title": "EgyptAir Flight MS985 Reportedly Received Security Threat Before JFK Landing",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md",
-   "publishedAt": "2026-12-31T02:00:54.337Z",
-   "excerpt": "EgyptAir Flight MS985 from Cairo reportedly received a security threat warning before landing safely at New York’s JFK Airport, where it was directed to a remote area. The NYPD bomb squad reportedly responded, though EgyptAir, the Port Authority and the NYPD have not officially confirmed the incident."
-  },
-  {
-   "title": "NSA urges faster switch to new encryption tools amid AI concerns",
-   "category": "ai",
-   "filePath": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
-   "publishedAt": "2026-12-31T02:00:51.647Z",
-   "excerpt": "The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security."
-  },
-  {
-   "title": "BYD rises on China’s 2027 EV purchase subsidies",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
-   "publishedAt": "2026-12-31T01:33:50.511Z",
-   "excerpt": "BYD traded at CNY 77.93, up 5.30%, on December 30, 2026, with China’s 2027 EV purchase subsidies cited as a driver. Morningstar reported the new subsidies sent Chinese EV stocks higher that day."
-  },
-  {
-   "title": "Fujitsu Plans $1.85 Billion Quantum Computing Investment",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
-   "publishedAt": "2026-12-31T01:05:50.465Z",
-   "excerpt": "Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT."
-  },
-  {
-   "title": "Kim Jong Un Says North Korea Open to Better US Ties",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-kim-jong-un-says-north-korea-open-to-better-us-ties-848778.md",
-   "publishedAt": "2026-12-31T00:04:50.476Z",
-   "excerpt": "Kim Jong Un said he has \"good feelings\" toward Trump and described their personal relationship as excellent. He added that North Korea is open to better ties with the US if Washington respects its status and ends its hostile policy."
-  },
-  {
-   "title": "Freedom Broker initiates two aluminum stocks at Buy",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
-   "publishedAt": "2026-12-31T00:03:50.436Z",
-   "excerpt": "Freedom Broker initiated coverage of Century Aluminum and Kaiser Aluminum at Buy, with price targets of $39 and $137, respectively. The post also said both stocks were lower at 1:00 PM PT, with CENX at $26.67 and KALU at $103.01."
   }
  ]
 }
