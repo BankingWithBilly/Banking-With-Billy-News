@@ -1,8 +1,195 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T06:08:07.184Z",
+ "updatedAt": "2027-01-02T13:46:04.348Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1583544945426309182",
+   "path": "quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md",
+   "title": "AWS re:Invent 2026 stories frame AI agents, robots and data foundations",
+   "summary": "The source post and linked AWS page collect executive customer stories about AI in physical and enterprise settings. They include self-reported metrics and no independent verification.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T13:43:00.651Z",
+   "sourceDate": "2026-12-18T18:02:15.832Z",
+   "modifiedAt": "2027-01-02T13:43:00.651Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://aws.amazon.com/solutions/case-studies/re-invent-customer-stories/?sc_channel=sm&sc_publisher=TWITTER&sc_country=global&sc_geo=GLOBAL&sc_outcome=awareness&trk=82783107-e293-4ddd-8053-42ca8a2c66b3&linkId=1058778889",
+    "https://t.co/SQATlbPAPg",
+    "https://t.co/5VVpMhMSSh",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583544945426309182"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1583544945426309182",
+   "image": {
+    "url": "https://live.staticflickr.com/65535/50399541811_64d47ac3d6_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/50399541811",
+    "credit": "Scaling Quantum Computing: 17 Years of Rose's Law by jurvetson (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md"
+  },
+  {
+   "id": "1587438603963867229",
+   "path": "ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "title": "Minus Zero, Indian self-driving startup, shuts down after five years",
+   "summary": "A Dec. 29, 2026 post says Minus Zero is closing after five years. Co-founder Gagandeep Reehal cited a 20-person team and $3 million against competitors spending hundreds of millions.",
+   "desk": "ai",
+   "date": "2026-12-29T11:54:16.368Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/5VVpMhMSSh",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://t.co/LXBB09RuwP"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/1910/30030748197_51724fa0ed_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30030748197",
+    "credit": "ITU-WHO Workshop on Artificial intelligence for Health by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T11:54:16.368Z",
+   "modifiedAt": "2027-01-02T13:34:11.232Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md"
+  },
+  {
+   "id": "1587529724794642463",
+   "path": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "title": "Alex Jones makes unverified AI theft and scanner claims",
+   "summary": "A December 29, 2026 post reports Alex Jones alleged Google AI code theft and a hidden Anthropic scanner in Claude, without evidence.",
+   "desk": "ai",
+   "date": "2026-12-29T17:56:21.267Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/5444/30284651450_612d7298ef_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30284651450",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T17:56:21.267Z",
+   "modifiedAt": "2027-01-02T13:33:34.872Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md"
+  },
+  {
+   "id": "1587591394695061666",
+   "path": "ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "title": "Goldman forecasts $500B AI investment rise in 2027",
+   "summary": "A December 29, 2026 post says Goldman expects AI investment to rise by $500 billion in 2027, reaching a $1.4 trillion annual pace. The expected increase is only slightly below the $550 billion increase projected for 2026.",
+   "desk": "ai",
+   "date": "2026-12-29T22:01:24.517Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://t.co/56xFPqmIU9",
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/1801/43267970922_94ebb5b7e6.jpg",
+    "page": "https://www.flickr.com/photos/158301585@N08/43267970922",
+    "credit": "Artificial Intelligence - Resembling Human Brain by deepakiqlect (CC BY-SA 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T22:01:24.517Z",
+   "modifiedAt": "2027-01-02T13:33:25.850Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md"
+  },
+  {
+   "id": "1587591398687772717",
+   "path": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "title": "Moorhead questions undisclosed test in ANT Claude app",
+   "summary": "Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing a hidden test is not, especially for a company selling safety. The post includes a video link but no test details or independent evidence.",
+   "desk": "ai",
+   "date": "2026-12-29T22:01:25.469Z",
+   "tickers": [
+    "ANT"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LXBB09RuwP"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/8620/29951929354_32054530e7_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/29951929354",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T22:01:25.469Z",
+   "modifiedAt": "2027-01-02T13:33:17.258Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md"
+  },
+  {
+   "id": "1587612034176909536",
+   "path": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "title": "Five quantum stocks span hardware and software, revenue still limited",
+   "summary": "A Dec. 29, 2026 post names five quantum computing stocks and stresses limited commercial revenue, cash burn and engineering risks; later Xanadu items show continued sector hiring and commercialization talk.",
+   "desk": "quantum-computing",
+   "date": "2026-12-29T23:23:25.353Z",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "QNT",
+    "IBM",
+    "GOOGL",
+    "MSFT"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/5VVpMhMSSh",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://t.co/56xFPqmIU9"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/4444/37777719711_79fd49a157_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/37777719711",
+    "credit": "A quantum computing primer by Scott Aaronson by jurvetson (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T23:23:25.353Z",
+   "modifiedAt": "2027-01-02T13:33:09.025Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md"
+  },
+  {
+   "id": "1587972759638638625",
+   "path": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "title": "Wrongful death suit alleges ChatGPT and OpenAI liability in Alabama",
+   "summary": "A Dec. 30, 2026 post reports an Alabama wrongful death lawsuit naming ChatGPT and OpenAI and citing disturbing chatbot messages; it does not include court filings or independent verification.",
+   "desk": "ai",
+   "date": "2026-12-30T23:16:49.005Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/kLyOpYCmzf",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://t.co/56xFPqmIU9",
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/5350/30495671441_8ffef49d47_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30495671441",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-30T23:16:49.005Z",
+   "modifiedAt": "2027-01-02T13:29:55.756Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
+  },
   {
    "id": "1583513735442726912",
    "path": "quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md",
@@ -2590,27 +2777,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-30.md"
   },
   {
-   "id": "1587972759638638625",
-   "path": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
-   "title": "Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death",
-   "summary": "A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her.",
-   "desk": "ai",
-   "date": "2026-12-30T23:16:49.005Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://t.co/kLyOpYCmzf"
-   ],
-   "image": {
-    "url": "https://live.staticflickr.com/5350/30495671441_8ffef49d47_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30495671441",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
-  },
-  {
    "id": "1587953884268208198",
    "path": "markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
    "title": "Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription",
@@ -3266,74 +3432,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2026-12-29.md"
   },
   {
-   "id": "1587612034176909536",
-   "path": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
-   "title": "Five quantum computing stocks to know",
-   "summary": "The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain.",
-   "desk": "quantum-computing",
-   "date": "2026-12-29T23:23:25.353Z",
-   "tickers": [
-    "IONQ",
-    "RGTI",
-    "QBTS",
-    "QUBT",
-    "QNT",
-    "IBM",
-    "GOOGL",
-    "MSFT"
-   ],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/4444/37777719711_79fd49a157_b.jpg",
-    "page": "https://www.flickr.com/photos/44124348109@N01/37777719711",
-    "credit": "A quantum computing primer by Scott Aaronson by jurvetson (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md"
-  },
-  {
-   "id": "1587591398687772717",
-   "path": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
-   "title": "Patrick Moorhead criticizes hidden test in ANT's Claude desktop app",
-   "summary": "Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety.",
-   "desk": "ai",
-   "date": "2026-12-29T22:01:25.469Z",
-   "tickers": [
-    "ANT"
-   ],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/8620/29951929354_32054530e7_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/29951929354",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md"
-  },
-  {
-   "id": "1587591394695061666",
-   "path": "ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
-   "title": "Goldman expects AI investment to rise $500B in 2027",
-   "summary": "Goldman expects AI investment to rise another $500 billion in 2027, to a $1.4 trillion annual pace. The post says that increase is only slightly less than the $550 billion increase in 2026.",
-   "desk": "ai",
-   "date": "2026-12-29T22:01:24.517Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/1801/43267970922_94ebb5b7e6.jpg",
-    "page": "https://www.flickr.com/photos/158301585@N08/43267970922",
-    "credit": "Artificial Intelligence - Resembling Human Brain by deepakiqlect (CC BY-SA 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md"
-  },
-  {
    "id": "1587585094787399842",
    "path": "markets/2026-12-29-ai-concerns-weigh-on-us-stocks-as-s-p-500-flashes-death-cross-399842.md",
    "title": "AI concerns weigh on US stocks as S&P 500 flashes death cross",
@@ -3448,25 +3546,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-mike-waltz-defends-u-s-military-action-against-cuba-at-u-n-922876.md"
   },
   {
-   "id": "1587529724794642463",
-   "path": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
-   "title": "Alex Jones alleges Google AI code theft and Anthropic scanner",
-   "summary": "Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities.",
-   "desk": "ai",
-   "date": "2026-12-29T17:56:21.267Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/5444/30284651450_612d7298ef_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30284651450",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md"
-  },
-  {
    "id": "1587528970176307352",
    "path": "stocks/2026-12-29-federal-judge-blocks-cftc-approval-of-u-s-stock-perpetual-future-307352.md",
    "title": "Federal Judge Blocks CFTC Approval of U.S. Stock Perpetual Futures",
@@ -3562,25 +3641,6 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-29-kremlin-says-trump-did-not-tell-putin-about-us-strikes-on-cuba-i-268746.md"
-  },
-  {
-   "id": "1587438603963867229",
-   "path": "ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
-   "title": "Indian self-driving startup Minus Zero shuts down after five years",
-   "summary": "Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve.",
-   "desk": "ai",
-   "date": "2026-12-29T11:54:16.368Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/1910/30030748197_51724fa0ed_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30030748197",
-    "credit": "ITU-WHO Workshop on Artificial intelligence for Health by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md"
   },
   {
    "id": "1587428140286738554",

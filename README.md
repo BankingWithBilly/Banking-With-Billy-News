@@ -5,18 +5,25 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-435 articles · last updated 2027-01-02 06:08 UTC
+436 articles · last updated 2027-01-02 13:46 UTC
 
 </div>
 
 ## Top story
-### [Xanadu seeks metrology engineer for photonic quantum hardware](./quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md)
-Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabrication Process Engineering team; its Jan. 1, 2027 Year in Review followed.
+### [AWS re:Invent 2026 stories frame AI agents, robots and data foundations](./quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md)
+The source post and linked AWS page collect executive customer stories about AI in physical and enterprise settings. They include self-reported metrics and no independent verification.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-02 13:34 | 🤖 AI | [Minus Zero, Indian self-driving startup, shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
+| 01-02 13:33 | 🤖 AI | [Alex Jones makes unverified AI theft and scanner claims](./ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md) |
+| 01-02 13:33 | 🤖 AI | [Goldman forecasts $500B AI investment rise in 2027](./ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md) |
+| 01-02 13:33 | 🤖 AI | [Moorhead questions undisclosed test in ANT Claude app](./ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md) |
+| 01-02 13:33 | ⚛️ Quantum Computing | [Five quantum stocks span hardware and software, revenue still limited](./quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md) |
+| 01-02 13:29 | 🤖 AI | [Wrongful death suit alleges ChatGPT and OpenAI liability in Alabama](./ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md) |
+| 01-02 06:05 | ⚛️ Quantum Computing | [Xanadu seeks metrology engineer for photonic quantum hardware](./quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md) |
 | 01-02 06:05 | ⚛️ Quantum Computing | [AWS Quick adds year-in-review recap skill](./quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md) |
 | 01-02 06:04 | ⚛️ Quantum Computing | [Xanadu CEO frames quantum shift from investing to building](./quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md) |
 | 01-02 05:57 | 🤖 AI | [Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards](./ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md) |
@@ -35,13 +42,6 @@ Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabricatio
 | 01-02 00:57 | ⚛️ Quantum Computing | [Moth and Quantinuum test quantum Go on Helios against classical results](./quantum-computing/2027-01-02-moth-and-quantinuum-test-quantum-go-on-helios-against-classical-231350.md) |
 | 01-02 00:55 | ⚛️ Quantum Computing | [Quantum networking hardware and network integration differ](./quantum-computing/2027-01-02-quantum-networking-hardware-and-network-integration-differ-227557.md) |
 | 01-02 00:52 | 🤖 AI | [Virginia declares emergency over cyberattacks on agencies](./ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md) |
-| 01-02 00:51 | 🤖 AI | [David Sacks calls AI vision exciting, denies 'WokeBots' risk](./ai/2026-12-31-david-sacks-calls-ai-vision-exciting-says-no-wokebots-risk-634296.md) |
-| 01-02 00:51 | 🤖 AI | [CoreWeave launches Forge platform with ARIA agent for automated AI experiment loops](./ai/2026-12-31-coreweave-introduces-forge-and-aria-for-ai-experiment-loops-536286.md) |
-| 01-02 00:50 | 🤖 AI | [Unverified Grok 5 claim cites SpaceX and Tesla benchmark lead](./ai/2026-12-31-grok-5-tops-frontier-models-on-spacex-and-tesla-engineering-benc-199715.md) |
-| 01-02 00:50 | 🤖 AI | [SpaceX 2026 post cites 136 Falcon missions, five Starship flights](./ai/2026-12-31-spacex-reports-136-falcon-missions-and-five-starship-flights-in-406216.md) |
-| 01-02 00:50 | 🤖 AI | [Anthropic engineering lead apologizes for two privacy incidents](./ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md) |
-| 01-02 00:46 | ⚛️ Quantum Computing | [Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event](./quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md) |
-| 01-02 00:46 | ⚛️ Quantum Computing | [Source note: AWS promotes on-demand re:Invent 2026 session library](./quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md) |
 
 ## Desks
 
@@ -52,7 +52,7 @@ Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabricatio
 | 🪙 [**Crypto**](./crypto/) | 37 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 149 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 65 | 2027-01-02 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 39 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 40 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 24 | 2027-01-02 | High-priority developing stories and rapid market alerts. |
 | 🗞️ [**Daily Recaps**](./daily-recaps/) | 8 | 2027-01-01 | End-of-day summaries, market wraps, and daily broadcast digests. |

@@ -2,6 +2,16 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [AWS re:Invent 2026 stories frame AI agents, robots and data foundations](../quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md)
+<sub>2027-01-02 13:43 UTC</sub>
+
+The source post and linked AWS page collect executive customer stories about AI in physical and enterprise settings. They include self-reported metrics and no independent verification.
+
+### [Five quantum stocks span hardware and software, revenue still limited](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
+<sub>2026-12-29 23:23 UTC</sub>
+
+A Dec. 29, 2026 post names five quantum computing stocks and stresses limited commercial revenue, cash burn and engineering risks; later Xanadu items show continued sector hiring and commercialization talk.
+
 ### [Xanadu seeks metrology engineer for photonic quantum hardware](../quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md)
 <sub>2027-01-02 06:05 UTC</sub>
 
@@ -171,11 +181,6 @@ NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 
 <sub>2026-12-30 15:43 UTC</sub>
 
 A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography.
-
-### [Five quantum computing stocks to know](../quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md)
-<sub>2026-12-29 23:23 UTC</sub>
-
-The post lists five quantum computing stocks and notes that while the technology could become a major computing layer, commercial revenue is limited and risks such as cash burn and engineering challenges remain.
 
 ### [IonQ to join S&P MidCap 400 on January 4; shares up 15%](../quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
 <sub>2026-12-29 15:16 UTC</sub>

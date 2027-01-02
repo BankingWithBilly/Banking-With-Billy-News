@@ -1,10 +1,66 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T06:08:07.184Z",
+ "updatedAt": "2027-01-02T13:46:04.348Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "AWS re:Invent 2026 stories frame AI agents, robots and data foundations",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md",
+   "publishedAt": "2027-01-02T13:43:00.651Z",
+   "excerpt": "The source post and linked AWS page collect executive customer stories about AI in physical and enterprise settings. They include self-reported metrics and no independent verification."
+  },
+  {
+   "title": "Minus Zero, Indian self-driving startup, shuts down after five years",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md",
+   "publishedAt": "2026-12-29T11:54:16.368Z",
+   "excerpt": "A Dec. 29, 2026 post says Minus Zero is closing after five years. Co-founder Gagandeep Reehal cited a 20-person team and $3 million against competitors spending hundreds of millions."
+  },
+  {
+   "title": "Alex Jones makes unverified AI theft and scanner claims",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md",
+   "publishedAt": "2026-12-29T17:56:21.267Z",
+   "excerpt": "A December 29, 2026 post reports Alex Jones alleged Google AI code theft and a hidden Anthropic scanner in Claude, without evidence."
+  },
+  {
+   "title": "Goldman forecasts $500B AI investment rise in 2027",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md",
+   "publishedAt": "2026-12-29T22:01:24.517Z",
+   "excerpt": "A December 29, 2026 post says Goldman expects AI investment to rise by $500 billion in 2027, reaching a $1.4 trillion annual pace. The expected increase is only slightly below the $550 billion increase projected for 2026."
+  },
+  {
+   "title": "Moorhead questions undisclosed test in ANT Claude app",
+   "category": "ai",
+   "filePath": "ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md",
+   "publishedAt": "2026-12-29T22:01:25.469Z",
+   "excerpt": "Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing a hidden test is not, especially for a company selling safety. The post includes a video link but no test details or independent evidence."
+  },
+  {
+   "title": "Five quantum stocks span hardware and software, revenue still limited",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-five-quantum-computing-stocks-to-know-909536.md",
+   "publishedAt": "2026-12-29T23:23:25.353Z",
+   "excerpt": "A Dec. 29, 2026 post names five quantum computing stocks and stresses limited commercial revenue, cash burn and engineering risks; later Xanadu items show continued sector hiring and commercialization talk."
+  },
+  {
+   "title": "Wrongful death suit alleges ChatGPT and OpenAI liability in Alabama",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
+   "publishedAt": "2026-12-30T23:16:49.005Z",
+   "excerpt": "A Dec. 30, 2026 post reports an Alabama wrongful death lawsuit naming ChatGPT and OpenAI and citing disturbing chatbot messages; it does not include court filings or independent verification."
+  },
   {
    "title": "Xanadu seeks metrology engineer for photonic quantum hardware",
    "category": "quantum-computing",
@@ -748,62 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-trump-signs-law-banning-chinese-cars-from-u-s-until-at-least-204-328195.md",
    "publishedAt": "2026-12-31T22:02:18.743Z",
    "excerpt": "President Trump signed a law banning the import, manufacture and sale of Chinese vehicles and car software in the U.S. until at least 2042, AP reports. The post argues the ban benefits U.S. automakers while shutting Chinese brands out of the world's second largest car market."
-  },
-  {
-   "title": "Real Bedford chairman says women's team crowds, commercial opportunity little changed",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-real-bedford-chairman-says-women-s-team-crowds-commercial-opport-064570.md",
-   "publishedAt": "2026-12-31T22:01:24.563Z",
-   "excerpt": "Peter McCormack, chairman of Real Bedford FC, said the women's team has seen little change in crowds or commercial opportunity despite rising from tier 5 to tier 3. He said 2 p.m. Sunday kickoffs are a major constraint."
-  },
-  {
-   "title": "2026 returns list crypto, stock and commodity moves",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-2026-returns-list-crypto-stock-and-commodity-moves-935432.md",
-   "publishedAt": "2026-12-31T21:58:20.948Z",
-   "excerpt": "A list of 2026 returns shows declines for several crypto assets and stocks, gains for others, and mixed moves across commodities and indexes."
-  },
-  {
-   "title": "BNO ETF up 5.80% as Brent crude surges about 6%",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-bno-etf-up-5-80-as-brent-crude-surges-about-6-319084.md",
-   "publishedAt": "2026-12-31T20:04:16.217Z",
-   "excerpt": "The United States Brent Oil Fund ETF BNO climbed 5.80% on Thursday, rising $3.31 to $60.38 from a prior close of $57.07. The move tracked a sharp rally in Brent crude, which surged roughly 6% toward $89 per barrel."
-  },
-  {
-   "title": "Broadcom and Marvell Face Long Waits for AI Optical Chips",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-broadcom-and-marvell-face-long-waits-for-ai-optical-chips-523029.md",
-   "publishedAt": "2026-12-31T20:03:16.503Z",
-   "excerpt": "TrendForce says Broadcom and Marvell are the only two reliable suppliers of advanced 1.6T optical DSP chips, with buyers waiting over a year and some orders potentially arriving in late 2028."
-  },
-  {
-   "title": "NIST moves post-quantum cryptography deadlines forward",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md",
-   "publishedAt": "2026-12-31T19:15:16.036Z",
-   "excerpt": "NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post."
-  },
-  {
-   "title": "Sam Ro says lowest performance rating for fifth straight year",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-sam-ro-says-lowest-performance-rating-for-fifth-straight-year-476549.md",
-   "publishedAt": "2026-12-31T19:11:15.537Z",
-   "excerpt": "Sam Ro said he received the lowest performance rating at his company for a fifth straight year after his annual review. Separately, he weighed in on audit risk and tariff pass-through, citing PwC and Goldman Sachs analysis."
-  },
-  {
-   "title": "Israeli authorities agree to return body of Palestinian detainee after 18‑month hold",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
-   "publishedAt": "2026-12-31T18:02:14.110Z",
-   "excerpt": "Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months."
   }
  ]
 }

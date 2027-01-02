@@ -2,6 +2,31 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Minus Zero, Indian self-driving startup, shuts down after five years](../ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md)
+<sub>2026-12-29 11:54 UTC</sub>
+
+A Dec. 29, 2026 post says Minus Zero is closing after five years. Co-founder Gagandeep Reehal cited a 20-person team and $3 million against competitors spending hundreds of millions.
+
+### [Alex Jones makes unverified AI theft and scanner claims](../ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md)
+<sub>2026-12-29 17:56 UTC</sub>
+
+A December 29, 2026 post reports Alex Jones alleged Google AI code theft and a hidden Anthropic scanner in Claude, without evidence.
+
+### [Goldman forecasts $500B AI investment rise in 2027](../ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md)
+<sub>2026-12-29 22:01 UTC</sub>
+
+A December 29, 2026 post says Goldman expects AI investment to rise by $500 billion in 2027, reaching a $1.4 trillion annual pace. The expected increase is only slightly below the $550 billion increase projected for 2026.
+
+### [Moorhead questions undisclosed test in ANT Claude app](../ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
+<sub>2026-12-29 22:01 UTC</sub>
+
+Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing a hidden test is not, especially for a company selling safety. The post includes a video link but no test details or independent evidence.
+
+### [Wrongful death suit alleges ChatGPT and OpenAI liability in Alabama](../ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md)
+<sub>2026-12-30 23:16 UTC</sub>
+
+A Dec. 30, 2026 post reports an Alabama wrongful death lawsuit naming ChatGPT and OpenAI and citing disturbing chatbot messages; it does not include court filings or independent verification.
+
 ### [Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards](../ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md)
 <sub>2026-12-30 07:57 UTC</sub>
 
@@ -132,11 +157,6 @@ A January 1, 2027 post shares a video and a short celebratory caption; no report
 
 Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.
 
-### [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](../ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md)
-<sub>2026-12-30 23:16 UTC</sub>
-
-A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her.
-
 ### [Musk says researchers do not outrank engineers in exchange with LeCun on X](../ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md)
 <sub>2026-12-30 16:04 UTC</sub>
 
@@ -146,26 +166,6 @@ Elon Musk stated on X that researchers do not outrank engineers, replying to for
 <sub>2026-12-30 04:56 UTC</sub>
 
 Huawei expects record revenue of more than 1 trillion yuan for 2026. Rotating chairman Eric Xu said the company will prioritize AI factories and tackling supply bottlenecks in 2027.
-
-### [Patrick Moorhead criticizes hidden test in ANT's Claude desktop app](../ai/2026-12-29-patrick-moorhead-criticizes-hidden-test-in-ant-s-claude-desktop-772717.md)
-<sub>2026-12-29 22:01 UTC</sub>
-
-Patrick Moorhead told dee_bosa that catching fraud is fair but not disclosing it is not, regarding a hidden test in ANT's Claude desktop app. He added that it is worse from a company selling safety.
-
-### [Goldman expects AI investment to rise $500B in 2027](../ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md)
-<sub>2026-12-29 22:01 UTC</sub>
-
-Goldman expects AI investment to rise another $500 billion in 2027, to a $1.4 trillion annual pace. The post says that increase is only slightly less than the $550 billion increase in 2026.
-
-### [Alex Jones alleges Google AI code theft and Anthropic scanner](../ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md)
-<sub>2026-12-29 17:56 UTC</sub>
-
-Alex Jones alleged Google AI model code was stolen in a Christmas cyberattack and said Anthropic hid a secret scanner in Claude. The claims were presented without evidence and follow a series of Jones allegations about AI systems and other entities.
-
-### [Indian self-driving startup Minus Zero shuts down after five years](../ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md)
-<sub>2026-12-29 11:54 UTC</sub>
-
-Minus Zero, an Indian self-driving startup, is shutting down after five years. Co-founder Gagandeep Reehal said his team of 20 had $3 million to tackle a problem other companies were spending hundreds of millions to solve.
 
 ### [Broadcom AI Chip Draws Over 3,000 Watts, Frore Systems Says](../ai/2026-12-29-broadcom-ai-chip-draws-over-3-000-watts-frore-systems-says-738554.md)
 <sub>2026-12-29 11:12 UTC</sub>
