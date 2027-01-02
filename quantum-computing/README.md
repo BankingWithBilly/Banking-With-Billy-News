@@ -2,6 +2,36 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [Xanadu seeks metrology engineer for photonic quantum hardware](../quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md)
+<sub>2027-01-02 06:05 UTC</sub>
+
+Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabrication Process Engineering team; its Jan. 1, 2027 Year in Review followed.
+
+### [AWS Quick adds year-in-review recap skill](../quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md)
+<sub>2027-01-02 06:05 UTC</sub>
+
+A December 18, 2026 post describes a new AWS Quick skill that turns Quick activity into a tap-through year-in-review story. It also lists the steps to enable and run the recap from chat.
+
+### [Xanadu CEO frames quantum shift from investing to building](../quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md)
+<sub>2027-01-02 06:04 UTC</sub>
+
+A December 18, 2026 post says Xanadu CEO Christian Weedbrook discussed turning quantum investment into commercial reality on Schwab Network. Later items add context on quantum machine learning, Bitcoin upgrade concerns, and a promoted Tel Aviv event.
+
+### [Source note: NIST releases family-friendly New Year's countdown video](../quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md)
+<sub>2026-12-30 22:14 UTC</sub>
+
+NIST, the U.S. official timekeeper, published a countdown video so families can celebrate before midnight. The item is a media announcement with no research data or technical findings.
+
+### [Fujitsu plans $1.85B quantum spend from fiscal 2027](../quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md)
+<sub>2026-12-31 01:05 UTC</sub>
+
+Fujitsu's president told Nikkei the company plans $1.85 billion for quantum hardware and software over five years starting fiscal 2027. The source post also records a stock price and intraday move.
+
+### [Source note: Podcast recounts Hawking diagnosis and physics path](../quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md)
+<sub>2026-12-31 06:00 UTC</sub>
+
+The source post summarizes a Babbage podcast episode in which Graham Farmelo discusses Stephen Hawking’s early diagnosis and route into physics. It is a media summary, not a research report or verified biography.
+
 ### [NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub](../quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md)
 <sub>2027-01-02 01:06 UTC</sub>
 
@@ -136,21 +166,6 @@ QuEra shared a New Year message on January 1, 2027 featuring a video that rearra
 <sub>2026-12-31 19:15 UTC</sub>
 
 NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post.
-
-### [Stephen Hawking was diagnosed at 21, podcast discusses his path to physics](../quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md)
-<sub>2026-12-31 06:00 UTC</sub>
-
-Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist.
-
-### [Fujitsu Plans $1.85 Billion Quantum Computing Investment](../quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md)
-<sub>2026-12-31 01:05 UTC</sub>
-
-Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT.
-
-### [NIST Releases Early New Year's Countdown Video for Tired Parents](../quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md)
-<sub>2026-12-30 22:14 UTC</sub>
-
-The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.
 
 ### [SANS Review Highlights Phio TX Path to Post-Quantum Security](../quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md)
 <sub>2026-12-30 15:43 UTC</sub>

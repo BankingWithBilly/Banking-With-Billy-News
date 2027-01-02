@@ -2,6 +2,11 @@
 
 End-of-day summaries, market wraps, and daily broadcast digests.
 
+### [Daily Recap: January 1, 2027](../daily-recaps/2027-01-01.md)
+<sub>2027-01-01 23:59 UTC</sub>
+
+59 stories. Leading: NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub
+
 ### [Daily Recap: December 31, 2026](../daily-recaps/2026-12-31.md)
 <sub>2026-12-31 23:59 UTC</sub>
 

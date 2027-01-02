@@ -2,6 +2,21 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards](../ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md)
+<sub>2026-12-30 07:57 UTC</sub>
+
+Alibaba says its Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, while placing third in Mandarin in a same-voice test.
+
+### [Musk says SpaceX software cut 3.6T model training to 20 days](../ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md)
+<sub>2026-12-30 12:04 UTC</sub>
+
+Elon Musk claimed SpaceX software reduced training time for a 3.6T AI model from six months to about 20 days and gave a 47% chance of a Grok 4.8+ release before January 8. The claims came from a social media post with two images and no further details.
+
+### [NSA urges faster encryption migration citing AI risks](../ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md)
+<sub>2026-12-31 02:00 UTC</sub>
+
+The U.S. National Security Agency urged faster adoption of new encryption tools, citing concerns that AI could weaken the technology securing internet communications. The December 31, 2026 post offers no technical details, standard, or deadline.
+
 ### [Virginia declares emergency over cyberattacks on agencies](../ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md)
 <sub>2026-12-31 17:54 UTC</sub>
 
@@ -117,11 +132,6 @@ A January 1, 2027 post shares a video and a short celebratory caption; no report
 
 Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.
 
-### [NSA urges faster switch to new encryption tools amid AI concerns](../ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md)
-<sub>2026-12-31 02:00 UTC</sub>
-
-The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security.
-
 ### [Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death](../ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md)
 <sub>2026-12-30 23:16 UTC</sub>
 
@@ -131,16 +141,6 @@ A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are le
 <sub>2026-12-30 16:04 UTC</sub>
 
 Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering.
-
-### [Elon Musk says SpaceX software cut AI model training time to 20 days](../ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md)
-<sub>2026-12-30 12:04 UTC</sub>
-
-Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.
-
-### [Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards](../ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md)
-<sub>2026-12-30 07:57 UTC</sub>
-
-Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin.
 
 ### [Huawei expects record revenue above 1 trillion yuan in 2026](../ai/2026-12-30-huawei-expects-record-revenue-above-1-trillion-yuan-in-2026-426315.md)
 <sub>2026-12-30 04:56 UTC</sub>

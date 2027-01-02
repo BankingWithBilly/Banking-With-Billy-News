@@ -1,8 +1,242 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T01:07:24.112Z",
+ "updatedAt": "2027-01-02T06:08:07.184Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1583513735442726912",
+   "path": "quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md",
+   "title": "Xanadu seeks metrology engineer for photonic quantum hardware",
+   "summary": "Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabrication Process Engineering team; its Jan. 1, 2027 Year in Review followed.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T06:05:52.259Z",
+   "sourceDate": "2026-12-18T15:58:14.792Z",
+   "modifiedAt": "2027-01-02T06:05:52.259Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/5VVpMhMSSh",
+    "https://t.co/SeTrXcOdBY",
+    "https://video.twimg.com/amplify_video/2139091372129009665/vid/avc1/1920x1080/hXP-B82vGdjor0ls.mp4",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650674797682832",
+    "https://t.co/aIdhU75VgZ",
+    "https://video.twimg.com/tweet_video/HavihfXasAAjpqR.mp4",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587611024486441073",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583513735442726912"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1583513735442726912",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HZ1UZazbcAEMICy.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md"
+  },
+  {
+   "id": "1583507188759142580",
+   "path": "quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md",
+   "title": "AWS Quick adds year-in-review recap skill",
+   "summary": "A December 18, 2026 post describes a new AWS Quick skill that turns Quick activity into a tap-through year-in-review story. It also lists the steps to enable and run the recap from chat.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T06:05:40.956Z",
+   "sourceDate": "2026-12-18T15:32:13.941Z",
+   "modifiedAt": "2027-01-02T06:05:40.956Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585024999725473996",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583507188759142580"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1583507188759142580",
+   "image": {
+    "url": "https://live.staticflickr.com/85/273528022_e4ef3542e0_b.jpg",
+    "page": "https://www.flickr.com/photos/86366039@N00/273528022",
+    "credit": "Cirrus Passenger Door by Paul Kehrer (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md"
+  },
+  {
+   "id": "1583484031318630425",
+   "path": "quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md",
+   "title": "Xanadu CEO frames quantum shift from investing to building",
+   "summary": "A December 18, 2026 post says Xanadu CEO Christian Weedbrook discussed turning quantum investment into commercial reality on Schwab Network. Later items add context on quantum machine learning, Bitcoin upgrade concerns, and a promoted Tel Aviv event.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T06:04:41.921Z",
+   "sourceDate": "2026-12-18T14:00:12.777Z",
+   "modifiedAt": "2027-01-02T06:04:41.921Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/56xFPqmIU9",
+    "https://t.co/DtkaAeUGrf",
+    "https://t.co/2WUgfdX6LI",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1587836583254565056",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583484031318630425"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1583484031318630425",
+   "image": {
+    "url": "https://schwabnetwork.com/api/video/rB4BM6KDFGaBooUMB0YAig/thumbnail.jpg?apiVer=latest&scaleMode=720p"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md"
+  },
+  {
+   "id": "1587741417340403744",
+   "path": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "title": "Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards",
+   "summary": "Alibaba says its Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, while placing third in Mandarin in a same-voice test.",
+   "desk": "ai",
+   "date": "2026-12-30T07:57:32.703Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://pennylane.ai/demos/pennylane2_NIR_spectroscopy?utm_source=twitter&utm_medium=social&utm_campaign=pl2_2026&utm_content=pennylane_demo",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587666670678442095"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/5672/29949919183_74ebb78def_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/29949919183",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-30T07:57:32.703Z",
+   "modifiedAt": "2027-01-02T05:57:54.529Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md"
+  },
+  {
+   "id": "1587803593417695253",
+   "path": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "title": "Musk says SpaceX software cut 3.6T model training to 20 days",
+   "summary": "Elon Musk claimed SpaceX software reduced training time for a 3.6T AI model from six months to about 20 days and gave a 47% chance of a Grok 4.8+ release before January 8. The claims came from a social media post with two images and no further details.",
+   "desk": "ai",
+   "date": "2026-12-30T12:04:36.635Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583515253537378476"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/5328/30495530131_01771909a2_b.jpg",
+    "page": "https://www.flickr.com/photos/42121221@N07/30495530131",
+    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-30T12:04:36.635Z",
+   "modifiedAt": "2027-01-02T05:57:47.263Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md"
+  },
+  {
+   "id": "1587957159348412456",
+   "path": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "title": "Source note: NIST releases family-friendly New Year's countdown video",
+   "summary": "NIST, the U.S. official timekeeper, published a countdown video so families can celebrate before midnight. The item is a media announcement with no research data or technical findings.",
+   "desk": "quantum-computing",
+   "date": "2026-12-30T22:14:49.606Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326",
+    "https://csrc.nist.gov/publications/drafts-open-for-comment"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
+    "page": "https://www.flickr.com/photos/12836528@N00/35388675155",
+    "credit": "Quantum computing by kevin dooley (CC BY 2.0)"
+   },
+   "sourceDate": "2026-12-30T22:14:49.606Z",
+   "modifiedAt": "2027-01-02T05:55:50.537Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md"
+  },
+  {
+   "id": "1588000196510617661",
+   "path": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "title": "Fujitsu plans $1.85B quantum spend from fiscal 2027",
+   "summary": "Fujitsu's president told Nikkei the company plans $1.85 billion for quantum hardware and software over five years starting fiscal 2027. The source post also records a stock price and intraday move.",
+   "desk": "quantum-computing",
+   "date": "2026-12-31T01:05:50.465Z",
+   "tickers": [
+    "FJTSY"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/7287/8744236353_37b1389934_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/8744236353",
+    "credit": "D-Wave Quantum Computer Going to Google by jurvetson (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-31T01:05:50.465Z",
+   "modifiedAt": "2027-01-02T05:54:54.842Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md"
+  },
+  {
+   "id": "1588014042671222784",
+   "path": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "title": "NSA urges faster encryption migration citing AI risks",
+   "summary": "The U.S. National Security Agency urged faster adoption of new encryption tools, citing concerns that AI could weaken the technology securing internet communications. The December 31, 2026 post offers no technical details, standard, or deadline.",
+   "desk": "ai",
+   "date": "2026-12-31T02:00:51.647Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/AsUiNrJzsL",
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1583515253537378476",
+    "https://t.co/DtkaAeUGrf"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/65535/51917430076_f988efa3bd_b.jpg",
+    "page": "https://www.flickr.com/photos/91619724@N04/51917430076",
+    "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-31T02:00:51.647Z",
+   "modifiedAt": "2027-01-02T05:54:47.095Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
+  },
+  {
+   "id": "1588074465915306089",
+   "path": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "title": "Source note: Podcast recounts Hawking diagnosis and physics path",
+   "summary": "The source post summarizes a Babbage podcast episode in which Graham Farmelo discusses Stephen Hawking’s early diagnosis and route into physics. It is a media summary, not a research report or verified biography.",
+   "desk": "quantum-computing",
+   "date": "2026-12-31T06:00:57.671Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/utvXa2kFgU",
+    "https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/14105339228",
+    "credit": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing by jurvetson (CC BY 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-31T06:00:57.671Z",
+   "modifiedAt": "2027-01-02T05:54:20.847Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md"
+  },
   {
    "id": "1583541673017741524",
    "path": "quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md",
@@ -1284,6 +1518,19 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md"
   },
   {
+   "id": "recap-2027-01-01",
+   "path": "daily-recaps/2027-01-01.md",
+   "title": "Daily Recap: January 1, 2027",
+   "summary": "59 stories. Leading: NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub",
+   "desk": "daily-recaps",
+   "date": "2027-01-01T23:59:00.000Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2027-01-01.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/daily-recaps/2027-01-01.md"
+  },
+  {
    "id": "1588702792019607615",
    "path": "markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md",
    "title": "Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain",
@@ -2125,27 +2372,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-31-trump-signs-executive-order-banning-us-money-transfers-to-somali-455694.md"
   },
   {
-   "id": "1588074465915306089",
-   "path": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
-   "title": "Stephen Hawking was diagnosed at 21, podcast discusses his path to physics",
-   "summary": "Stephen Hawking received a devastating diagnosis at age 21. On the “Babbage” podcast, Graham Farmelo tells Alok Jha how an unfocused student became a great physicist.",
-   "desk": "quantum-computing",
-   "date": "2026-12-31T06:00:57.671Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://t.co/utvXa2kFgU"
-   ],
-   "image": {
-    "url": "https://live.staticflickr.com/3798/14105339228_e6df180fd2_b.jpg",
-    "page": "https://www.flickr.com/photos/44124348109@N01/14105339228",
-    "credit": "WIRED Editorial Superposition on D-Wave and The Age of Quantum Computing by jurvetson (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md"
-  },
-  {
    "id": "1588074439990452338",
    "path": "economy/2026-12-31-cuba-s-diaz-canel-vows-never-to-kneel-before-us-after-havana-air-452338.md",
    "title": "Cuba's Diaz-Canel vows never to 'kneel' before US after Havana airstrike",
@@ -2294,27 +2520,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-31-egyptair-flight-ms985-reportedly-received-security-threat-before-896491.md"
   },
   {
-   "id": "1588014042671222784",
-   "path": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
-   "title": "NSA urges faster switch to new encryption tools amid AI concerns",
-   "summary": "The US National Security Agency said the switch to new encryption tools should be undertaken at an increased sense of urgency, highlighting rising concerns that AI will crack the technology underpinning internet security.",
-   "desk": "ai",
-   "date": "2026-12-31T02:00:51.647Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://t.co/AsUiNrJzsL"
-   ],
-   "image": {
-    "url": "https://live.staticflickr.com/65535/51917430076_f988efa3bd_b.jpg",
-    "page": "https://www.flickr.com/photos/91619724@N04/51917430076",
-    "credit": "Artificial intelligence by Wendelin Jacober (CC CC0 1.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md"
-  },
-  {
    "id": "1588007243134148790",
    "path": "stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
    "title": "BYD rises on China’s 2027 EV purchase subsidies",
@@ -2326,27 +2531,6 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2026-12-31-byd-rises-on-china-s-2027-ev-purchase-subsidies-148790.md"
-  },
-  {
-   "id": "1588000196510617661",
-   "path": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
-   "title": "Fujitsu Plans $1.85 Billion Quantum Computing Investment",
-   "summary": "Fujitsu plans to spend $1.85 billion on quantum computing hardware and software over five years starting in fiscal 2027, according to its president. The stock traded at $26.52, up 2.5% at 12:38 PM PT.",
-   "desk": "quantum-computing",
-   "date": "2026-12-31T01:05:50.465Z",
-   "tickers": [
-    "FJTSY"
-   ],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/7287/8744236353_37b1389934_b.jpg",
-    "page": "https://www.flickr.com/photos/44124348109@N01/8744236353",
-    "credit": "D-Wave Quantum Computer Going to Google by jurvetson (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md"
   },
   {
    "id": "1587984845403848778",
@@ -2425,26 +2609,6 @@
    "rev": 2,
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md"
-  },
-  {
-   "id": "1587957159348412456",
-   "path": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
-   "title": "NIST Releases Early New Year's Countdown Video for Tired Parents",
-   "summary": "The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.",
-   "desk": "quantum-computing",
-   "date": "2026-12-30T22:14:49.606Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "rev": 2,
-   "channel": "bwb-quantum-news",
-   "image": {
-    "url": "https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg",
-    "page": "https://www.flickr.com/photos/12836528@N00/35388675155",
-    "credit": "Quantum computing by kevin dooley (CC BY 2.0)"
-   },
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md"
   },
   {
    "id": "1587953884268208198",
@@ -2755,25 +2919,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-analyst-says-israel-saudi-normalisation-push-requires-medication-394324.md"
   },
   {
-   "id": "1587803593417695253",
-   "path": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
-   "title": "Elon Musk says SpaceX software cut AI model training time to 20 days",
-   "summary": "Elon Musk said SpaceX’s new software cut training time for a 3.6T AI model from six months to about 20 days. He also gave a 47% chance that SpaceX releases Grok 4.8 or later before January 8.",
-   "desk": "ai",
-   "date": "2026-12-30T12:04:36.635Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/5328/30495530131_01771909a2_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/30495530131",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md"
-  },
-  {
    "id": "1587803090562584627",
    "path": "markets/2026-12-30-ai-cryptography-threats-drive-demand-for-cybersecurity-spending-584627.md",
    "title": "AI Cryptography Threats Drive Demand for Cybersecurity Spending",
@@ -2927,25 +3072,6 @@
    "sources": [],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/economy/2026-12-30-prominent-figures-lost-in-2026-include-o-hara-jackson-hockney-363978.md"
-  },
-  {
-   "id": "1587741417340403744",
-   "path": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
-   "title": "Alibaba's Qwen-Audio-4-TTS tops English text-to-speech leaderboards",
-   "summary": "Alibaba's new Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, narrowly beating MOSS in a same-voice test while placing third in Mandarin.",
-   "desk": "ai",
-   "date": "2026-12-30T07:57:32.703Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/5672/29949919183_74ebb78def_b.jpg",
-    "page": "https://www.flickr.com/photos/42121221@N07/29949919183",
-    "credit": "Artificial Intelligence Talks - WTSA-16 by ITU Pictures (CC BY 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md"
   },
   {
    "id": "1587721030875484261",

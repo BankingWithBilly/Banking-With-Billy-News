@@ -5,18 +5,27 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-431 articles · last updated 2027-01-02 01:07 UTC
+435 articles · last updated 2027-01-02 06:08 UTC
 
 </div>
 
 ## Top story
-### [NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub](./quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md)
-NIST published a second wave of implementation resources for its Digital Identity Guidelines, including a browser-based tool that walks organizations through the Digital Identity Risk Management process and generates an exportable acceptance statement.
+### [Xanadu seeks metrology engineer for photonic quantum hardware](./quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md)
+Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabrication Process Engineering team; its Jan. 1, 2027 Year in Review followed.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-02 06:05 | ⚛️ Quantum Computing | [AWS Quick adds year-in-review recap skill](./quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md) |
+| 01-02 06:04 | ⚛️ Quantum Computing | [Xanadu CEO frames quantum shift from investing to building](./quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md) |
+| 01-02 05:57 | 🤖 AI | [Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards](./ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md) |
+| 01-02 05:57 | 🤖 AI | [Musk says SpaceX software cut 3.6T model training to 20 days](./ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md) |
+| 01-02 05:55 | ⚛️ Quantum Computing | [Source note: NIST releases family-friendly New Year's countdown video](./quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md) |
+| 01-02 05:54 | ⚛️ Quantum Computing | [Fujitsu plans $1.85B quantum spend from fiscal 2027](./quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md) |
+| 01-02 05:54 | 🤖 AI | [NSA urges faster encryption migration citing AI risks](./ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md) |
+| 01-02 05:54 | ⚛️ Quantum Computing | [Source note: Podcast recounts Hawking diagnosis and physics path](./quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md) |
+| 01-02 01:06 | ⚛️ Quantum Computing | [NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub](./quantum-computing/2027-01-02-nist-adds-dirm-tool-and-account-recovery-resources-to-sp-800-63-741524.md) |
 | 01-02 01:06 | ⚛️ Quantum Computing | [Google names 2026 academic research award recipients](./quantum-computing/2027-01-02-google-names-2026-academic-research-award-recipients-095255.md) |
 | 01-02 01:05 | ⚛️ Quantum Computing | [Google.org and Google Quantum AI name 2026 award recipients](./quantum-computing/2027-01-02-google-org-and-google-quantum-ai-name-2026-award-recipients-542996.md) |
 | 01-02 01:05 | ⚛️ Quantum Computing | [Source note: December 2026 post shares an image and asks about an illusion](./quantum-computing/2027-01-02-source-note-december-2026-post-shares-an-image-and-asks-about-an-378476.md) |
@@ -33,15 +42,6 @@ NIST published a second wave of implementation resources for its Digital Identit
 | 01-02 00:50 | 🤖 AI | [Anthropic engineering lead apologizes for two privacy incidents](./ai/2027-01-01-anthropic-engineering-lead-apologizes-for-privacy-mistakes-391483.md) |
 | 01-02 00:46 | ⚛️ Quantum Computing | [Source note: QuantumNOW 2027 promotes a Jan. 25 Tel Aviv quantum event](./quantum-computing/2027-01-02-source-note-quantumnow-2027-promotes-a-jan-25-tel-aviv-quantum-e-137202.md) |
 | 01-02 00:46 | ⚛️ Quantum Computing | [Source note: AWS promotes on-demand re:Invent 2026 session library](./quantum-computing/2027-01-02-source-note-aws-promotes-on-demand-re-invent-2026-session-librar-337352.md) |
-| 01-02 00:45 | ⚛️ Quantum Computing | [PennyLane 2 beta demo compiles 176-qubit NIR spectroscopy circuit](./quantum-computing/2027-01-02-pennylane-2-beta-demo-compiles-176-qubit-nir-spectroscopy-circui-844362.md) |
-| 01-02 00:41 | ⚛️ Quantum Computing | [AWS Quick Post Describes Sam's Sales Pipeline Dashboard](./quantum-computing/2027-01-02-aws-quick-post-describes-sam-s-sales-pipeline-dashboard-597922.md) |
-| 01-02 00:41 | ⚛️ Quantum Computing | [PennyLane 2.0 open beta: vendor Q&A and Jan. 12 deep dive](./quantum-computing/2027-01-02-pennylane-2-0-open-beta-vendor-q-a-and-jan-12-deep-dive-054365.md) |
-| 01-02 00:36 | ⚛️ Quantum Computing | [Source note: Xanadu hosts Jan. 12 LinkedIn Live on PennyLane 2.0](./quantum-computing/2027-01-02-source-note-xanadu-hosts-jan-12-linkedin-live-on-pennylane-2-0-467186.md) |
-| 01-02 00:35 | ⚛️ Quantum Computing | [Source note: AWS abbreviation quiz post from Dec 16, 2026](./quantum-computing/2027-01-02-source-note-aws-abbreviation-quiz-post-from-dec-16-2026-153108.md) |
-| 01-02 00:35 | ⚛️ Quantum Computing | [Liquid-crystal model links breast cancer cluster motion to survival](./quantum-computing/2027-01-02-liquid-crystal-model-links-breast-cancer-cluster-motion-to-survi-930600.md) |
-| 01-02 00:34 | ⚛️ Quantum Computing | [Source note: AWS Quick post describes automated sales meeting recaps](./quantum-computing/2027-01-02-source-note-aws-quick-post-describes-automated-sales-meeting-rec-449264.md) |
-| 01-02 00:34 | ⚛️ Quantum Computing | [Qiskit video ranks quantum metaphors from S to F tier](./quantum-computing/2027-01-02-qiskit-video-ranks-quantum-metaphors-from-s-to-f-tier-608647.md) |
-| 01-02 00:33 | 🤖 AI | [Arm Says AGI CPU Targets Rack-Level Agentic AI Workloads](./ai/2027-01-01-arm-designs-agi-cpu-for-rack-level-agentic-ai-workloads-507594.md) |
 
 ## Desks
 
@@ -52,10 +52,10 @@ NIST published a second wave of implementation resources for its Digital Identit
 | 🪙 [**Crypto**](./crypto/) | 37 | 2027-01-01 | Bitcoin, Ethereum, digital assets, blockchain infrastructure, and crypto markets. |
 | 🏛️ [**Economy**](./economy/) | 149 | 2027-01-01 | Macroeconomic data, central banks, inflation, jobs, GDP, and fiscal policy. |
 | 🤖 [**AI**](./ai/) | 65 | 2027-01-02 | Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders. |
-| ⚛️ [**Quantum Computing**](./quantum-computing/) | 36 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
+| ⚛️ [**Quantum Computing**](./quantum-computing/) | 39 | 2027-01-02 | Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news. |
 | 🏦 [**Banking**](./banking/) | 10 | 2026-12-31 | Commercial banking, fintech, credit markets, lending, and financial institutions. |
 | 🚨 [**Breaking News**](./breaking-news/) | 24 | 2027-01-02 | High-priority developing stories and rapid market alerts. |
-| 🗞️ [**Daily Recaps**](./daily-recaps/) | 7 | 2026-12-31 | End-of-day summaries, market wraps, and daily broadcast digests. |
+| 🗞️ [**Daily Recaps**](./daily-recaps/) | 8 | 2027-01-01 | End-of-day summaries, market wraps, and daily broadcast digests. |
 
 ## For AI agents and developers
 

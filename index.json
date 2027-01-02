@@ -1,10 +1,82 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T01:07:24.112Z",
+ "updatedAt": "2027-01-02T06:08:07.184Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Xanadu seeks metrology engineer for photonic quantum hardware",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-xanadu-seeks-metrology-engineer-for-photonic-quantum-hardware-726912.md",
+   "publishedAt": "2027-01-02T06:05:52.259Z",
+   "excerpt": "Xanadu posted a Dec. 18, 2026 opening for a Metrology Engineer on its Fabrication Process Engineering team; its Jan. 1, 2027 Year in Review followed."
+  },
+  {
+   "title": "AWS Quick adds year-in-review recap skill",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aws-quick-adds-year-in-review-recap-skill-142580.md",
+   "publishedAt": "2027-01-02T06:05:40.956Z",
+   "excerpt": "A December 18, 2026 post describes a new AWS Quick skill that turns Quick activity into a tap-through year-in-review story. It also lists the steps to enable and run the recap from chat."
+  },
+  {
+   "title": "Xanadu CEO frames quantum shift from investing to building",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-xanadu-ceo-frames-quantum-shift-from-investing-to-building-630425.md",
+   "publishedAt": "2027-01-02T06:04:41.921Z",
+   "excerpt": "A December 18, 2026 post says Xanadu CEO Christian Weedbrook discussed turning quantum investment into commercial reality on Schwab Network. Later items add context on quantum machine learning, Bitcoin upgrade concerns, and a promoted Tel Aviv event."
+  },
+  {
+   "title": "Alibaba Qwen-Audio-4-TTS tops English TTS leaderboards",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-alibaba-s-qwen-audio-4-tts-tops-english-text-to-speech-leaderboa-403744.md",
+   "publishedAt": "2026-12-30T07:57:32.703Z",
+   "excerpt": "Alibaba says its Qwen-Audio-4-TTS model ranked first on both English text-to-speech leaderboards from Artificial Analysis, while placing third in Mandarin in a same-voice test."
+  },
+  {
+   "title": "Musk says SpaceX software cut 3.6T model training to 20 days",
+   "category": "ai",
+   "filePath": "ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-elon-musk-says-spacex-software-cut-ai-model-training-time-to-20-695253.md",
+   "publishedAt": "2026-12-30T12:04:36.635Z",
+   "excerpt": "Elon Musk claimed SpaceX software reduced training time for a 3.6T AI model from six months to about 20 days and gave a 47% chance of a Grok 4.8+ release before January 8. The claims came from a social media post with two images and no further details."
+  },
+  {
+   "title": "Source note: NIST releases family-friendly New Year's countdown video",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
+   "publishedAt": "2026-12-30T22:14:49.606Z",
+   "excerpt": "NIST, the U.S. official timekeeper, published a countdown video so families can celebrate before midnight. The item is a media announcement with no research data or technical findings."
+  },
+  {
+   "title": "Fujitsu plans $1.85B quantum spend from fiscal 2027",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-fujitsu-plans-1-85-billion-quantum-computing-investment-617661.md",
+   "publishedAt": "2026-12-31T01:05:50.465Z",
+   "excerpt": "Fujitsu's president told Nikkei the company plans $1.85 billion for quantum hardware and software over five years starting fiscal 2027. The source post also records a stock price and intraday move."
+  },
+  {
+   "title": "NSA urges faster encryption migration citing AI risks",
+   "category": "ai",
+   "filePath": "ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-31-nsa-urges-faster-switch-to-new-encryption-tools-amid-ai-concerns-222784.md",
+   "publishedAt": "2026-12-31T02:00:51.647Z",
+   "excerpt": "The U.S. National Security Agency urged faster adoption of new encryption tools, citing concerns that AI could weaken the technology securing internet communications. The December 31, 2026 post offers no technical details, standard, or deadline."
+  },
+  {
+   "title": "Source note: Podcast recounts Hawking diagnosis and physics path",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-31-stephen-hawking-was-diagnosed-at-21-podcast-discusses-his-path-t-306089.md",
+   "publishedAt": "2026-12-31T06:00:57.671Z",
+   "excerpt": "The source post summarizes a Babbage podcast episode in which Graham Farmelo discusses Stephen Hawking’s early diagnosis and route into physics. It is a media summary, not a research report or verified biography."
+  },
   {
    "title": "NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub",
    "category": "quantum-computing",
@@ -430,6 +502,14 @@
    "excerpt": "A Shenzhen-listed supplier says it will provide Coherent with 6-inch indium phosphide substrates from 2027 to 2029, with only $165 million firm as prepayment. Coherent shares closed lower on Dec. 31."
   },
   {
+   "title": "Daily Recap: January 1, 2027",
+   "category": "daily-recaps",
+   "filePath": "daily-recaps/2027-01-01.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2027-01-01.md",
+   "publishedAt": "2027-01-01T23:59:00.000Z",
+   "excerpt": "59 stories. Leading: NIST adds DIRM tool and account recovery resources to SP 800-63-4 hub"
+  },
+  {
    "title": "Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain",
    "category": "markets",
    "filePath": "markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md",
@@ -724,86 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-israeli-authorities-agree-to-return-body-of-palestinian-detainee-509552.md",
    "publishedAt": "2026-12-31T18:02:14.110Z",
    "excerpt": "Israeli authorities have agreed to return the body of 22‑year‑old Louay Faisal Mohammad Nasrallah from Jenin, which they had held for about 18 months."
-  },
-  {
-   "title": "Venezuela story led single-day readership among Trump foreign stories",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-venezuela-story-led-single-day-readership-among-trump-foreign-st-359410.md",
-   "publishedAt": "2026-12-31T18:01:20.590Z",
-   "excerpt": "A social media post claims that news about Donald Trump in Venezuela generated the highest single-day readership among his foreign stories, outpacing all other conflicts and stories."
-  },
-  {
-   "title": "BTIG Raises Quantinuum Price Target to $90, Keeps Buy Rating",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-btig-raises-quantinuum-price-target-to-90-keeps-buy-rating-928842.md",
-   "publishedAt": "2026-12-31T17:15:13.285Z",
-   "excerpt": "BTIG raised its price target on Quantinuum from $60 to $90 while keeping its Buy rating. The firm cited Quantinuum's lead in logical qubits and its debt-free balance sheet."
-  },
-  {
-   "title": "Kevin Susanto Tells Traders to Stop Being Exit Liquidity",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-kevin-susanto-tells-traders-to-stop-being-exit-liquidity-021981.md",
-   "publishedAt": "2026-12-31T16:04:55.456Z",
-   "excerpt": "Kevin Susanto urged traders to stop being \"exit liquidity\" and start being \"the exit.\" He said buying BTC and BNB on Binance in 2021 was among his best decisions."
-  },
-  {
-   "title": "Peter Schiff says Bitcoin rally above $51,000 sparked selling, not buying",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-peter-schiff-says-bitcoin-rally-above-51-000-sparked-selling-not-473783.md",
-   "publishedAt": "2026-12-31T16:03:54.373Z",
-   "excerpt": "Peter Schiff said Bitcoin's rise above $51,000 triggered selling rather than breakout buying, signaling a major shift in investor sentiment. He also expects Bitcoin to decline for a third straight year in 2027."
-  },
-  {
-   "title": "Iran Accuses Israel of Killing Scientist in Attack Earlier This Month",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-iran-accuses-israel-of-killing-scientist-in-attack-earlier-this-015086.md",
-   "publishedAt": "2026-12-31T16:01:57.694Z",
-   "excerpt": "Iranian state media has accused Israel of responsibility for the death of scientist Ali-Asghar Abhari in an attack earlier this month. Israel has not confirmed involvement."
-  },
-  {
-   "title": "Trump Announces Tariffs on Refined Copper Imports Starting 2027",
-   "category": "economy",
-   "filePath": "economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-31-trump-announces-tariffs-on-refined-copper-imports-starting-2027-129553.md",
-   "publishedAt": "2026-12-31T15:56:56.984Z",
-   "excerpt": "U.S. President Donald Trump announced a 15% tariff on refined copper imports from January 2027, rising to 30% from January 2028. He said the measure addresses a national security threat from refined copper imports."
-  },
-  {
-   "title": "VenHub Opens Second Las Vegas Production Facility",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-venhub-opens-second-las-vegas-production-facility-743851.md",
-   "publishedAt": "2026-12-31T14:04:53.972Z",
-   "excerpt": "VenHub opened a second production facility in Las Vegas in May, reporting 25,000 square feet of space in its July update."
-  },
-  {
-   "title": "FTSE 100 ends 2026 up 10.3% for sixth straight year",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-ftse-100-ends-2026-up-10-3-for-sixth-straight-year-213846.md",
-   "publishedAt": "2026-12-31T14:00:57.407Z",
-   "excerpt": "The UK's FTSE 100 finished 2026 up 10.3%, closing at 10,954 for its sixth consecutive winning year, matching its longest-ever streak from 1984 to 1989."
-  },
-  {
-   "title": "Markets Mixed on Last Trading Day of 2026",
-   "category": "markets",
-   "filePath": "markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-31-markets-mixed-on-last-trading-day-of-2026-937248.md",
-   "publishedAt": "2026-12-31T13:57:53.770Z",
-   "excerpt": "Commodities and crypto mostly rose while major stocks fell on the final trading day of 2026. Copper led commodity gains and Nvidia led stock declines."
-  },
-  {
-   "title": "Jim Marous: Banks Can Profit From Fintech as Rails or Financiers",
-   "category": "banking",
-   "filePath": "banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-31-jim-marous-banks-can-profit-from-fintech-as-rails-or-financiers-932428.md",
-   "publishedAt": "2026-12-31T13:16:53.589Z",
-   "excerpt": "Jim Marous said banks can still profit from fintech by acting as payment rails, financiers, or both, with their position in the stack as the key question. He also noted Robinhood Banking has topped $3 billion in deposits."
   }
  ]
 }

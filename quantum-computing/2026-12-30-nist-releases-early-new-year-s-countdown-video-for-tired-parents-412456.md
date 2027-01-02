@@ -1,34 +1,48 @@
 ---
-title: "NIST Releases Early New Year's Countdown Video for Tired Parents"
+title: "Source note: NIST releases family-friendly New Year's countdown video"
 date: "2026-12-30T22:14:49.606Z"
+source_date: "2026-12-30T22:14:49.606Z"
+updated_at: "2027-01-02T05:55:50.537Z"
 desk: "quantum-computing"
-summary: "The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate."
+summary: "NIST, the U.S. official timekeeper, published a countdown video so families can celebrate before midnight. The item is a media announcement with no research data or technical findings."
 tickers: []
 breaking: false
 source_channel: "bwb-quantum-news"
 image: {"url":"https://live.staticflickr.com/4262/35388675155_1eeb6deeb7_b.jpg","page":"https://www.flickr.com/photos/12836528@N00/35388675155","credit":"Quantum computing by kevin dooley (CC BY 2.0)"}
-sources: []
-writer: "AI (kilo-auto/free)"
+sources: ["https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326","https://csrc.nist.gov/publications/drafts-open-for-comment"]
+writer: "AI (nvidia/nemotron-3.5-super-vl:free)"
 verified: false
 ---
 
-# NIST Releases Early New Year's Countdown Video for Tired Parents
+# Source note: NIST releases family-friendly New Year's countdown video
 
-⚛️ **Quantum Computing** · 2026-12-30 22:14 UTC
+⚛️ **AiTokenStation Research Desk · Quantum Computing** · Published 2026-12-30 · Updated 2027-01-02
 
-> The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate.
+Source post: December 30, 2026. This brief includes later context where a same-subject update was available.
+
+> NIST, the U.S. official timekeeper, published a countdown video so families can celebrate before midnight. The item is a media announcement with no research data or technical findings.
 
 ## Key points
 - NIST is the official U.S. timekeeper
-- The agency released a countdown video for families
-- The video is aimed at parents who may not make it to midnight
+- NIST released a family-friendly countdown video
+- The video is for parents who may not make it to midnight
 - Families can celebrate on their own time
 
-## The story
-The National Institute of Standards and Technology (NIST), the official U.S. timekeeper, has released a countdown video aimed at families who may not make it to midnight on New Year's Eve. The agency said it created the video with tired parents in mind, offering a way to share the celebration with children earlier in the evening. "Celebrate on your own time," NIST said, inviting families to use the video whenever it suits them. The clip is available to view and share online.
+## Research brief
+The National Institute of Standards and Technology (NIST), identified in the post as the official U.S. timekeeper, released a countdown video aimed at families who may not stay awake until midnight on New Year's Eve. The agency said it created the video with tired parents in mind so they can share the celebration with children earlier in the evening. NIST invited families to "celebrate on your own time" and said the clip is available to view and share online.
 
-## Why it matters
-The video gives families a flexible way to mark the new year without staying up late. It reflects NIST's public-facing role as the nation's official timekeeper.
+This source post is dated December 30, 2026. It is a media announcement rather than a research report. It includes no test conditions, metrics, benchmarks, or independent evidence. Later news items dated January 2, 2027 about Google academic research awards and NIST cybersecurity drafts concern different subjects and are not connected to this countdown video.
+
+## AiTokenStation analysis
+The post highlights a public-facing outreach effort by the U.S. timekeeping agency. It offers no technical standards, research findings, or guidance for builders.
+
+## Sources
+- <https://research.google/programs-and-events/google-academic-research-awards/google-academic-research-award-program-recipients/?filtertab=2026&linkId=64689326>
+- <https://csrc.nist.gov/publications/drafts-open-for-comment>
 
 ---
-<sub>Written by AI from a post in the Banking With Billy news feed. Not independently verified and not financial advice. [Watch live](https://bankingwithbilly.com) · [All desks](../README.md) · [All links](https://bankingwithbilly.com/links)</sub>
+**Want to build or test this?** [Start at AiTokenStation](https://aitokenstation.com).
+
+**Have a source, correction, or replication result?** [Send an editorial note](https://github.com/AiTokenStation/news/issues/new).
+
+<sub>AI-assisted research-desk synthesis. Not peer reviewed or independently tested unless explicitly stated; source claims and evidence limits are identified above. [All desks](../README.md)</sub>
