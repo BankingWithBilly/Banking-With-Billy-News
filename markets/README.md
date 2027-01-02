@@ -2,6 +2,21 @@
 
 Broad market indices, sector rotation, futures, bonds, and global market moves.
 
+### [Post reports smoke near US Embassy in Baghdad](../markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+A social media post claims smoke and sirens near the US Embassy in Baghdad after a reported attack by Iranian-backed groups; the supplied material includes no independent verification.
+
+### [Baier: Trump discussed possible Iran strikes with regional leaders](../markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+Fox News anchor Bret Baier reported that President Trump told him strikes against Iran might proceed, following calls with regional leaders including Saudi Crown Prince Mohammed bin Salman.
+
+### [US and Israel Resume Major Combat Operations Against Iran](../markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+A breaking post reports renewed US-Israeli strikes on Iran, an Iranian missile response, and unconfirmed reports that Supreme Leader Mojtaba Khamenei was targeted in Mashhad.
+
 ### [Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain](../markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md)
 <sub>2027-01-01 23:37 UTC</sub>
 

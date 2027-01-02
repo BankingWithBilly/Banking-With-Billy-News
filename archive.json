@@ -1,8 +1,573 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T23:41:40.084Z",
+ "updatedAt": "2027-01-02T00:27:19.557Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587666670678442095",
+   "path": "ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md",
+   "title": "Source note: Spanish poll asks what to prioritize in next year's laptop",
+   "summary": "A December 30, 2026 post in Spanish invites followers to say what they would choose first when designing a laptop for the coming year, with an attached video. No data, product details, or results are included in the supplied material.",
+   "desk": "ai",
+   "date": "2027-01-02T00:25:57.677Z",
+   "sourceDate": "2026-12-30T03:00:31.710Z",
+   "modifiedAt": "2027-01-02T00:25:57.677Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587666670678442095"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587666670678442095",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md"
+  },
+  {
+   "id": "1587708950097166368",
+   "path": "ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md",
+   "title": "Source note: Metals market swings headline, no details supplied",
+   "summary": "A Dec. 30, 2026 post says metals markets saw wild swings and traders are bracing for turbulence; the supplied material includes no report details.",
+   "desk": "ai",
+   "date": "2027-01-02T00:25:50.364Z",
+   "sourceDate": "2026-12-30T05:48:31.909Z",
+   "modifiedAt": "2027-01-02T00:25:50.364Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LmWsgMwcy9",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587708950097166368"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587708950097166368",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md"
+  },
+  {
+   "id": "1587709706665852950",
+   "path": "ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md",
+   "title": "Source note: Post labels 2026 with the word 'Chokepoint'",
+   "summary": "A December 30, 2026 post offers 'Chokepoint' as a one-word summary of the year and links to an unspecified report. No linked report content or later news was supplied for verification.",
+   "desk": "ai",
+   "date": "2027-01-02T00:25:42.418Z",
+   "sourceDate": "2026-12-30T05:51:32.289Z",
+   "modifiedAt": "2027-01-02T00:25:42.418Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/sWBfbWrsZk",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587709706665852950"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587709706665852950",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md"
+  },
+  {
+   "id": "1587829032098205707",
+   "path": "quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md",
+   "title": "NIST NCCoE finalizes SP 1800-41 for manufacturing cyber response",
+   "summary": "A Dec. 30, 2026 post says NIST's NCCoE finalized Special Publication 1800-41 on responding to and recovering from cyber attacks in manufacturing. The post describes it as demonstrating response and recovery procedures in an industrial control systems environment.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:25:35.670Z",
+   "sourceDate": "2026-12-30T13:45:41.689Z",
+   "modifiedAt": "2027-01-02T00:25:35.670Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/MkGqzP3mqt",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1587829032098205707"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1587829032098205707",
+   "image": {
+    "url": "https://www.nccoe.nist.gov/sites/default/files/2022-02/manufacturing_recover_hero.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md"
+  },
+  {
+   "id": "1587833561036230778",
+   "path": "quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md",
+   "title": "PennyLane team plans Jan. 12 deep dive after 2.0 open beta",
+   "summary": "A Dec. 30, 2026 post announces a Jan. 12, 2027 LinkedIn event on PennyLane 2.0. It gives the time and audience but no feature list or benchmark details.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:25:22.163Z",
+   "sourceDate": "2026-12-30T14:03:41.472Z",
+   "modifiedAt": "2027-01-02T00:25:22.163Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/LXBB09RuwP",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650171955151012",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1587833561036230778"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1587833561036230778",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HaxpdIpbsAAUGGK.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md"
+  },
+  {
+   "id": "1587838850808549488",
+   "path": "quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md",
+   "title": "Aliro post frames quantum networking as system-level tradeoffs",
+   "summary": "Aliro says component choices such as optical switches and timing protocols can have different effects at network scale, and that its simulator evaluates both parts and whole-network behavior.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:24:44.162Z",
+   "sourceDate": "2026-12-30T14:24:42.652Z",
+   "modifiedAt": "2027-01-02T00:24:44.162Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661",
+    "https://t.co/gyrRytYHqd",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1587838850808549488"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1587838850808549488",
+   "image": {
+    "url": "https://pbs.twimg.com/media/HayyR4KWEAApOCh.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md"
+  },
+  {
+   "id": "1587868557411090514",
+   "path": "ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md",
+   "title": "Source note: 2026 year-in-review charts on oil, AI and crypto",
+   "summary": "A December 30, 2026 post links to a chart-based review of 2026 covering oil shocks, AI jitters and a crypto crash. No article text or data was supplied beyond the link.",
+   "desk": "ai",
+   "date": "2027-01-02T00:24:12.848Z",
+   "sourceDate": "2026-12-30T16:22:45.258Z",
+   "modifiedAt": "2027-01-02T00:24:12.848Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/sooEKmuTFK",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587868557411090514"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587868557411090514",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md"
+  },
+  {
+   "id": "1587873845530988685",
+   "path": "ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md",
+   "title": "Source note: NVIDIA demonstrates SceneAnything for single-video 3D scene editing",
+   "summary": "NVIDIA showcased SceneAnything, a system that builds explorable and editable 3D scenes from a single video using agents to create semantically labeled meshes in Blender.",
+   "desk": "ai",
+   "date": "2027-01-02T00:24:01.093Z",
+   "sourceDate": "2026-12-30T16:43:46.044Z",
+   "modifiedAt": "2027-01-02T00:24:01.093Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587873845530988685"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587873845530988685",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md"
+  },
+  {
+   "id": "1587883417175986350",
+   "path": "ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md",
+   "title": "NVIDIA schedules CES 2027 AI showcase in Las Vegas",
+   "summary": "NVIDIA's post promotes a January 5–9, 2027 CES presence in Las Vegas, with a Fontainebleau showcase and sessions on physical AI, agents, robotics, and infrastructure. The linked schedule is promotional material, not independent verification of any product or research claim.",
+   "desk": "ai",
+   "date": "2027-01-02T00:23:33.352Z",
+   "sourceDate": "2026-12-30T17:21:48.102Z",
+   "modifiedAt": "2027-01-02T00:23:33.352Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://www.nvidia.com/en-us/events/ces/",
+    "https://t.co/bId2Mm0Inu",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587883417175986350"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587883417175986350",
+   "image": {
+    "url": "https://www.nvidia.com/content/dam/graphics/key-visual/2026/dark/nvidia-kv-2026-og.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md"
+  },
+  {
+   "id": "1587912103782518865",
+   "path": "ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md",
+   "title": "CoreWeave pitches isolated sandboxes as test bed for coding agents",
+   "summary": "Vendor material describes Forge and Sandboxes as a way to run agent, evaluation and reinforcement-learning code beside models and data; a later post adds an ARIA agent for experiment loops.",
+   "desk": "ai",
+   "date": "2027-01-02T00:23:17.386Z",
+   "sourceDate": "2026-12-30T19:15:47.522Z",
+   "modifiedAt": "2027-01-02T00:23:17.386Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://www.coreweave.com/products/coreweave-forge/coreweave-sandboxes?utm_campaign=_2026-q4_global_sandboxes_&utm_source=twitter&utm_medium=organic&utm_content=coreweave-sandboxes_1p",
+    "https://t.co/G16zZ2NvRd",
+    "https://www.coreweave.com/products/coreweave-forge/aria?utm_campaign=_2026-q4_global_coreweave-forge_&utm_source=twitter&utm_medium=organic&utm_content=forge-aria-page_1p",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587912103782518865"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587912103782518865",
+   "image": {
+    "url": "https://cdn.prod.website-files.com/62ba1fb86485b6d5029975c4/6ab98acea6e9cc715264578e_Light%20to%20Dark.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md"
+  },
+  {
+   "id": "1587924190328262677",
+   "path": "ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md",
+   "title": "Source note: Account says it shared 650+ repos in 2026",
+   "summary": "A December 30, 2026 post claims 650+ repositories were shared across AI agents, speech, robotics, weather forecasting and other areas, but supplies no verification or methodology.",
+   "desk": "ai",
+   "date": "2027-01-02T00:22:01.739Z",
+   "sourceDate": "2026-12-30T20:03:49.179Z",
+   "modifiedAt": "2027-01-02T00:22:01.739Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588665274880495760",
+    "https://video.twimg.com/ext_tw_video/2139106437955477504/pu/vid/avc1/720x900/FblH4JcTmunCQxq1.mp4",
+    "https://t.co/SeTrXcOdBY",
+    "https://video.twimg.com/amplify_video/2139091372129009665/vid/avc1/1920x1080/hXP-B82vGdjor0ls.mp4",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650674797682832",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1587924190328262677"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1587924190328262677",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Haz_vqWaoAA3ix4.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md"
+  },
+  {
+   "id": "1588003466813513779",
+   "path": "ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md",
+   "title": "Source note: Indonesia faces difficult choice over nickel output curbs",
+   "summary": "A December 31, 2026 post links to a report on Indonesia, a top nickel producer, weighing output curbs. No article text or supporting data was supplied.",
+   "desk": "ai",
+   "date": "2027-01-02T00:21:34.660Z",
+   "sourceDate": "2026-12-31T01:18:50.166Z",
+   "modifiedAt": "2027-01-02T00:21:34.660Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/oIx4uBNDw1",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588003466813513779"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1588003466813513779",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md"
+  },
+  {
+   "id": "1588063618065502329",
+   "path": "ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md",
+   "title": "Source note: Oil rises on fears of fresh Iran attack",
+   "summary": "A December 31, 2026 post says oil rose amid fears of a fresh Iran attack, but no figures or source details were supplied.",
+   "desk": "ai",
+   "date": "2027-01-02T00:21:28.317Z",
+   "sourceDate": "2026-12-31T05:17:51.342Z",
+   "modifiedAt": "2027-01-02T00:21:28.317Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/FRmLgjoUFi",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588063618065502329"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1588063618065502329",
+   "image": {
+    "url": "https://live.staticflickr.com/4082/4767041905_46a62f7300_b.jpg",
+    "page": "https://www.flickr.com/photos/10559879@N00/4767041905",
+    "credit": "Grilled Whitebait, couscous, spinach with Tahini Miso Sauce - Alpha's arrangement, top by avlxyz (CC BY-SA 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md"
+  },
+  {
+   "id": "1588216891200114750",
+   "path": "quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md",
+   "title": "Source note: Quantum XChange posts New Year greeting with PQC hashtag",
+   "summary": "A December 31, 2026 social post from Quantum XChange wishes followers a safe 2027 with stable networks and flexible algorithms, tagged #HappyNewYear and #PQC, and includes an image.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:18:53.832Z",
+   "sourceDate": "2026-12-31T15:26:54.505Z",
+   "modifiedAt": "2027-01-02T00:18:53.832Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650171955151012",
+    "https://video.twimg.com/ext_tw_video/2139106437955477504/pu/vid/avc1/720x900/FblH4JcTmunCQxq1.mp4",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588665274880495760",
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588216891200114750"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1588216891200114750",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha4KD54WgAADpX7.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md"
+  },
+  {
+   "id": "1588322690668822661",
+   "path": "quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md",
+   "title": "Gauge Blocks Provide 30,000x Accuracy Over Tape Measures",
+   "summary": "A December 31, 2026 post states that gauge blocks, as physical length standards, achieve precision roughly 30,000 times greater than a comparable tape measure dimension.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:16:55.673Z",
+   "sourceDate": "2026-12-31T22:27:19.064Z",
+   "modifiedAt": "2027-01-02T00:16:55.673Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1588322690668822661",
+   "image": {
+    "url": "https://live.staticflickr.com/65535/48236064921_f50bb6b42f_b.jpg",
+    "page": "https://www.flickr.com/photos/82134796@N03/48236064921",
+    "credit": "Owen. Near Balaklava. Great aerial photograph in the local information bay. by denisbin (CC BY-ND 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md"
+  },
+  {
+   "id": "1588419846666981451",
+   "path": "ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md",
+   "title": "Trump's 'nothing imminent' Iran remark followed by same-day strike reports",
+   "summary": "A Jan. 1, 2027 post quoted Trump saying nothing was imminent on Iran, while later same-day reports described US and Israeli strikes and explosions in Mashhad.",
+   "desk": "ai",
+   "date": "2027-01-02T00:16:33.073Z",
+   "sourceDate": "2027-01-01T04:53:22.859Z",
+   "modifiedAt": "2027-01-02T00:16:33.073Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://t.co/0TZzptfIIB",
+    "https://video.twimg.com/amplify_video/2139144932744904705/vid/avc1/1080x1920/zx2eO5_F1B2C1H_F.mp4",
+    "https://t.co/4HIEkxC64k",
+    "https://pbs.twimg.com/media/Ha_AHeVWYAMojgo.jpg",
+    "https://pbs.twimg.com/media/Ha_AHd_XkAA_P1W.jpg",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588419846666981451"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1588419846666981451",
+   "image": {
+    "url": "https://live.staticflickr.com/1205/5136469918_eedfe8cee0_b.jpg",
+    "page": "https://www.flickr.com/photos/7616706@N05/5136469918",
+    "credit": "Reuel Marc Gerecht, Al Hunt, Brian Katulis by Center for American Progress (CC BY-ND 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md"
+  },
+  {
+   "id": "1588599575621533768",
+   "path": "ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md",
+   "title": "Source note: New Year video post with no accompanying text or report",
+   "summary": "A January 1, 2027 post shares a video and a short celebratory caption; no report, data, or claims are included.",
+   "desk": "ai",
+   "date": "2027-01-02T00:16:20.312Z",
+   "sourceDate": "2027-01-01T16:47:33.581Z",
+   "modifiedAt": "2027-01-02T00:16:20.312Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588599575621533768"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1588599575621533768",
+   "image": {
+    "url": "https://live.staticflickr.com/2890/11357350304_7b73b2b14a_b.jpg",
+    "page": "https://www.flickr.com/photos/47170787@N05/11357350304",
+    "credit": "Janet & Wayne Gretzky - DSC_0214 by RedCarpetReport (CC BY-SA 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md"
+  },
+  {
+   "id": "1588617963567841351",
+   "path": "ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md",
+   "title": "Source note: Intel posts New Year greeting with video",
+   "summary": "Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.",
+   "desk": "ai",
+   "date": "2027-01-02T00:16:04.233Z",
+   "sourceDate": "2027-01-01T18:00:37.609Z",
+   "modifiedAt": "2027-01-02T00:16:04.233Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351"
+   ],
+   "rev": 3,
+   "channel": "ai-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1508316406360309760/1588617963567841351",
+   "image": {
+    "url": "https://live.staticflickr.com/7765/17887580335_97cda097ff_b.jpg",
+    "page": "https://www.flickr.com/photos/58072483@N02/17887580335",
+    "credit": "Sharp X68000 Personal Computer Teardown by eevblog (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md"
+  },
+  {
+   "id": "1588650171955151012",
+   "path": "quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md",
+   "title": "Source note: New Year prompt asks about quantum learning goals",
+   "summary": "A January 1, 2027 social post invites readers to share their quantum learning goals for the year. It contains no course, benchmark, or program details.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:15:24.581Z",
+   "sourceDate": "2027-01-01T20:08:36.687Z",
+   "modifiedAt": "2027-01-02T00:15:24.581Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650171955151012"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1588650171955151012",
+   "image": {
+    "url": "https://live.staticflickr.com/4630/39188583425_9b8f973480_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/39188583425",
+    "credit": "A Wafer of the Latest D-Wave Quantum Computers by jurvetson (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md"
+  },
+  {
+   "id": "1588665274880495760",
+   "path": "quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md",
+   "title": "Source note: QuEra posts New Year greeting with atom-grid video",
+   "summary": "QuEra shared a New Year message on January 1, 2027 featuring a video that rearranges atoms on a grid to turn \"2026\" into \"2027,\" wishing for fewer errors in the coming year.",
+   "desk": "quantum-computing",
+   "date": "2027-01-02T00:14:02.161Z",
+   "sourceDate": "2027-01-01T21:08:37.505Z",
+   "modifiedAt": "2027-01-02T00:14:02.161Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://discord.com/channels/1467658793373536278/1511413532657324284/1588665274880495760"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "sourcePostUrl": "https://discord.com/channels/1467658793373536278/1511413532657324284/1588665274880495760",
+   "image": {
+    "url": "https://live.staticflickr.com/4004/4171280876_800e32bf4a_b.jpg",
+    "page": "https://www.flickr.com/photos/44124348109@N01/4171280876",
+    "credit": "Quantum Computing for Google Goggles by jurvetson (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md"
+  },
+  {
+   "id": "1588711348743700638",
+   "path": "markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md",
+   "title": "Post reports smoke near US Embassy in Baghdad",
+   "summary": "A social media post claims smoke and sirens near the US Embassy in Baghdad after a reported attack by Iranian-backed groups; the supplied material includes no independent verification.",
+   "desk": "markets",
+   "date": "2027-01-02T00:13:56.569Z",
+   "sourceDate": "2027-01-02T00:11:42.370Z",
+   "modifiedAt": "2027-01-02T00:13:56.569Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-news-tv",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md"
+  },
+  {
+   "id": "1588711353189929012",
+   "path": "markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md",
+   "title": "Baier: Trump discussed possible Iran strikes with regional leaders",
+   "summary": "Fox News anchor Bret Baier reported that President Trump told him strikes against Iran might proceed, following calls with regional leaders including Saudi Crown Prince Mohammed bin Salman.",
+   "desk": "markets",
+   "date": "2027-01-02T00:13:49.637Z",
+   "sourceDate": "2027-01-02T00:11:43.430Z",
+   "modifiedAt": "2027-01-02T00:13:49.637Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-news-tv",
+   "image": {
+    "url": "https://live.staticflickr.com/1048/5115754493_499bd1d112_b.jpg",
+    "page": "https://www.flickr.com/photos/51526368@N03/5115754493",
+    "credit": "Corey Rose in the KUSA 9News van by Aranami (CC BY 2.0)"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md"
+  },
+  {
+   "id": "1588711605158412490",
+   "path": "markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md",
+   "title": "US and Israel Resume Major Combat Operations Against Iran",
+   "summary": "A breaking post reports renewed US-Israeli strikes on Iran, an Iranian missile response, and unconfirmed reports that Supreme Leader Mojtaba Khamenei was targeted in Mashhad.",
+   "desk": "markets",
+   "date": "2027-01-02T00:13:39.995Z",
+   "sourceDate": "2027-01-02T00:12:43.504Z",
+   "modifiedAt": "2027-01-02T00:13:39.995Z",
+   "tickers": [],
+   "breaking": true,
+   "sources": [],
+   "rev": 3,
+   "channel": "bwb-news",
+   "image": {
+    "url": "https://pbs.twimg.com/media/Ha_LyDnWYAAV9Ga.jpg"
+   },
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md"
+  },
+  {
+   "id": "1588701531132395541",
+   "path": "stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md",
+   "title": "Guangzhi Technology discloses up to $601M Coherent substrate supply deal",
+   "summary": "A Shenzhen-listed supplier says it will provide Coherent with 6-inch indium phosphide substrates from 2027 to 2029, with only $165 million firm as prepayment. Coherent shares closed lower on Dec. 31.",
+   "desk": "stocks",
+   "date": "2027-01-02T00:13:28.151Z",
+   "sourceDate": "2027-01-01T23:32:41.669Z",
+   "modifiedAt": "2027-01-02T00:13:28.151Z",
+   "tickers": [
+    "COHR"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://t.co/E0Y4WD8Cax"
+   ],
+   "rev": 3,
+   "channel": "bwb-news-tv",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md"
+  },
   {
    "id": "1588702792019607615",
    "path": "markets/2027-01-01-trader-turns-3-600-wti-oil-call-bet-into-17-600-gain-607615.md",

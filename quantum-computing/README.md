@@ -2,6 +2,41 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [NIST NCCoE finalizes SP 1800-41 for manufacturing cyber response](../quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md)
+<sub>2027-01-02 00:25 UTC</sub>
+
+A Dec. 30, 2026 post says NIST's NCCoE finalized Special Publication 1800-41 on responding to and recovering from cyber attacks in manufacturing. The post describes it as demonstrating response and recovery procedures in an industrial control systems environment.
+
+### [PennyLane team plans Jan. 12 deep dive after 2.0 open beta](../quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md)
+<sub>2027-01-02 00:25 UTC</sub>
+
+A Dec. 30, 2026 post announces a Jan. 12, 2027 LinkedIn event on PennyLane 2.0. It gives the time and audience but no feature list or benchmark details.
+
+### [Aliro post frames quantum networking as system-level tradeoffs](../quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md)
+<sub>2027-01-02 00:24 UTC</sub>
+
+Aliro says component choices such as optical switches and timing protocols can have different effects at network scale, and that its simulator evaluates both parts and whole-network behavior.
+
+### [Source note: Quantum XChange posts New Year greeting with PQC hashtag](../quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md)
+<sub>2027-01-02 00:18 UTC</sub>
+
+A December 31, 2026 social post from Quantum XChange wishes followers a safe 2027 with stable networks and flexible algorithms, tagged #HappyNewYear and #PQC, and includes an image.
+
+### [Gauge Blocks Provide 30,000x Accuracy Over Tape Measures](../quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md)
+<sub>2027-01-02 00:16 UTC</sub>
+
+A December 31, 2026 post states that gauge blocks, as physical length standards, achieve precision roughly 30,000 times greater than a comparable tape measure dimension.
+
+### [Source note: New Year prompt asks about quantum learning goals](../quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md)
+<sub>2027-01-02 00:15 UTC</sub>
+
+A January 1, 2027 social post invites readers to share their quantum learning goals for the year. It contains no course, benchmark, or program details.
+
+### [Source note: QuEra posts New Year greeting with atom-grid video](../quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md)
+<sub>2027-01-02 00:14 UTC</sub>
+
+QuEra shared a New Year message on January 1, 2027 featuring a video that rearranges atoms on a grid to turn "2026" into "2027," wishing for fewer errors in the coming year.
+
 ### [NIST moves post-quantum cryptography deadlines forward](../quantum-computing/2026-12-31-nist-moves-post-quantum-cryptography-deadlines-forward-398228.md)
 <sub>2026-12-31 19:15 UTC</sub>
 

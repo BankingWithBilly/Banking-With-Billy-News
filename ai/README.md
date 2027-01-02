@@ -2,6 +2,71 @@
 
 Artificial intelligence breakthroughs, chips, cloud infrastructure, and AI market leaders.
 
+### [Source note: Spanish poll asks what to prioritize in next year's laptop](../ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md)
+<sub>2027-01-02 00:25 UTC</sub>
+
+A December 30, 2026 post in Spanish invites followers to say what they would choose first when designing a laptop for the coming year, with an attached video. No data, product details, or results are included in the supplied material.
+
+### [Source note: Metals market swings headline, no details supplied](../ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md)
+<sub>2027-01-02 00:25 UTC</sub>
+
+A Dec. 30, 2026 post says metals markets saw wild swings and traders are bracing for turbulence; the supplied material includes no report details.
+
+### [Source note: Post labels 2026 with the word 'Chokepoint'](../ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md)
+<sub>2027-01-02 00:25 UTC</sub>
+
+A December 30, 2026 post offers 'Chokepoint' as a one-word summary of the year and links to an unspecified report. No linked report content or later news was supplied for verification.
+
+### [Source note: 2026 year-in-review charts on oil, AI and crypto](../ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md)
+<sub>2027-01-02 00:24 UTC</sub>
+
+A December 30, 2026 post links to a chart-based review of 2026 covering oil shocks, AI jitters and a crypto crash. No article text or data was supplied beyond the link.
+
+### [Source note: NVIDIA demonstrates SceneAnything for single-video 3D scene editing](../ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md)
+<sub>2027-01-02 00:24 UTC</sub>
+
+NVIDIA showcased SceneAnything, a system that builds explorable and editable 3D scenes from a single video using agents to create semantically labeled meshes in Blender.
+
+### [NVIDIA schedules CES 2027 AI showcase in Las Vegas](../ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md)
+<sub>2027-01-02 00:23 UTC</sub>
+
+NVIDIA's post promotes a January 5–9, 2027 CES presence in Las Vegas, with a Fontainebleau showcase and sessions on physical AI, agents, robotics, and infrastructure. The linked schedule is promotional material, not independent verification of any product or research claim.
+
+### [CoreWeave pitches isolated sandboxes as test bed for coding agents](../ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md)
+<sub>2027-01-02 00:23 UTC</sub>
+
+Vendor material describes Forge and Sandboxes as a way to run agent, evaluation and reinforcement-learning code beside models and data; a later post adds an ARIA agent for experiment loops.
+
+### [Source note: Account says it shared 650+ repos in 2026](../ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md)
+<sub>2027-01-02 00:22 UTC</sub>
+
+A December 30, 2026 post claims 650+ repositories were shared across AI agents, speech, robotics, weather forecasting and other areas, but supplies no verification or methodology.
+
+### [Source note: Indonesia faces difficult choice over nickel output curbs](../ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md)
+<sub>2027-01-02 00:21 UTC</sub>
+
+A December 31, 2026 post links to a report on Indonesia, a top nickel producer, weighing output curbs. No article text or supporting data was supplied.
+
+### [Source note: Oil rises on fears of fresh Iran attack](../ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md)
+<sub>2027-01-02 00:21 UTC</sub>
+
+A December 31, 2026 post says oil rose amid fears of a fresh Iran attack, but no figures or source details were supplied.
+
+### [Trump's 'nothing imminent' Iran remark followed by same-day strike reports](../ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md)
+<sub>2027-01-02 00:16 UTC</sub>
+
+A Jan. 1, 2027 post quoted Trump saying nothing was imminent on Iran, while later same-day reports described US and Israeli strikes and explosions in Mashhad.
+
+### [Source note: New Year video post with no accompanying text or report](../ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md)
+<sub>2027-01-02 00:16 UTC</sub>
+
+A January 1, 2027 post shares a video and a short celebratory caption; no report, data, or claims are included.
+
+### [Source note: Intel posts New Year greeting with video](../ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md)
+<sub>2027-01-02 00:16 UTC</sub>
+
+Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details.
+
 ### [Anthropic Admits Unintentional Sharing of Claude User Data With Sift](../ai/2027-01-01-anthropic-admits-unintentional-sharing-of-claude-user-data-with-232176.md)
 <sub>2027-01-01 07:21 UTC</sub>
 

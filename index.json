@@ -1,10 +1,202 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-01T23:41:40.084Z",
+ "updatedAt": "2027-01-02T00:27:19.557Z",
  "repository": "https://github.com/BankingWithBilly/Banking-With-Billy-News",
  "website": "https://bankingwithbilly.com",
  "rss": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml",
  "articles": [
+  {
+   "title": "Source note: Spanish poll asks what to prioritize in next year's laptop",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-spanish-poll-asks-what-to-prioritize-in-next-year-s-442095.md",
+   "publishedAt": "2027-01-02T00:25:57.677Z",
+   "excerpt": "A December 30, 2026 post in Spanish invites followers to say what they would choose first when designing a laptop for the coming year, with an attached video. No data, product details, or results are included in the supplied material."
+  },
+  {
+   "title": "Source note: Metals market swings headline, no details supplied",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-metals-market-swings-headline-no-details-supplied-166368.md",
+   "publishedAt": "2027-01-02T00:25:50.364Z",
+   "excerpt": "A Dec. 30, 2026 post says metals markets saw wild swings and traders are bracing for turbulence; the supplied material includes no report details."
+  },
+  {
+   "title": "Source note: Post labels 2026 with the word 'Chokepoint'",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-post-labels-2026-with-the-word-chokepoint-852950.md",
+   "publishedAt": "2027-01-02T00:25:42.418Z",
+   "excerpt": "A December 30, 2026 post offers 'Chokepoint' as a one-word summary of the year and links to an unspecified report. No linked report content or later news was supplied for verification."
+  },
+  {
+   "title": "NIST NCCoE finalizes SP 1800-41 for manufacturing cyber response",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-nist-nccoe-finalizes-sp-1800-41-for-manufacturing-cyber-response-205707.md",
+   "publishedAt": "2027-01-02T00:25:35.670Z",
+   "excerpt": "A Dec. 30, 2026 post says NIST's NCCoE finalized Special Publication 1800-41 on responding to and recovering from cyber attacks in manufacturing. The post describes it as demonstrating response and recovery procedures in an industrial control systems environment."
+  },
+  {
+   "title": "PennyLane team plans Jan. 12 deep dive after 2.0 open beta",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-pennylane-team-plans-jan-12-deep-dive-after-2-0-open-beta-230778.md",
+   "publishedAt": "2027-01-02T00:25:22.163Z",
+   "excerpt": "A Dec. 30, 2026 post announces a Jan. 12, 2027 LinkedIn event on PennyLane 2.0. It gives the time and audience but no feature list or benchmark details."
+  },
+  {
+   "title": "Aliro post frames quantum networking as system-level tradeoffs",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-aliro-post-frames-quantum-networking-as-system-level-tradeoffs-549488.md",
+   "publishedAt": "2027-01-02T00:24:44.162Z",
+   "excerpt": "Aliro says component choices such as optical switches and timing protocols can have different effects at network scale, and that its simulator evaluates both parts and whole-network behavior."
+  },
+  {
+   "title": "Source note: 2026 year-in-review charts on oil, AI and crypto",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-2026-year-in-review-charts-on-oil-ai-and-crypto-090514.md",
+   "publishedAt": "2027-01-02T00:24:12.848Z",
+   "excerpt": "A December 30, 2026 post links to a chart-based review of 2026 covering oil shocks, AI jitters and a crypto crash. No article text or data was supplied beyond the link."
+  },
+  {
+   "title": "Source note: NVIDIA demonstrates SceneAnything for single-video 3D scene editing",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-nvidia-demonstrates-sceneanything-for-single-video-3-988685.md",
+   "publishedAt": "2027-01-02T00:24:01.093Z",
+   "excerpt": "NVIDIA showcased SceneAnything, a system that builds explorable and editable 3D scenes from a single video using agents to create semantically labeled meshes in Blender."
+  },
+  {
+   "title": "NVIDIA schedules CES 2027 AI showcase in Las Vegas",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-nvidia-schedules-ces-2027-ai-showcase-in-las-vegas-986350.md",
+   "publishedAt": "2027-01-02T00:23:33.352Z",
+   "excerpt": "NVIDIA's post promotes a January 5–9, 2027 CES presence in Las Vegas, with a Fontainebleau showcase and sessions on physical AI, agents, robotics, and infrastructure. The linked schedule is promotional material, not independent verification of any product or research claim."
+  },
+  {
+   "title": "CoreWeave pitches isolated sandboxes as test bed for coding agents",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-coreweave-pitches-isolated-sandboxes-as-test-bed-for-coding-agen-518865.md",
+   "publishedAt": "2027-01-02T00:23:17.386Z",
+   "excerpt": "Vendor material describes Forge and Sandboxes as a way to run agent, evaluation and reinforcement-learning code beside models and data; a later post adds an ARIA agent for experiment loops."
+  },
+  {
+   "title": "Source note: Account says it shared 650+ repos in 2026",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-account-says-it-shared-650-repos-in-2026-262677.md",
+   "publishedAt": "2027-01-02T00:22:01.739Z",
+   "excerpt": "A December 30, 2026 post claims 650+ repositories were shared across AI agents, speech, robotics, weather forecasting and other areas, but supplies no verification or methodology."
+  },
+  {
+   "title": "Source note: Indonesia faces difficult choice over nickel output curbs",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-indonesia-faces-difficult-choice-over-nickel-output-513779.md",
+   "publishedAt": "2027-01-02T00:21:34.660Z",
+   "excerpt": "A December 31, 2026 post links to a report on Indonesia, a top nickel producer, weighing output curbs. No article text or supporting data was supplied."
+  },
+  {
+   "title": "Source note: Oil rises on fears of fresh Iran attack",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-oil-rises-on-fears-of-fresh-iran-attack-502329.md",
+   "publishedAt": "2027-01-02T00:21:28.317Z",
+   "excerpt": "A December 31, 2026 post says oil rose amid fears of a fresh Iran attack, but no figures or source details were supplied."
+  },
+  {
+   "title": "Source note: Quantum XChange posts New Year greeting with PQC hashtag",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quantum-xchange-posts-new-year-greeting-with-pqc-has-114750.md",
+   "publishedAt": "2027-01-02T00:18:53.832Z",
+   "excerpt": "A December 31, 2026 social post from Quantum XChange wishes followers a safe 2027 with stable networks and flexible algorithms, tagged #HappyNewYear and #PQC, and includes an image."
+  },
+  {
+   "title": "Gauge Blocks Provide 30,000x Accuracy Over Tape Measures",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-gauge-blocks-provide-30-000x-accuracy-over-tape-measures-822661.md",
+   "publishedAt": "2027-01-02T00:16:55.673Z",
+   "excerpt": "A December 31, 2026 post states that gauge blocks, as physical length standards, achieve precision roughly 30,000 times greater than a comparable tape measure dimension."
+  },
+  {
+   "title": "Trump's 'nothing imminent' Iran remark followed by same-day strike reports",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-trump-s-nothing-imminent-iran-remark-followed-by-same-day-strike-981451.md",
+   "publishedAt": "2027-01-02T00:16:33.073Z",
+   "excerpt": "A Jan. 1, 2027 post quoted Trump saying nothing was imminent on Iran, while later same-day reports described US and Israeli strikes and explosions in Mashhad."
+  },
+  {
+   "title": "Source note: New Year video post with no accompanying text or report",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-new-year-video-post-with-no-accompanying-text-or-rep-533768.md",
+   "publishedAt": "2027-01-02T00:16:20.312Z",
+   "excerpt": "A January 1, 2027 post shares a video and a short celebratory caption; no report, data, or claims are included."
+  },
+  {
+   "title": "Source note: Intel posts New Year greeting with video",
+   "category": "ai",
+   "filePath": "ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2027-01-02-source-note-intel-posts-new-year-greeting-with-video-841351.md",
+   "publishedAt": "2027-01-02T00:16:04.233Z",
+   "excerpt": "Intel shared a Happy New Year message on January 1, 2027, accompanied by a short video link. The post contains no product, financial, or technical details."
+  },
+  {
+   "title": "Source note: New Year prompt asks about quantum learning goals",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-new-year-prompt-asks-about-quantum-learning-goals-151012.md",
+   "publishedAt": "2027-01-02T00:15:24.581Z",
+   "excerpt": "A January 1, 2027 social post invites readers to share their quantum learning goals for the year. It contains no course, benchmark, or program details."
+  },
+  {
+   "title": "Source note: QuEra posts New Year greeting with atom-grid video",
+   "category": "quantum-computing",
+   "filePath": "quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2027-01-02-source-note-quera-posts-new-year-greeting-with-atom-grid-video-495760.md",
+   "publishedAt": "2027-01-02T00:14:02.161Z",
+   "excerpt": "QuEra shared a New Year message on January 1, 2027 featuring a video that rearranges atoms on a grid to turn \"2026\" into \"2027,\" wishing for fewer errors in the coming year."
+  },
+  {
+   "title": "Post reports smoke near US Embassy in Baghdad",
+   "category": "markets",
+   "filePath": "markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md",
+   "publishedAt": "2027-01-02T00:13:56.569Z",
+   "excerpt": "A social media post claims smoke and sirens near the US Embassy in Baghdad after a reported attack by Iranian-backed groups; the supplied material includes no independent verification."
+  },
+  {
+   "title": "Baier: Trump discussed possible Iran strikes with regional leaders",
+   "category": "markets",
+   "filePath": "markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-baier-trump-discussed-possible-iran-strikes-with-regional-leader-929012.md",
+   "publishedAt": "2027-01-02T00:13:49.637Z",
+   "excerpt": "Fox News anchor Bret Baier reported that President Trump told him strikes against Iran might proceed, following calls with regional leaders including Saudi Crown Prince Mohammed bin Salman."
+  },
+  {
+   "title": "US and Israel Resume Major Combat Operations Against Iran",
+   "category": "markets",
+   "filePath": "markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md",
+   "publishedAt": "2027-01-02T00:13:39.995Z",
+   "excerpt": "A breaking post reports renewed US-Israeli strikes on Iran, an Iranian missile response, and unconfirmed reports that Supreme Leader Mojtaba Khamenei was targeted in Mashhad."
+  },
+  {
+   "title": "Guangzhi Technology discloses up to $601M Coherent substrate supply deal",
+   "category": "stocks",
+   "filePath": "stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md",
+   "publishedAt": "2027-01-02T00:13:28.151Z",
+   "excerpt": "A Shenzhen-listed supplier says it will provide Coherent with 6-inch indium phosphide substrates from 2027 to 2029, with only $165 million firm as prepayment. Coherent shares closed lower on Dec. 31."
+  },
   {
    "title": "Trader Turns $3,600 WTI Oil Call Bet Into $17,600 Gain",
    "category": "markets",
@@ -612,198 +804,6 @@
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-31-freedom-broker-initiates-two-aluminum-stocks-at-buy-106972.md",
    "publishedAt": "2026-12-31T00:03:50.436Z",
    "excerpt": "Freedom Broker initiated coverage of Century Aluminum and Kaiser Aluminum at Buy, with price targets of $39 and $137, respectively. The post also said both stocks were lower at 1:00 PM PT, with CENX at $26.67 and KALU at $103.01."
-  },
-  {
-   "title": "CryptoQuant CEO Urges Buying During Market Weakness, Predicts Mining Cost Surge",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-31-cryptoquant-ceo-urges-buying-during-market-weakness-predicts-min-051838.md",
-   "publishedAt": "2026-12-31T00:02:49.795Z",
-   "excerpt": "CryptoQuant CEO Ki Young Ju advised investors to buy when sentiment is at its lowest, stating that price weakness tests conviction. He also projected Bitcoin mining costs could double to $124,000 by the 2028 halving."
-  },
-  {
-   "title": "Daily Recap: December 30, 2026",
-   "category": "daily-recaps",
-   "filePath": "daily-recaps/2026-12-30.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/daily-recaps/2026-12-30.md",
-   "publishedAt": "2026-12-30T23:59:00.000Z",
-   "excerpt": "47 stories. Leading: US has left UNESCO for third time, with $757.1m unpaid"
-  },
-  {
-   "title": "Wrongful death suit says ChatGPT, OpenAI liable for Christian Madison's Alabama death",
-   "category": "ai",
-   "filePath": "ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-wrongful-death-suit-says-chatgpt-openai-liable-for-christian-mad-638625.md",
-   "publishedAt": "2026-12-30T23:16:49.005Z",
-   "excerpt": "A wrongful death lawsuit filed in Alabama alleges that ChatGPT and OpenAI are legally responsible for Christian Madison's death, noting that the case includes pages of disturbing messages sent from the chatbot to her."
-  },
-  {
-   "title": "NIST Releases Early New Year's Countdown Video for Tired Parents",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-nist-releases-early-new-year-s-countdown-video-for-tired-parents-412456.md",
-   "publishedAt": "2026-12-30T22:14:49.606Z",
-   "excerpt": "The U.S. timekeeping agency created a family-friendly countdown so parents who can't stay up until midnight can still celebrate."
-  },
-  {
-   "title": "Federal Judge Rules Trump Likely Violating Constitution With $100,000 Truth Social Subscription",
-   "category": "markets",
-   "filePath": "markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-federal-judge-rules-trump-likely-violating-constitution-with-100-208198.md",
-   "publishedAt": "2026-12-30T22:01:48.766Z",
-   "excerpt": "A US federal judge has ruled that President Donald Trump is likely violating the Constitution by charging subscribers $100,000 a month for early access to his Truth Social posts, which are described as often market-moving."
-  },
-  {
-   "title": "Alan Reynolds disputes claim that capital earns over half of U.S. income",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-alan-reynolds-disputes-claim-that-capital-earns-over-half-of-u-s-039264.md",
-   "publishedAt": "2026-12-30T21:58:48.260Z",
-   "excerpt": "Alan Reynolds argues that U.S. labor’s share of income has not fallen sharply, contesting assertions that capital owners earn more than half of total income and citing Erica York’s graph as a more accurate measure."
-  },
-  {
-   "title": "Report: Israel told Trump about Iran drones in Cuba",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-report-israel-told-trump-about-iran-drones-in-cuba-705085.md",
-   "publishedAt": "2026-12-30T21:53:49.582Z",
-   "excerpt": "A report said Israel told Trump about Iran drones in Cuba. Rep. Mike Lawler said attack drones in Cuba would pose a serious threat to the U.S."
-  },
-  {
-   "title": "Goldman Sachs expects S&P 500 earnings growth to decelerate",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-goldman-sachs-expects-s-p-500-earnings-growth-to-decelerate-360307.md",
-   "publishedAt": "2026-12-30T20:08:48.355Z",
-   "excerpt": "Goldman Sachs expects S&P 500 earnings growth to decelerate even as the macro backdrop remains broadly supportive, according to an outlook summary shared by Axel Merk."
-  },
-  {
-   "title": "Nearly a quarter of EU teenagers vape, report finds",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-nearly-a-quarter-of-eu-teenagers-vape-report-finds-873050.md",
-   "publishedAt": "2026-12-30T20:01:48.450Z",
-   "excerpt": "Nearly one in four teenagers in the EU vapes, according to Health at a Glance: Europe 2026. Smoking rates have fallen in most EU countries over the past decade, but concerns remain about vaping leading to tobacco use among young people."
-  },
-  {
-   "title": "Oil demand projected to grow across multiple sectors through 2050",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-oil-demand-projected-to-grow-across-multiple-sectors-through-205-335389.md",
-   "publishedAt": "2026-12-30T20:00:51.813Z",
-   "excerpt": "Transportation remains the largest oil demand sector, with no peak demand seen on the horizon. Petrochemicals, residential/commercial/agriculture, and other industry are all projected to increase oil demand by 2050."
-  },
-  {
-   "title": "DRC Ebola Outbreak Records Over 14,000 Cases and 7,184 Deaths",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-drc-ebola-outbreak-records-over-14-000-cases-and-7-184-deaths-106499.md",
-   "publishedAt": "2026-12-30T20:00:49.290Z",
-   "excerpt": "Congolese health authorities have recorded more than 14,000 confirmed Ebola cases and 7,184 deaths across eight provinces of the Democratic Republic of the Congo since the latest outbreak of the virus."
-  },
-  {
-   "title": "Tavi Costa Warns U.S. Twin Deficits Near 10% of GDP",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-tavi-costa-warns-u-s-twin-deficits-near-10-of-gdp-012043.md",
-   "publishedAt": "2026-12-30T19:57:48.960Z",
-   "excerpt": "Tavi Costa said U.S. twin deficits are near 10% of GDP despite growth and could reach 20% to 30% in a recession. He also said high Fed rates are worsening fiscal strain and an overvalued dollar is widening the trade gap."
-  },
-  {
-   "title": "Unchained Summit India examines tokenization, trust and adoption",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-unchained-summit-india-examines-tokenization-trust-and-adoption-779009.md",
-   "publishedAt": "2026-12-30T18:02:46.460Z",
-   "excerpt": "Unchained Summit India took place in Mumbai on November 5–6, 2026. The event brought institutions, investors and Web3 leaders together to examine tokenization, trust, custody, consumer protection and adoption."
-  },
-  {
-   "title": "VIX Set for Smallest Annual Move Since 2006 Despite Turbulent Year",
-   "category": "markets",
-   "filePath": "markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-30-vix-set-for-smallest-annual-move-since-2006-despite-turbulent-ye-625840.md",
-   "publishedAt": "2026-12-30T18:00:51.623Z",
-   "excerpt": "The Volatility Index is up 0.88 points since the start of 2026 and is on track for its smallest annual move since 2006, despite a wide intra-year trading range."
-  },
-  {
-   "title": "Israeli Police Raid Tayibe, Arrest at Least 30, Haaretz Reports",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-israeli-police-raid-tayibe-arrest-at-least-30-haaretz-reports-395220.md",
-   "publishedAt": "2026-12-30T18:00:49.533Z",
-   "excerpt": "Israeli police conducted raids in Tayibe on Monday night, arresting at least 30 people allegedly involved in a protest against a planned right-wing demonstration, according to Haaretz."
-  },
-  {
-   "title": "Cypherpunk Technologies Stock Rises 23.61% to $19.84",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-cypherpunk-technologies-stock-rises-23-61-to-19-84-673551.md",
-   "publishedAt": "2026-12-30T17:15:46.827Z",
-   "excerpt": "Cypherpunk Technologies shares rose 23.61% to $19.84 in Tuesday's regular session, following a 16.90% gain the prior session. Zcash climbed more than 14% to a one-month high above $930 after developers unveiled Hinoki, a post-quantum zero-knowledge proof scheme for the NU9 network upgrade."
-  },
-  {
-   "title": "Musk says researchers do not outrank engineers in exchange with LeCun on X",
-   "category": "ai",
-   "filePath": "ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/ai/2026-12-30-musk-says-researchers-do-not-outrank-engineers-in-exchange-with-655589.md",
-   "publishedAt": "2026-12-30T16:04:44.412Z",
-   "excerpt": "Elon Musk stated on X that researchers do not outrank engineers, replying to former Meta chief AI scientist Yann LeCun. LeCun argues that research teams should be managed separately from engineering."
-  },
-  {
-   "title": "US new-home supply rises to 9.8 months in November",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-us-new-home-supply-rises-to-9-8-months-in-november-255168.md",
-   "publishedAt": "2026-12-30T16:01:46.767Z",
-   "excerpt": "The monthly supply of new US homes increased by 1.2 months to 9.8 months in November, the third-highest level since February 2009, according to the post. The post says the figure has surged by 3.4 months since November 2025."
-  },
-  {
-   "title": "Sei Labs Developing Open Standard for Autonomous Companies",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md",
-   "publishedAt": "2026-12-30T15:56:47.316Z",
-   "excerpt": "Sei Labs says it is building an open standard for autonomous companies and has flagged the Giga testnet and a vote on SIP-5 post-quantum security."
-  },
-  {
-   "title": "SANS Review Highlights Phio TX Path to Post-Quantum Security",
-   "category": "quantum-computing",
-   "filePath": "quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
-   "publishedAt": "2026-12-30T15:43:44.696Z",
-   "excerpt": "A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography."
-  },
-  {
-   "title": "Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank",
-   "category": "banking",
-   "filePath": "banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
-   "publishedAt": "2026-12-30T15:13:45.160Z",
-   "excerpt": "Peter Schiff said Puerto Rico’s banking regulator shut down his solvent bank 4.5 years ago as a publicity stunt. He alleged officials tried to frame the innocent institution for facilitating money laundering and tax evasion."
-  },
-  {
-   "title": "Micron Falls as Pentagon Removes CXMT from Military List",
-   "category": "stocks",
-   "filePath": "stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/stocks/2026-12-30-micron-falls-as-pentagon-removes-cxmt-from-military-list-126150.md",
-   "publishedAt": "2026-12-30T14:04:41.779Z",
-   "excerpt": "Micron Technology traded at ARS 246,900, down 5.22%, after the Pentagon removed Chinese DRAM producer CXMT from its military-company list. Reuters reported U.S.-listed SK Hynix also fell."
-  },
-  {
-   "title": "Commentator says Montreux-style deal could give Iran security over waterway access",
-   "category": "economy",
-   "filePath": "economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/economy/2026-12-30-commentator-says-montreux-style-deal-could-give-iran-security-ov-004048.md",
-   "publishedAt": "2026-12-30T14:00:50.842Z",
-   "excerpt": "Asli Aydintasbas argued that an agreement similar to the Montreux Convention could give Iran a sense of security and lead Tehran to guarantee access to a major waterway."
-  },
-  {
-   "title": "BNB Chain Plans Post-Quantum Security Measures and Testing Ahead of 2027",
-   "category": "crypto",
-   "filePath": "crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/crypto/2026-12-30-bnb-chain-plans-post-quantum-security-measures-and-testing-ahead-700191.md",
-   "publishedAt": "2026-12-30T13:21:40.497Z",
-   "excerpt": "BNB Chain is preparing for a post-quantum future with new security measures and testing planned ahead of 2027."
   }
  ]
 }

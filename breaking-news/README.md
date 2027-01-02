@@ -2,6 +2,16 @@
 
 High-priority developing stories and rapid market alerts.
 
+### [Post reports smoke near US Embassy in Baghdad](../markets/2027-01-02-post-reports-smoke-near-us-embassy-in-baghdad-700638.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+A social media post claims smoke and sirens near the US Embassy in Baghdad after a reported attack by Iranian-backed groups; the supplied material includes no independent verification.
+
+### [US and Israel Resume Major Combat Operations Against Iran](../markets/2027-01-02-us-and-israel-resume-major-combat-operations-against-iran-412490.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+A breaking post reports renewed US-Israeli strikes on Iran, an Iranian missile response, and unconfirmed reports that Supreme Leader Mojtaba Khamenei was targeted in Mashhad.
+
 ### [Trump Called Regional Leaders Hours Before Attack on Iran, Report Says](../markets/2027-01-01-trump-called-regional-leaders-hours-before-attack-on-iran-report-522597.md)
 <sub>2027-01-01 23:36 UTC</sub>
 

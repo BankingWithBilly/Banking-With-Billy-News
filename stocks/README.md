@@ -2,6 +2,11 @@
 
 Individual equities, earnings, price action, technical setups, and stock reports.
 
+### [Guangzhi Technology discloses up to $601M Coherent substrate supply deal](../stocks/2027-01-02-guangzhi-technology-discloses-up-to-601m-coherent-substrate-supp-395541.md)
+<sub>2027-01-02 00:13 UTC</sub>
+
+A Shenzhen-listed supplier says it will provide Coherent with 6-inch indium phosphide substrates from 2027 to 2029, with only $165 million firm as prepayment. Coherent shares closed lower on Dec. 31.
+
 ### [Sylebra Capital's Q3 2026 13F shows a nine-stock portfolio led by Aeva](../stocks/2027-01-01-sylebra-capital-s-q3-2026-13f-shows-a-nine-stock-portfolio-led-b-535403.md)
 <sub>2027-01-01 22:39 UTC</sub>
 
