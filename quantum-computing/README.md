@@ -2,6 +2,16 @@
 
 Quantum hardware, algorithms, post-quantum cryptography, and quantum industry news.
 
+### [IonQ to join S&P MidCap 400 Jan 4; quantum stocks rose](../quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
+<sub>2026-12-29 15:16 UTC</sub>
+
+A Dec. 29, 2026 post said IonQ will join the S&P MidCap 400 on Jan. 4 and rose 15%, with several quantum peers also higher.
+
+### [SANS review and white paper outline phased Phio TX post-quantum path](../quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md)
+<sub>2026-12-30 15:43 UTC</sub>
+
+A SANS review and a SANS-Quantum XChange white paper describe a phased route to post-quantum cryptography using Phio TX, including claims of no-downtime algorithm switching. The material is vendor-partnered and does not provide independent test details.
+
 ### [AWS re:Invent 2026 stories frame AI agents, robots and data foundations](../quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md)
 <sub>2027-01-02 13:43 UTC</sub>
 
@@ -176,16 +186,6 @@ QuEra shared a New Year message on January 1, 2027 featuring a video that rearra
 <sub>2026-12-31 19:15 UTC</sub>
 
 NIST has replaced earlier post-quantum retirement dates, with P-256 and Ed25519 to be disallowed after 2027 and RSA and larger curves after 2032, according to the post.
-
-### [SANS Review Highlights Phio TX Path to Post-Quantum Security](../quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md)
-<sub>2026-12-30 15:43 UTC</sub>
-
-A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography.
-
-### [IonQ to join S&P MidCap 400 on January 4; shares up 15%](../quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
-<sub>2026-12-29 15:16 UTC</sub>
-
-IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose.
 
 ### [Quantum Stocks Fall Again Amid Sector Weakness](../quantum-computing/2026-12-28-quantum-stocks-fall-again-amid-sector-weakness-956808.md)
 <sub>2026-12-28 15:53 UTC</sub>

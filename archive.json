@@ -1,8 +1,65 @@
 {
  "name": "Banking With Billy News",
- "updatedAt": "2027-01-02T13:46:04.348Z",
+ "updatedAt": "2027-01-02T19:25:38.550Z",
  "website": "https://bankingwithbilly.com",
  "articles": [
+  {
+   "id": "1587489460482740374",
+   "path": "quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "title": "IonQ to join S&P MidCap 400 Jan 4; quantum stocks rose",
+   "summary": "A Dec. 29, 2026 post said IonQ will join the S&P MidCap 400 on Jan. 4 and rose 15%, with several quantum peers also higher.",
+   "desk": "quantum-computing",
+   "date": "2026-12-29T15:16:21.507Z",
+   "tickers": [
+    "IONQ",
+    "RGTI",
+    "QBTS",
+    "QUBT",
+    "INFQ",
+    "QNT"
+   ],
+   "breaking": false,
+   "sources": [
+    "https://aws.amazon.com/solutions/case-studies/re-invent-customer-stories/?sc_channel=sm&sc_publisher=TWITTER&sc_country=global&sc_geo=GLOBAL&sc_outcome=awareness&trk=82783107-e293-4ddd-8053-42ca8a2c66b3&linkId=1058778889",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784",
+    "https://t.co/56xFPqmIU9"
+   ],
+   "image": {
+    "url": "https://live.staticflickr.com/3732/33106602201_3351615639_b.jpg",
+    "page": "https://www.flickr.com/photos/40748696@N07/33106602201",
+    "credit": "Quantum Computer Interior by IBM Research (CC BY-ND 2.0)"
+   },
+   "rev": 3,
+   "sourceDate": "2026-12-29T15:16:21.507Z",
+   "modifiedAt": "2027-01-02T19:11:45.895Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md"
+  },
+  {
+   "id": "1587858740382539846",
+   "path": "quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
+   "title": "SANS review and white paper outline phased Phio TX post-quantum path",
+   "summary": "A SANS review and a SANS-Quantum XChange white paper describe a phased route to post-quantum cryptography using Phio TX, including claims of no-downtime algorithm switching. The material is vendor-partnered and does not provide independent test details.",
+   "desk": "quantum-computing",
+   "date": "2026-12-30T15:43:44.696Z",
+   "tickers": [],
+   "breaking": false,
+   "sources": [
+    "https://quantumxc.com/news-resources/wp-quantum-ready-security/?utm_medium=social&utm_source=twitter&utm_campaign=dec26&utm_content=sans_review_wed",
+    "https://aws.amazon.com/solutions/case-studies/re-invent-customer-stories/?sc_channel=sm&sc_publisher=TWITTER&sc_country=global&sc_geo=GLOBAL&sc_outcome=awareness&trk=82783107-e293-4ddd-8053-42ca8a2c66b3&linkId=1058778889",
+    "https://t.co/5VVpMhMSSh",
+    "https://discord.com/channels/1467658793373536278/1508316406360309760/1585069562464837784"
+   ],
+   "rev": 3,
+   "channel": "bwb-quantum-news",
+   "image": {
+    "url": "https://quantumxc.com/wp-content/uploads/QXC-Pardot-Migration-Hero-Images-768x593-Master_35-Quanrtum-Ready-Security.png"
+   },
+   "sourceDate": "2026-12-30T15:43:44.696Z",
+   "modifiedAt": "2027-01-02T19:10:00.945Z",
+   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
+   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md"
+  },
   {
    "id": "1583544945426309182",
    "path": "quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md",
@@ -2994,26 +3051,6 @@
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/crypto/2026-12-30-sei-labs-developing-open-standard-for-autonomous-companies-867571.md"
   },
   {
-   "id": "1587858740382539846",
-   "path": "quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
-   "title": "SANS Review Highlights Phio TX Path to Post-Quantum Security",
-   "summary": "A SANS Institute review says Phio TX can switch encryption algorithms without downtime, while a related white paper with Quantum XChange outlines a phased route to post-quantum cryptography.",
-   "desk": "quantum-computing",
-   "date": "2026-12-30T15:43:44.696Z",
-   "tickers": [],
-   "breaking": false,
-   "sources": [
-    "https://quantumxc.com/news-resources/wp-quantum-ready-security/?utm_medium=social&utm_source=twitter&utm_campaign=dec26&utm_content=sans_review_wed"
-   ],
-   "rev": 2,
-   "channel": "bwb-quantum-news",
-   "image": {
-    "url": "https://quantumxc.com/wp-content/uploads/QXC-Pardot-Migration-Hero-Images-768x593-Master_35-Quanrtum-Ready-Security.png"
-   },
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md"
-  },
-  {
    "id": "1587851192581619814",
    "path": "banking/2026-12-30-peter-schiff-claims-puerto-rico-regulator-closed-his-solvent-ban-619814.md",
    "title": "Peter Schiff Claims Puerto Rico Regulator Closed His Solvent Bank",
@@ -3600,32 +3637,6 @@
    ],
    "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md",
    "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/markets/2026-12-29-kingdom-holding-raises-2-billion-by-divesting-shares-in-12-compa-015665.md"
-  },
-  {
-   "id": "1587489460482740374",
-   "path": "quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
-   "title": "IonQ to join S&P MidCap 400 on January 4; shares up 15%",
-   "summary": "IonQ is set to join the S&P MidCap 400 on January 4, and its shares were up 15% on the news, according to the source post. Other quantum stocks also rose.",
-   "desk": "quantum-computing",
-   "date": "2026-12-29T15:16:21.507Z",
-   "tickers": [
-    "IONQ",
-    "RGTI",
-    "QBTS",
-    "QUBT",
-    "INFQ",
-    "QNT"
-   ],
-   "breaking": false,
-   "sources": [],
-   "image": {
-    "url": "https://live.staticflickr.com/3732/33106602201_3351615639_b.jpg",
-    "page": "https://www.flickr.com/photos/40748696@N07/33106602201",
-    "credit": "Quantum Computer Interior by IBM Research (CC BY-ND 2.0)"
-   },
-   "rev": 2,
-   "url": "https://github.com/BankingWithBilly/Banking-With-Billy-News/blob/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md",
-   "raw": "https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md"
   },
   {
    "id": "1587440136273268746",

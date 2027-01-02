@@ -5,18 +5,20 @@
 
 [🔴 Watch live](https://bankingwithbilly.com) · [💬 Ask Billy](https://bankingwithbilly.com/chat) · [🔗 All links](https://bankingwithbilly.com/links) · [📡 RSS](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.xml) · [🧩 JSON Feed](https://raw.githubusercontent.com/BankingWithBilly/Banking-With-Billy-News/main/feed.json)
 
-436 articles · last updated 2027-01-02 13:46 UTC
+436 articles · last updated 2027-01-02 19:25 UTC
 
 </div>
 
 ## Top story
-### [AWS re:Invent 2026 stories frame AI agents, robots and data foundations](./quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md)
-The source post and linked AWS page collect executive customer stories about AI in physical and enterprise settings. They include self-reported metrics and no independent verification.
+### [IonQ to join S&P MidCap 400 Jan 4; quantum stocks rose](./quantum-computing/2026-12-29-ionq-to-join-s-p-midcap-400-on-january-4-shares-up-15-740374.md)
+A Dec. 29, 2026 post said IonQ will join the S&P MidCap 400 on Jan. 4 and rose 15%, with several quantum peers also higher.
 
 ## Latest
 
 | When (UTC) | Desk | Story |
 | :-- | :-- | :-- |
+| 01-02 19:10 | ⚛️ Quantum Computing | [SANS review and white paper outline phased Phio TX post-quantum path](./quantum-computing/2026-12-30-sans-review-highlights-phio-tx-path-to-post-quantum-security-539846.md) |
+| 01-02 13:43 | ⚛️ Quantum Computing | [AWS re:Invent 2026 stories frame AI agents, robots and data foundations](./quantum-computing/2027-01-02-aws-re-invent-2026-stories-frame-ai-agents-robots-and-data-found-309182.md) |
 | 01-02 13:34 | 🤖 AI | [Minus Zero, Indian self-driving startup, shuts down after five years](./ai/2026-12-29-indian-self-driving-startup-minus-zero-shuts-down-after-five-yea-867229.md) |
 | 01-02 13:33 | 🤖 AI | [Alex Jones makes unverified AI theft and scanner claims](./ai/2026-12-29-alex-jones-alleges-google-ai-code-theft-and-anthropic-scanner-642463.md) |
 | 01-02 13:33 | 🤖 AI | [Goldman forecasts $500B AI investment rise in 2027](./ai/2026-12-29-goldman-expects-ai-investment-to-rise-500b-in-2027-061666.md) |
@@ -40,8 +42,6 @@ The source post and linked AWS page collect executive customer stories about AI 
 | 01-02 00:59 | ⚛️ Quantum Computing | [Source note: IonQ promotes CES 2027 quantum sessions](./quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-455234.md) |
 | 01-02 00:59 | ⚛️ Quantum Computing | [Source note: IonQ promotes CES 2027 quantum sessions](./quantum-computing/2027-01-02-source-note-ionq-promotes-ces-2027-quantum-sessions-590583.md) |
 | 01-02 00:57 | ⚛️ Quantum Computing | [Moth and Quantinuum test quantum Go on Helios against classical results](./quantum-computing/2027-01-02-moth-and-quantinuum-test-quantum-go-on-helios-against-classical-231350.md) |
-| 01-02 00:55 | ⚛️ Quantum Computing | [Quantum networking hardware and network integration differ](./quantum-computing/2027-01-02-quantum-networking-hardware-and-network-integration-differ-227557.md) |
-| 01-02 00:52 | 🤖 AI | [Virginia declares emergency over cyberattacks on agencies](./ai/2026-12-31-virginia-declares-state-of-emergency-amid-cyberattacks-on-govern-310745.md) |
 
 ## Desks
 
