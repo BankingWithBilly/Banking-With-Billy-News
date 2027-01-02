@@ -23,6 +23,7 @@ const PER_RUN = 4;
 // Every post in a channel with its own desk (AI, quantum) becomes an article; the rest are picked.
 const CHANNEL_PER_RUN = 20;
 const RUN_BUDGET_MS = 20 * 60_000;
+const REWRITE_BUDGET_MS = 8 * 60_000;
 const DESKS_EVERY_MS = 100 * 60_000;
 const NEWSROOM_INTERVAL_MS = 2 * 60 * 60_000;
 const NEWSROOM_UTC_OFFSET_MS = 5 * 60_000;
@@ -118,11 +119,17 @@ export async function findImage(query, seed, used = new Set()) {
 
 const proseLength = text => String(text).replace(/https?:\/\/\S+|\[▻\]/g, "").replace(/[()\[\]<>]/g, "").trim().length;
 
-/** Every unwritten AI and quantum post, newest first, including media-only posts. */
+/** Every unwritten AI and quantum post in arrival order, including media-only posts. */
 export function channelQueue(candidates) {
   return candidates.filter(c => c.forcedDesk)
-    .sort((a, b) => Date.parse(b.at) - Date.parse(a.at));
+    .sort((a, b) => Date.parse(a.at) - Date.parse(b.at));
 }
+
+export const isRefreshableDeskArticle = entry =>
+  ["ai", "quantum-computing"].includes(entry.desk) && entry.rev !== 3;
+
+export const prioritizeChannelPosts = (channelPosts, otherDeskStories) =>
+  [...channelPosts, ...otherDeskStories];
 
 /** Recent posts first, but desks with the oldest coverage get a turn. */
 export function pickStories(candidates, archive, limit, now = Date.now()) {
@@ -363,6 +370,7 @@ export function buildArticle(story, draft, model) {
     ...(sources.length ? ["## Sources", ...sources.map(l => `- <${l}>`), ""] : []),
     "---",
     "**Want to build or test this?** [Start at AiTokenStation](https://aitokenstation.com).", "",
+    "**Have a source, correction, or replication result?** [Send an editorial note](https://github.com/AiTokenStation/news/issues/new).", "",
     `<sub>AI-assisted research-desk synthesis. Not peer reviewed or independently tested unless explicitly stated; source claims and evidence limits are identified above. ` +
       `[All desks](../README.md)</sub>`, "",
   ].join("\n");
@@ -485,7 +493,7 @@ const REWRITES_PER_RUN = 4;
 async function upgradeOld(connectors, archive, deadline) {
   const out = [];
   let tried = 0;
-  for (const entry of newestFirst(archive).filter(a => ["ai", "quantum-computing"].includes(a.desk) && a.rev !== 3)) {
+  for (const entry of newestFirst(archive).filter(isRefreshableDeskArticle)) {
     if (Date.now() >= deadline) break;
     if (out.length >= REWRITES_PER_RUN || tried >= 12) break;
     tried += 1;
@@ -580,7 +588,10 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
   const lastDesks = commits.find(c => c.commit.message.includes("[desks]"));
   const desksDue = !lastDesks || started - Date.parse(lastDesks.commit.committer.date) >= DESKS_EVERY_MS;
   const channel = channelQueue(candidates);
-  const queue = [...(desksDue ? pickStories(candidates, archive, limit * 3) : []), ...channel];
+  // Reserve the first part of the run for historical research updates. Then every
+  // queued AI/quantum post gets first priority over the less-frequent general desks.
+  const upgraded = dry ? [] : await upgradeOld(connectors, archive, started + REWRITE_BUDGET_MS);
+  const queue = prioritizeChannelPosts(channel, desksDue ? pickStories(candidates, archive, limit * 3) : []);
   const written = [];
   let picked = 0, fromChannels = 0;
   for (const story of queue) {
@@ -617,7 +628,6 @@ export async function runNewsroom({ connectors, limit = PER_RUN, dry = false } =
     if (!image) continue;
     entry.image = image; used.add(image.url); added += 1;
   }
-  const upgraded = dry ? [] : await upgradeOld(connectors, archive, started + RUN_BUDGET_MS);
   const recaps = buildRecaps(archive);
   for (const recap of recaps) archive.push(recap.entry);
   if (!written.length && !recaps.length && !added && !upgraded.length && tree.some(f => f.path === "archive.json")) {
