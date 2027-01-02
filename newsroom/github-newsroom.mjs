@@ -344,6 +344,7 @@ export function buildArticle(story, draft, model) {
   const sourceDate = new Date(story.sourceDate ?? story.at).toISOString();
   const date = story.publishedAt ? new Date(story.publishedAt).toISOString() : new Date().toISOString();
   const modifiedAt = story.publishedAt ? new Date().toISOString() : date;
+  const updateLabel = Date.parse(modifiedAt) > Date.parse(date) ? ` · Updated ${modifiedAt.slice(0, 10)}` : "";
   const tickers = (Array.isArray(draft.tickers) ? draft.tickers : [])
     .map(t => String(t).replace(/^\$/, "").toUpperCase())
     .filter(t => /^[A-Z]{1,6}$/.test(t) && `${story.text} ${story.report?.text ?? ""}`.toUpperCase().includes(t)).slice(0, 8);
@@ -360,7 +361,7 @@ export function buildArticle(story, draft, model) {
     `source_channel: "${story.channel}"`, `image: ${JSON.stringify(story.image ?? null)}`, `sources: ${JSON.stringify(sources)}`,
     `writer: "AI (${model})"`, "verified: false", "---", "",
     `# ${title}`, "",
-    `${ICONS[desk]} **AiTokenStation Research Desk · ${NEWS_DESK_META[desk].label}** · Published ${date.slice(0, 10)}${breaking ? " · 🚨 Breaking" : ""}`, "",
+    `${ICONS[desk]} **AiTokenStation Research Desk · ${NEWS_DESK_META[desk].label}** · Published ${date.slice(0, 10)}${updateLabel}${breaking ? " · 🚨 Breaking" : ""}`, "",
     `Source post: ${longDate(sourceDate)}. ${story.later ? "This brief includes later context where a same-subject update was available." : "No later same-subject update was available in the reviewed material."}`, "",
     `> ${summary}`, "",
     "## Key points", ...draft.key_points.slice(0, 4).map(p => `- ${clip(p, 240)}`), "",
@@ -487,7 +488,7 @@ export function buildRecaps(archive, now = new Date()) {
 }
 
 // ── Older articles ─────────────────────────────────────────────────────────
-const REWRITES_PER_RUN = 4;
+const REWRITES_PER_RUN = 6;
 
 /** Re-research older AI and quantum articles, preserving their addresses and source dates. */
 async function upgradeOld(connectors, archive, deadline) {
